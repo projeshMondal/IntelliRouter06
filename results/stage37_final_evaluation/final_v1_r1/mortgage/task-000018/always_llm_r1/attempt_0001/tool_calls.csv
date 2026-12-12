@@ -1,0 +1,6 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24e59-4c56-7331-bcfb-1f84fde26d72,01a24e59-4c55-7310-b5b4-54e7d4ed876f,tool,property_agent,2026-12-07T02:33:24.822120+00:00,success,3619.45
+01a24e59-5015-7cb1-a9f4-695da934ece2,01a24e59-5014-7151-b5b3-943fa5dd23b0,tool,searchneighborhooddata,2026-12-07T02:33:25.779699+00:00,success,963.63
+01a24e59-6918-71f2-ab95-f4e3afa3d3d6,01a24e59-6917-79a1-a1cc-7b5e494b1315,tool,credit_agent,2026-12-07T02:33:32.180101+00:00,success,4939.04
+01a24e59-6bed-7ff1-973d-a0948ab15762,01a24e59-6bec-7eb3-8bfe-81c82a3a1505,tool,searchcreditreports,2026-12-07T02:33:32.907408+00:00,success,961.11
+01a24e59-728b-7542-8bc1-8154b6b72eaa,01a24e59-728a-7e20-be1e-a1c680ff9a15,tool,describescoreranges,2026-12-07T02:33:34.602423+00:00,success,792.57

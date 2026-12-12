@@ -1,0 +1,13 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a2519d-5d91-7be0-84e3-1842d927ba46,task-000016,travel_agent,2026-12-07T17:46:37.329551+00:00,True,0,0,1,14.1863,0.0036,0.0203,15.4805,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a2519d-61fd-7c23-849f-02c5b6985136,task-000016,local_expert_agent,2026-12-07T17:46:38.460502+00:00,True,0,0,1,12.0532,0.0036,0.0279,13.2459,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a2519d-6995-7ae2-a98d-61ac18e9d98d,task-000016,local_expert_agent,2026-12-07T17:46:40.405598+00:00,True,0,0,1,14.5073,0.0859,0.0438,16.0704,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a2519d-6f1a-7823-9c23-757ab8c8d00f,task-000016,travel_agent,2026-12-07T17:46:41.817934+00:00,True,0,0,1,20.4833,0.0759,0.0559,21.846,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a2519d-7705-7420-8c35-8a20047b81a4,task-000016,travel_agent,2026-12-07T17:46:43.842146+00:00,True,0,0,1,54.7103,0.0988,0.0507,56.6841,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a2519d-7b48-79c1-bf9e-470563daf9e6,task-000016,car_rental_agent,2026-12-07T17:46:44.936805+00:00,True,0,0,1,12.2049,0.0036,0.0391,13.5943,agent_handoff,0,0,1,0,0,0,0,0,0,0
+7,01a2519d-8294-7791-aa95-cc5adf1076be,task-000016,car_rental_agent,2026-12-07T17:46:46.804642+00:00,True,0,0,1,14.3347,0.0757,0.0649,15.8166,tool_result,2,1,1,0,1,1,1,0,0,0
+8,01a2519d-876e-73c0-a086-1bc4de58cd73,task-000016,travel_agent,2026-12-07T17:46:48.046430+00:00,True,0,0,1,20.3476,0.1018,0.1415,21.9905,tool_result,6,1,0,0,1,1,2,0,0,0
+9,01a2519d-8f87-7702-9647-90afede30abe,task-000016,travel_agent,2026-12-07T17:46:50.118712+00:00,True,0,0,1,62.2015,0.102,0.0724,64.1548,message_received,8,0,0,0,0,0,2,0,0,0
+10,01a2519d-9447-7932-8762-468bab7c88d5,task-000016,car_rental_agent,2026-12-07T17:46:51.335553+00:00,True,0,0,1,13.4268,0.0033,0.0641,14.9178,agent_handoff,0,0,1,0,0,0,0,0,0,0
+11,01a2519d-9b38-7f42-b16b-37fd3735f951,task-000016,car_rental_agent,2026-12-07T17:46:53.112685+00:00,True,0,0,1,17.0288,0.0947,0.0969,18.6235,tool_result,2,1,1,0,1,1,1,0,0,0
+12,01a2519d-9e6f-7053-bf88-ae28b530b42d,task-000016,travel_agent,2026-12-07T17:46:53.935472+00:00,True,0,0,1,12.3786,0.1045,0.0924,14.488,tool_result,10,1,0,0,1,1,3,0,0,0

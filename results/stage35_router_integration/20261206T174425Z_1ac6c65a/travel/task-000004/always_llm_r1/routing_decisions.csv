@@ -1,0 +1,10 @@
+policy,backend,decision_status,score,threshold,fallback_reason,decision_ms,inference_id,api_status,actual_backend,actual_model,api_latency_ms,prompt_tokens,completion_tokens,cached_input_tokens,finish_reason,dispatch_adapter_ms,estimated_agent_api_cost_usd
+always_llm,llm,fixed,,,,0.0,01a24c75-0646-75f0-b248-4646bab1f96b,ok,llm,gpt-4.1-mini,1112.52,391,23,0,tool_calls,1112.6597999827936,0.0001932
+always_llm,llm,fixed,,,,0.0,01a24c75-0aa6-7881-9e87-ee53478a9867,ok,llm,gpt-4.1-mini,1266.9,390,28,0,tool_calls,1267.0397000038065,0.0002008
+always_llm,llm,fixed,,,,0.0,01a24c75-140e-7c41-8165-e9acee8ebfef,ok,llm,gpt-4.1-mini,1503.51,459,56,0,stop,1503.6443999852054,0.0002732
+always_llm,llm,fixed,,,,0.0,01a24c75-19f1-78a2-8514-6c31f5d156d4,ok,llm,gpt-4.1-mini,1198.94,477,54,0,stop,1199.0589000051841,0.00027720000000000007
+always_llm,llm,fixed,,,,0.0,01a24c75-21c7-7d30-a19b-deb5b385312c,ok,llm,gpt-4.1-mini,1335.61,576,41,0,tool_calls,1335.7834999915212,0.000296
+always_llm,llm,fixed,,,,0.0,01a24c75-2704-73c2-aebd-ed7fe0fd0fa6,ok,llm,gpt-4.1-mini,1289.81,553,52,0,tool_calls,1290.0488000013866,0.0003044
+always_llm,llm,fixed,,,,0.0,01a24c75-2ed4-7560-bf19-5ad4815ba27a,ok,llm,gpt-4.1-mini,1046.2,649,33,0,tool_calls,1046.3760999846272,0.00031240000000000006
+always_llm,llm,fixed,,,,0.0,01a24c75-35d3-78c0-82cf-6fc0f536c1c6,ok,llm,gpt-4.1-mini,1385.67,723,67,0,stop,1385.8751000079792,0.0003964
+always_llm,llm,fixed,,,,0.0,01a24c75-3b40-7782-9fe7-4238d759504a,ok,llm,gpt-4.1-mini,1269.89,691,67,0,stop,1270.0057000038214,0.0003836

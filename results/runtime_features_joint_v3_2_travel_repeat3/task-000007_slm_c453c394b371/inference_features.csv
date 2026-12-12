@@ -1,0 +1,12 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a243e5-2cd5-7262-a14b-a417848c1c46,task-000007,travel_agent,2026-12-05T01:50:22.421058+00:00,True,0,0,1,1.2411,0.0031,0.03,2.2491,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a243e5-3208-71e3-bf08-55883ccb5765,task-000007,flight_agent,2026-12-05T01:50:23.752593+00:00,True,0,0,1,0.9031,0.0023,0.0286,1.7001,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a243e5-3e37-7111-901d-dd9c38427e62,task-000007,flight_agent,2026-12-05T01:50:26.870910+00:00,True,0,0,1,12.499,0.0776,0.0444,13.9844,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a243e5-4481-7c72-93d2-c9b6316c9d83,task-000007,travel_agent,2026-12-05T01:50:28.480969+00:00,True,0,0,1,15.4022,0.0772,0.0552,16.8823,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a243e5-4f0e-7c20-9353-95c314ef4d3a,task-000007,travel_agent,2026-12-05T01:50:31.182155+00:00,True,0,0,1,18.8329,0.0998,0.0462,20.5235,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a243e5-58a1-7073-9713-9423a08a2038,task-000007,flight_agent,2026-12-05T01:50:33.633365+00:00,True,0,0,1,2.0879,0.0027,0.0422,3.1405,agent_handoff,0,0,1,1,0,0,0,0,0,0
+7,01a243e5-58a1-7073-9713-9440f0b6da57,task-000007,weather_agent,2026-12-05T01:50:33.633365+00:00,True,0,0,1,0.9605,0.0017,0.0356,3.7677,agent_handoff,0,0,1,1,0,0,0,0,0,0
+8,01a243e5-6136-7901-ab40-252aa5f1df09,task-000007,flight_agent,2026-12-05T01:50:35.830961+00:00,True,0,0,1,32.6973,0.2576,0.1383,36.7531,tool_result,2,1,1,1,1,1,1,0,0,0
+9,01a243e5-7121-7522-9279-d2a9c7400818,task-000007,weather_agent,2026-12-05T01:50:39.905301+00:00,True,0,0,1,35.6802,0.1995,0.1991,39.1765,tool_result,3,1,1,1,1,1,1,0,0,0
+10,01a243e5-766b-7e21-b611-70bd8a99bfff,task-000007,flight_agent,2026-12-05T01:50:41.260105+00:00,True,0,0,1,27.3227,0.1826,1.2247,32.6654,tool_result,4,2,1,1,1,1,1,0,0,0
+11,01a243e5-84a0-75e0-9f20-e887934b4915,task-000007,travel_agent,2026-12-05T01:50:44.897070+00:00,True,0,0,2,48.1786,0.0947,0.1298,50.2163,tool_result,7,1,0,0,2,2,3,0,0,0

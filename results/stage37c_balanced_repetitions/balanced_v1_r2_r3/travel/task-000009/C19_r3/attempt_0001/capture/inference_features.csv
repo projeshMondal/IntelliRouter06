@@ -1,0 +1,16 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a25186-03ba-7452-a8ff-b63adc09f0fe,task-000009,travel_agent,2026-12-07T17:21:07.000342+00:00,True,0,0,1,15.032,0.0033,0.0224,16.3739,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a25186-0825-7e20-9319-fd1a472c84ff,task-000009,weather_agent,2026-12-07T17:21:08.133720+00:00,True,0,0,1,12.0384,0.0033,0.0267,13.1705,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a25186-0f05-78b1-b764-74356710e718,task-000009,weather_agent,2026-12-07T17:21:09.892557+00:00,True,0,0,1,15.0366,0.1547,0.0473,17.077,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a25186-1319-7d03-83d1-82f9664fab9e,task-000009,travel_agent,2026-12-07T17:21:10.937101+00:00,True,0,0,1,0.3118,0.0729,0.051,1.9533,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a25186-1a0a-7532-8118-500fcb73e475,task-000009,travel_agent,2026-12-07T17:21:12.714034+00:00,True,0,0,1,14.3602,0.0852,0.045,15.9168,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a25186-1f70-7d31-8e95-bfd165f76186,task-000009,location_search_agent,2026-12-07T17:21:14.096130+00:00,True,0,0,1,14.1566,0.0033,0.0509,15.4399,agent_handoff,0,0,1,0,0,0,0,0,0,0
+7,01a25186-26bc-7133-ab40-181a1d2b602b,task-000009,location_search_agent,2026-12-07T17:21:15.964093+00:00,True,0,0,1,11.0562,0.0771,0.0561,12.4317,tool_result,2,1,1,0,1,1,1,0,0,0
+8,01a25186-2d32-79b2-918d-5a8e88e45a18,task-000009,location_search_agent,2026-12-07T17:21:17.618423+00:00,True,0,0,1,17.1295,0.1017,0.4472,19.1678,tool_result,4,2,1,0,1,1,1,0,0,0
+9,01a25186-384a-7a51-a213-11d46e4ee1c6,task-000009,location_search_agent,2026-12-07T17:21:20.458008+00:00,True,0,0,1,15.0689,0.1288,0.4215,16.9934,tool_result,7,3,1,0,1,1,1,0,0,1
+10,01a25186-40a9-7f32-b111-58bb42294c32,task-000009,location_search_agent,2026-12-07T17:21:22.601221+00:00,True,0,0,1,10.6149,0.1226,0.3904,12.5696,tool_result,10,4,1,0,1,1,1,0,0,2
+11,01a25186-49b6-7d70-b0e2-51eba5c314df,task-000009,location_search_agent,2026-12-07T17:21:24.917700+00:00,True,0,0,1,12.5927,0.1573,0.4428,14.5845,tool_result,13,5,1,0,1,1,1,0,0,3
+12,01a25186-5275-7d00-951f-a8d24dc696a9,task-000009,travel_agent,2026-12-07T17:21:27.157522+00:00,True,0,0,1,29.852,0.1145,0.0954,31.5199,tool_result,6,1,0,0,1,1,2,0,0,0
+13,01a25186-5f5f-7521-b89a-17200fbffd1c,task-000009,travel_agent,2026-12-07T17:21:30.459360+00:00,True,0,0,1,11.574,0.1156,0.0748,13.0659,message_received,8,0,0,0,0,0,2,0,0,0
+14,01a25186-63fa-7f30-aa8b-bc8ca1a10b45,task-000009,local_expert_agent,2026-12-07T17:21:31.642147+00:00,True,0,0,1,12.0902,0.003,0.0892,13.4537,agent_handoff,0,0,1,0,0,0,0,0,0,0
+15,01a25186-6fb2-7e93-aae3-439b8f6cc555,task-000009,travel_agent,2026-12-07T17:21:34.642336+00:00,True,0,0,1,32.4898,0.1198,0.1107,34.3374,tool_result,10,1,0,0,1,1,3,0,0,0

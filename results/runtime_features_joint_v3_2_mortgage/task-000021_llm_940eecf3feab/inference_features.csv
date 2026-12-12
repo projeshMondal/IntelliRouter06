@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a21b76-00ec-7fd0-ae34-c7cf05bf1cde,task-000021,mortgage_agent,2026-11-27T05:24:08.044199+00:00,True,0,0,1,18.9773,0.0041,0.0294,20.6041,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a21b76-0680-7fa3-8327-08c4d08ca3f4,task-000021,credit_agent,2026-11-27T05:24:09.472034+00:00,True,0,0,1,13.7296,0.2243,0.0352,15.319,message_received,0,0,0,0,0,0,0,0,0,0
+3,01a21b76-1b9b-7a70-99f6-a39d937fb6f2,task-000021,credit_agent,2026-11-27T05:24:14.873767+00:00,True,0,0,1,17.3305,0.0729,0.2641,19.3486,tool_result,2,1,0,0,1,1,1,0,0,0
+4,01a21b76-2858-7d60-adea-de3b655c0fbc,task-000021,credit_agent,2026-11-27T05:24:18.129709+00:00,True,0,0,1,71.95,0.0953,0.2785,74.8404,tool_result,4,2,0,0,1,1,1,0,0,0
+5,01a21b76-2ee7-74b1-8c4b-0157bf85bdcf,task-000021,mortgage_agent,2026-11-27T05:24:19.812941+00:00,True,0,0,2,37.0369,0.0772,0.544,39.1297,tool_result,3,1,0,0,2,1,1,0,0,0
+6,01a21b76-3ff2-7ad0-bf4a-27852e90758b,task-000021,mortgage_agent,2026-11-27T05:24:24.178049+00:00,True,0,0,1,12.675,0.0954,0.1103,15.2698,message_received,6,0,0,0,0,0,1,0,0,0
+7,01a21b76-4380-7852-af84-2ae06bba6a86,task-000021,closing_agent,2026-11-27T05:24:25.088166+00:00,True,0,0,1,14.9997,0.0035,0.0608,17.0449,message_received,0,0,0,0,0,0,0,0,0,0
+8,01a21b76-5366-7651-91fd-0b150fa2a7d0,task-000021,closing_agent,2026-11-27T05:24:29.158964+00:00,True,0,0,1,13.1961,0.0715,0.0694,15.0912,tool_result,2,1,0,0,1,1,1,0,0,0
+9,01a21b76-5870-7d30-ac8d-9c2220cccc6f,task-000021,mortgage_agent,2026-11-27T05:24:30.448127+00:00,True,0,0,1,15.6688,0.1167,0.5252,18.2281,tool_result,8,1,0,0,1,1,2,0,0,0

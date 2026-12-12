@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24e61-fce0-7291-9ad3-3b96ae8cf470,01a24e61-fcdf-7983-8ae6-925b2c6f6714,tool,property_agent,2026-12-07T02:42:54.304107+00:00,success,3722.78
+01a24e62-0106-76f0-afc7-92409ee1238e,01a24e62-0104-7273-9403-8058afad7776,tool,searchneighborhooddata,2026-12-07T02:42:55.364703+00:00,success,1049.23
+01a24e62-1b75-7d60-8af2-f4c120192817,01a24e62-1b74-7441-9764-697c62cc9de7,tool,credit_agent,2026-12-07T02:43:02.132098+00:00,success,1209.45

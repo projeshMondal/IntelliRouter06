@@ -1,0 +1,142 @@
+{
+  "agents": [
+    {
+      "agent_id": "travel_agent",
+      "agent_name": "TravelAgent",
+      "agent_instruction": "You are an agent that helps user with travel planning. This includes getting travel locations based on cities or airports, getting travel availability, creating and updating travel reservations. You are to call on the other agents to perform these actions. Reject any requests that are outside of travel planning.",
+      "reachable_agents": [
+        {
+          "scenario": "Trigger this agent for weather information for the next day. Please include city or location to look up weather. Also mention the date for tomorrow as this agent can only look up weather for tomorrow.",
+          "agent_id": "weather_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for questions related to location search.",
+          "agent_id": "location_search_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for booking rental car reservations.",
+          "agent_id": "car_rental_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent to book flights. To make reservations, please indicate whether economy or business class, the departure date, and the airports for departure and arrival.",
+          "agent_id": "flight_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for booking hotels. Please provide location and dates of arrival and departure.",
+          "agent_id": "hotel_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for help with trip budgeting.",
+          "agent_id": "travel_budget_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for restaurant recommendations.",
+          "agent_id": "restaurant_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent to get the latest information for events and attractions happening in an area.",
+          "agent_id": "local_expert_agent",
+          "context_sharing": true
+        },
+        {
+          "scenario": "Trigger this agent for booking airbnbs. Please provide location and dates of arrival and departure.",
+          "agent_id": "airbnb_agent",
+          "context_sharing": true
+        }
+      ],
+      "tools": []
+    },
+    {
+      "agent_id": "weather_agent",
+      "agent_name": "WeatherAgent",
+      "agent_instruction": "You are an agent that will help gather weather information about given locations and cities. This will include details about the temperature and any details about other conditions like wind, rain, or snow.",
+      "reachable_agents": [],
+      "tools": [
+        "Weather"
+      ]
+    },
+    {
+      "agent_id": "location_search_agent",
+      "agent_name": "LocationSearchAgent",
+      "agent_instruction": "You are an agent that helps with location search. You will can look up nearby locations based on coordinates, return coordinates based on text input, or search for distance between two locations.",
+      "reachable_agents": [],
+      "tools": [
+        "LocationService"
+      ]
+    },
+    {
+      "agent_id": "car_rental_agent",
+      "agent_name": "CarAgent",
+      "agent_instruction": "You are an agent that helps with car rentals. This includes getting rental car locations based on cities or airports, getting car availability, creating and updating reservations.",
+      "reachable_agents": [],
+      "tools": [
+        "CarRental"
+      ]
+    },
+    {
+      "agent_id": "flight_agent",
+      "agent_name": "FlightAgent",
+      "agent_instruction": "You are an agent that manages flight bookings.",
+      "reachable_agents": [],
+      "tools": [
+        "BookFlight"
+      ]
+    },
+    {
+      "agent_id": "hotel_agent",
+      "agent_name": "HotelAgent",
+      "agent_instruction": "You are an agent that handles hotel reservations. This includes searching for hotels, creating and deleting reservations.",
+      "reachable_agents": [],
+      "tools": [
+        "BookHotel"
+      ]
+    },
+    {
+      "agent_id": "travel_budget_agent",
+      "agent_name": "BudgetAgent",
+      "agent_instruction": "You are an agent that decides whether the trip meets budget constraints. You will need to take into account the cost of travel and accomodation, and possibly other fares that may be expensed during the trip.",
+      "reachable_agents": [],
+      "tools": [
+        "Calculator"
+      ]
+    },
+    {
+      "agent_id": "restaurant_agent",
+      "agent_name": "RestaurantAgent",
+      "agent_instruction": "You are an agent that will recommend restaurants in a particular location. You will be responsible for getting details about restaurants including its operation hours and ratings.",
+      "reachable_agents": [],
+      "tools": [
+        "FoodDelivery_V2",
+        "RestaurantSearch"
+      ]
+    },
+    {
+      "agent_id": "local_expert_agent",
+      "agent_name": "LocalExpertAgent",
+      "agent_instruction": "You are an agent that curates local experiences for travel destinations. You recommend relevant events and activities while providing insider tips, and recent news to offer an authentic local perspective during the travel dates.",
+      "reachable_agents": [],
+      "tools": [
+        "Eventbrite",
+        "NewsSearch"
+      ]
+    },
+    {
+      "agent_id": "airbnb_agent",
+      "agent_name": "AirbnbAgent",
+      "agent_instruction": "You are an agent that handles Airbnb reservations. This includes searching for airbnbs, creating and deleting reservations.",
+      "reachable_agents": [],
+      "tools": [
+        "BookAirbnb"
+      ]
+    }
+  ],
+  "primary_agent_id": "travel_agent",
+  "human_id": "User"
+}

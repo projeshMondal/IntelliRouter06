@@ -1,0 +1,3 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a2512d-52ac-77f1-9f7e-3189593db705,01a2512d-52ab-7661-8194-880177f7f8fa,tool,LocalExpertAgent,2026-12-07T15:44:14.508176+00:00,success,2697.25
+01a2512d-55a0-7c92-b9e8-ba7b537832cc,01a2512d-559f-7293-89c4-9f8b9dee0e70,tool,searchevent,2026-12-07T15:44:15.263892+00:00,success,941.39

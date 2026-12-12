@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24f82-4c21-7cb3-ac49-dc35868eea7b,01a24f82-4c20-7da2-af28-f9294889f4b7,tool,RestaurantAgent,2026-12-07T07:57:48.961210+00:00,success,4150.68
+01a24f82-4c22-7560-9f2e-194fe1f99a22,01a24f82-4c20-7da2-af28-f9294889f4b7,tool,CarAgent,2026-12-07T07:57:48.962210+00:00,success,5209.2
+01a24f82-5229-7170-a32a-90dbbd676a9c,01a24f82-5228-7f20-af73-f1b9c767989b,tool,searchrestaurants,2026-12-07T07:57:50.505542+00:00,success,1037.5
+01a24f82-52cb-7d73-8bbc-3ada6c76af05,01a24f82-52ca-7333-930f-4285fc23a137,tool,getcaravailability,2026-12-07T07:57:50.666654+00:00,success,1254.11

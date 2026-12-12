@@ -1,0 +1,61 @@
+domain,task_id,policy,repeat,severity,code,detail
+travel,task-000001,always_slm,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000001,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000001,C22,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,C16,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,always_slm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000001,C21,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000009,C26,1,INFO,retained_output_limit,Original GSR unavailable; completion-adjusted quality = 0
+travel,task-000010,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000010,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000010,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000010,F14,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000010,always_llm,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000010,always_slm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,always_llm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,C21,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,C16,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000010,C22,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000013,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000013,F14,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000013,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000013,always_llm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000013,always_slm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000013,C16,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000013,C22,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000016,always_llm,1,INFO,retained_output_limit,Original GSR unavailable; completion-adjusted quality = 0
+mortgage,task-000016,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000016,C16,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000016,C22,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000018,C26,1,INFO,excluded_attempt,attempt_0001: APIConnectionError
+mortgage,task-000018,C26,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000018,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000024,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000024,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000024,always_slm,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000024,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000024,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000024,C21,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000024,C22,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000025,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000028,F19,1,INFO,excluded_attempt,attempt_0001: UserSimulatorError
+travel,task-000028,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000028,F14,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000028,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000028,C20,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000029,F19,1,REVIEW,assertion_report_nonboolean_or_empty,
+mortgage,task-000029,C19,1,REVIEW,assertion_report_nonboolean_or_empty,
+travel,task-000001,C22,1,REVIEW,benchmark_overhead_over_60s,134.597s outside measured workflow
+mortgage,task-000018,always_slm,1,REVIEW,workflow_over_120s,348.408s; retain unless external failure proven
+travel,task-000024,F19,1,REVIEW,benchmark_overhead_over_60s,73.006s outside measured workflow
+mortgage,task-000028,always_llm,1,REVIEW,benchmark_overhead_over_60s,66.800s outside measured workflow
+travel,task-000029,C20,1,REVIEW,benchmark_overhead_over_60s,114.053s outside measured workflow
+travel,task-000029,F19,1,REVIEW,benchmark_overhead_over_60s,77.346s outside measured workflow
+,,,,REVIEW,accepted_tool_errors,63 calls; see tool_error_calls.csv and tool_error_evidence.csv; no automatic exclusion
+,,,,REVIEW,slm_reported_tokens_above_context,41 calls; token totals alone do not prove truncation
+,,,,INFO,aws_cost_not_configured,Agent API cost only; AWS cost is not zero

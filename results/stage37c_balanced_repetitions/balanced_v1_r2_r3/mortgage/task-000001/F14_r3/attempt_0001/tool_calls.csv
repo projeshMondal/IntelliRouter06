@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a2517e-7d01-7ac3-b307-9faacc24f0d7,01a2517e-7d00-7332-9935-dbd1bb085e31,tool,property_agent,2026-12-07T17:12:53.759893+00:00,success,2871.57
+01a2517e-82b4-7131-80b2-1a5eb00a7f80,01a2517e-82b3-7680-b86e-590ac2e0d809,tool,calculatedistance,2026-12-07T17:12:55.220200+00:00,success,750.16
+01a2517e-8bc2-7bc2-8109-9d37cd174c7b,01a2517e-8bc1-7591-beec-42b816f75af7,tool,property_agent,2026-12-07T17:12:57.538217+00:00,success,2965.04
+01a2517e-8e48-7052-910e-9df86b368199,01a2517e-8e46-7ab1-bb94-dc2397fabde2,tool,searchbytext,2026-12-07T17:12:58.183787+00:00,success,1000.44

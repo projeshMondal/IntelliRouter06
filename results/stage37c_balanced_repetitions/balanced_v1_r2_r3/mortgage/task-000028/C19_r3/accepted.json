@@ -1,0 +1,12 @@
+{
+  "attempt": "attempt_0001",
+  "outcome": "scored",
+  "files": {
+    "routing_decisions.csv": "92e63227759b5fd1def215ed9bfb215d658003c1d96c486eeff0a96825f43002",
+    "routing_decisions.jsonl": "6abe8ab7d390e6c5c2eb672c42fe5d2dc318de83e3c8eec10ca6294db7a85003",
+    "graph_timing_events.csv": "3e7e736ba15c86ad27b516d2e34cbb8143e734c7c27718d1790df36d3871e8e2",
+    "tool_calls.csv": "8176da0952730f6bb3514ac97d7248d6cf7ca57ce31d01b78b9894a41862deba",
+    "workflow_summary.json": "62b613ee997e09890fa4938e728973b5ef4781df6ab2ee822d9e8fd4409b80a1",
+    "macs_metrics.json": "2add511acb597c33071dad2c8e67cf8a9b8b254cdfcfc4c9cccf29ba26599df7"
+  }
+}

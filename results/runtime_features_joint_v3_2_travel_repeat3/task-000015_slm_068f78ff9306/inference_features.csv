@@ -1,0 +1,11 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24464-f3dd-75c1-9a71-645c487db24f,task-000015,travel_agent,2026-12-05T04:09:56.442716+00:00,True,0,0,1,1.2046,0.0026,0.0307,2.3731,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24465-0998-7060-b12c-f6cc6ae6aee7,task-000015,airbnb_agent,2026-12-05T04:10:02.008986+00:00,True,0,0,1,1.272,0.0034,0.0341,2.624,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a24465-10a5-76e3-a465-5ced42f77f07,task-000015,airbnb_agent,2026-12-05T04:10:03.811041+00:00,True,0,0,1,18.8403,0.0932,0.0531,20.3475,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a24465-1801-7261-b2ac-733808ffb278,task-000015,travel_agent,2026-12-05T04:10:05.695979+00:00,True,0,0,1,19.0066,0.0866,0.0591,20.6828,tool_result,3,1,0,0,1,1,1,0,0,0
+5,01a24465-3361-7ca3-a5e7-20c627cfa885,task-000015,travel_agent,2026-12-05T04:10:12.697767+00:00,True,0,0,1,11.7794,0.088,0.0589,13.431,message_received,5,0,0,0,0,0,1,0,0,0
+6,01a24465-3feb-7970-a1e1-5fe70a09e495,task-000015,travel_budget_agent,2026-12-05T04:10:15.913748+00:00,True,0,0,1,17.595,0.0049,0.053,21.3359,agent_handoff,0,0,1,0,0,0,0,0,0,0
+7,01a24465-469d-7853-9828-00aeb947ff61,task-000015,travel_budget_agent,2026-12-05T04:10:17.628172+00:00,True,0,0,1,11.7768,0.0958,0.0651,13.2335,tool_result,2,1,1,0,1,1,1,0,0,0
+8,01a24465-50de-77e2-90b8-cd7a190f4fae,task-000015,travel_agent,2026-12-05T04:10:20.254435+00:00,True,0,0,1,21.2167,0.11,0.0817,23.0208,tool_result,8,1,0,0,1,1,2,0,0,0
+9,01a24465-61aa-7d32-ba87-052d0980a727,task-000015,travel_agent,2026-12-05T04:10:24.554410+00:00,True,0,0,1,16.3829,0.1376,0.0626,18.1945,message_received,10,0,0,0,0,0,2,0,0,0
+10,01a24465-8f51-7553-88c3-bd3652d32075,task-000015,travel_agent,2026-12-05T04:10:36.239058+00:00,True,0,0,1,20.3992,0.1268,0.0844,22.3295,message_received,12,0,0,0,0,0,2,0,0,0

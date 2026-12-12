@@ -1,0 +1,4 @@
+domain,task_id,policy,repeat,status
+travel,task-000010,F19,1,accepted
+travel,task-000016,C21,1,accepted
+travel,task-000016,C19,1,accepted

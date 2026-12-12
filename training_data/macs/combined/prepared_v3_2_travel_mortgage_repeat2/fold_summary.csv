@@ -1,0 +1,6 @@
+fold,train_samples,validation_samples,train_scenarios,validation_scenarios,validation_travel_samples,validation_mortgage_samples,validation_travel_scenarios,validation_mortgage_scenarios,validation_scenario_ids,validation_gap_mean,constant_training_features
+0,2454,574,32,8,298,276,4,4,mortgage::task-000005;mortgage::task-000019;mortgage::task-000021;mortgage::task-000030;travel::task-000017;travel::task-000020;travel::task-000022;travel::task-000027,0.08621428571428573,
+1,2451,577,32,8,313,264,4,4,mortgage::task-000004;mortgage::task-000014;mortgage::task-000023;mortgage::task-000026;travel::task-000005;travel::task-000015;travel::task-000021;travel::task-000023,0.10876256499133449,
+2,2341,687,32,8,273,414,4,4,mortgage::task-000006;mortgage::task-000007;mortgage::task-000011;mortgage::task-000012;travel::task-000011;travel::task-000012;travel::task-000014;travel::task-000030,0.1589374090247453,
+3,2395,633,32,8,419,214,4,4,mortgage::task-000003;mortgage::task-000008;mortgage::task-000022;mortgage::task-000027;travel::task-000006;travel::task-000007;travel::task-000008;travel::task-000019,0.11393838862559243,
+4,2471,557,32,8,330,227,4,4,mortgage::task-000002;mortgage::task-000015;mortgage::task-000017;mortgage::task-000020;travel::task-000002;travel::task-000003;travel::task-000004;travel::task-000026,0.13092549371633752,

@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "schema_version": "branch_ablation_repeat3_report_v1",
+  "prepared_manifest_sha256": "689b00d5111d8031f781c41c6acb0bf40361ad219ba0153ac0f77e0bf41f6c0e",
+  "repeat2_manifest_sha256": "578452664ced658a16f3a4a74cc62f1681063844fa62994bf859e4651a8ec977",
+  "model_config": {
+    "embedding_units": [
+      32,
+      16
+    ],
+    "graph_units": [
+      16,
+      16
+    ],
+    "shared_units": [
+      32,
+      16
+    ],
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "mse"
+  },
+  "train_config": {
+    "seed": 42,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch_size": 32,
+    "inner_fraction": 0.25,
+    "verbose": 1
+  },
+  "weighting": "unweighted",
+  "ridge_alpha": 1.0,
+  "tolerances": [
+    0.0,
+    0.05
+  ],
+  "implementation_sha256": "ca59b4cc359d17443537227b441119b28290a66f043dd8eff5d68b00883c2852",
+  "base_implementation_sha256": "cb61816cd0e60becc8854e36bd0d8f05fccb1a8804c95e8d892ef7d4c66a70a2",
+  "ablation_implementation_sha256": "30fc532aa9821b1d9e95eb06e564e86a9e3a9819f2398c78bd2d4dfa2f5b8e77",
+  "keras_version": "3.15.1",
+  "backend": "tensorflow",
+  "numpy_version": "2.5.3",
+  "sklearn_version": "1.9.1",
+  "configuration_manifests": {
+    "M1_trigger": "a4c54ec1b1b8555e777cab900ea997d5b39c6884197679a9edec96f67a102d90",
+    "M2_trigger_history": "8b1ce5eb3aa5fc26557430d5d41dc9b51fb54ea32ac01510b746fd89cc787e63",
+    "M3_trigger_graph_G9": "6eebf54df8c69b30ff110d2d7927066f420c31ae0794658ee2b9bda79a74dc66",
+    "M4_full_G9": "bdc679df484b9bf5bc75471a7065e85e92357f7d43d63b5f0d15b2b17c4d4d9d",
+    "M5_graph_only_G9": "fd1a932acb5ba3067fc60bf26fa5cd86c290c59457f7462be26a1826bc9f87d7",
+    "M3_trigger_graph_G10": "cc819be469117cfb8fbd52ee0510622abd8bdcbdc0e2fbad1e4cce2abf1f2462",
+    "M4_full_G10": "1bb0493ac7adae3def73b16ca0655ff9519caaee513c52c525abd9d855bf41f8",
+    "M5_graph_only_G10": "992e637e39b47dec6137ce17a45e0e55cc8cc71b3310df7a24bb9603b2966d8f"
+  },
+  "reference_manifest_sha256": "aee26f5708f818ca714a0f5f660e5b4584abf7659f44d754953221c7aafd900b",
+  "reference_environment_matches": true,
+  "rows": 4171,
+  "matched_rows": 3028,
+  "fold_count": 5,
+  "artifact_sha256": {
+    "branch_effects.csv": "a5477c85f3d717b2b078251192cd9fc0dad0e81ca9e0968f253c0ce377625374",
+    "domain_metrics.csv": "007020aecde11c27981ef47fb1bbe62fb011ed6fe5a4fc93d99b03d0899f9605",
+    "domain_routing_metrics.csv": "1918f6be02aabee8dce3342a51425215ccdaa6dd302ef7ec2eb87e6544486fa5",
+    "fold_metrics.csv": "4e9d68d077e4a58feedf833f50e30489b67ee98a6920286f65d641eca751acfc",
+    "fold_routing_metrics.csv": "001b032c5e7d79f20cebe8b108cb4ffcbf6dab1ea1c2bb6aeaf5c0ed994221bd",
+    "full_cohort_regression.csv": "fa5e0ed53edebd20c56d0e103094395c23a0d1ca93e2217a8b365040c415fe02",
+    "full_cohort_routing.csv": "75a7bad33bc8790f8b9bc9d811c019a2043cf6251f2fbcb2c8a7677a50202141",
+    "graph_feature_effects.csv": "bbd42688b0e0e0baa4f1f898e2311a0a3f10b582e6c2d8f02950b2a75539c200",
+    "matched_repeat2_regression.csv": "fa03f4ae8537c92fd0021db3bdfb9c25a3dd1510c53e1e0feea963ff15760b07",
+    "matched_repeat2_routing.csv": "2d8f68cf656a3b0f51ef04f3ef5069db477f49a28f64204ea9d137f1b9ec280e",
+    "model_summary.csv": "bd2d422eafe0bf7f52252448957108134ee4aaf079c8294bd8a10bd75e4b037f",
+    "oof_predictions.csv": "5f10ac94779cc05ae17c5cedae6577b07b17854788887ee97d79ebe2042a0bac",
+    "overfitting_diagnostics.csv": "8f9e866c11d4c7c635a23cfe63490281f70274ee2e0eb2b681426bbacc1f6a0d",
+    "routing_summary.csv": "06dc65285713bf3d3dfd6d891c14359844aa174a44889f43f63dee8ed60c4c31",
+    "scenario_metrics.csv": "7b17004c155760641445c84ebed6b6333e28a7d8efe0b3e1cd1a28b5b87cf597",
+    "scenario_routing_metrics.csv": "3fa0990a7800a45f8b1d00b6ebe6a8984365e5551e2e1401d3d170ecd6fe244b"
+  },
+  "limitations": [
+    "Development OOF only. No held-out workflows or model APIs.",
+    "R2 vs R3 matched rows control evaluation cohort, not seed variability or label noise.",
+    "Retrospective routing uses paired step telemetry, not live workflow quality/cost/latency."
+  ]
+}

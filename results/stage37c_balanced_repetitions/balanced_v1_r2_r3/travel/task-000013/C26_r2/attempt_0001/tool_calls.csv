@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250fe-64d0-7f23-8a97-5e56d52d2883,01a250fe-64cf-7c13-b95a-6fe26d92adfd,tool,LocationSearchAgent,2026-12-07T14:52:58.959568+00:00,success,1412.48
+01a250fe-73de-76b1-8b1d-aa55bf3ac6f9,01a250fe-73dd-7db2-bd8c-b4ed92476294,tool,LocationSearchAgent,2026-12-07T14:53:02.814600+00:00,success,3882.3
+01a250fe-79c2-7b43-8a5f-00f8de101e8e,01a250fe-79c0-7bf1-8ecf-de4acdc037ea,tool,searchbytext,2026-12-07T14:53:04.320661+00:00,success,691.36
+01a250fe-79c3-7051-aefa-8d5d7db3556d,01a250fe-79c0-7bf1-8ecf-de4acdc037ea,tool,searchbytext,2026-12-07T14:53:04.323336+00:00,success,962.97
+01a250fe-8dee-75d1-b163-a2aac5dbf687,01a250fe-8dec-7072-b1bd-47f0c8bfdb22,tool,RestaurantAgent,2026-12-07T14:53:09.485254+00:00,success,3775.23
+01a250fe-950f-70c1-a0e8-1bf4aec1a18c,01a250fe-950e-7bc2-9832-75de2ee59b19,tool,searchrestaurants,2026-12-07T14:53:11.311550+00:00,success,871.56

@@ -1,0 +1,6 @@
+configuration,fold,candidate,graph_log,params,status,warnings,mean_budget_regret,mean_budget_critical_error,mean_budget_macro_regret,mae,selected
+C5,0,3,False,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 200}",PASS,,0.05175087064676618,0.06368159203980099,0.04752104200528099,0.18169862377294255,True
+C5,1,3,False,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 200}",PASS,,0.051895853658536585,0.046585365853658536,0.04367522033098034,0.17534331368862074,True
+C5,2,7,True,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 200}",PASS,,0.0551982905982906,0.038974358974358976,0.039396811857203805,0.1633140590391822,True
+C5,3,6,True,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 5, ""n_estimators"": 200}",PASS,,0.051154895104895105,0.046153846153846156,0.04416328561255166,0.175753795211283,True
+C5,4,7,True,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 200}",PASS,,0.04933988764044944,0.0657303370786517,0.039530265503075236,0.18374051072916361,True

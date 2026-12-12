@@ -1,0 +1,24 @@
+{
+  "version": "33_v2",
+  "domain": "travel",
+  "task_id": "task-000004",
+  "workflow_repeats": 1,
+  "replay_repeats": 3,
+  "replay_sources": [
+    "aws_a10g",
+    "gpt_4_1_mini"
+  ],
+  "max_replay_requests": 16,
+  "run_replay": true,
+  "save_replay_requests": false,
+  "slm_model": "qwen2.5:7b",
+  "llm_model": "gpt-4.1-mini",
+  "slm_context": 8192,
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "max_invocations": 5,
+  "router_seed": 42,
+  "tool_model": "gemini-2.5-flash",
+  "user_model": "gemini-2.5-flash",
+  "evaluator_model": "gemini-3.8-flash"
+}

@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24490-e757-7df0-ad6a-5d862d224d63,task-000002,mortgage_agent,2026-12-05T04:57:56.817343+00:00,True,0,0,1,1.4149,0.0025,0.0269,2.3775,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24490-ef88-73f0-b73d-265b4e33978f,task-000002,payment_agent,2026-12-05T04:57:58.919318+00:00,True,0,0,1,0.8289,0.0031,0.0369,1.6525,message_received,0,0,0,0,0,0,0,0,0,0
+3,01a24491-0074-7c51-9a85-75383150983b,task-000002,payment_agent,2026-12-05T04:58:03.251607+00:00,True,0,0,3,30.3279,0.126,0.4387,32.8424,tool_result,5,1,0,0,3,1,1,0,0,0
+4,01a24491-09f4-7f00-9999-fe4bad97197e,task-000002,payment_agent,2026-12-05T04:58:05.682714+00:00,True,0,0,1,12.436,0.115,0.3417,14.3606,tool_result,9,2,0,0,1,1,1,0,0,0
+5,01a24491-0eec-74d0-89b9-c2ed8bee022b,task-000002,mortgage_agent,2026-12-05T04:58:06.956223+00:00,True,0,0,1,18.0814,0.0766,0.544,20.2555,tool_result,2,1,0,0,1,1,1,0,0,0
+6,01a24491-18b8-7410-bab8-3f56a54d023f,task-000002,mortgage_agent,2026-12-05T04:58:09.462932+00:00,True,0,0,1,15.5598,0.1018,0.0538,16.9899,message_received,4,0,0,0,0,0,1,0,0,0
+7,01a24491-1cd9-7881-99c1-3e165574fd5c,task-000002,closing_agent,2026-12-05T04:58:10.521073+00:00,True,0,0,1,14.9422,0.0036,0.3237,16.5131,message_received,0,0,0,0,0,0,0,0,0,0
+8,01a24491-248a-7e52-8ebd-6ab5f5d77f41,task-000002,closing_agent,2026-12-05T04:58:12.475514+00:00,True,0,0,1,16.5688,0.089,0.0644,18.0576,tool_result,2,1,0,0,1,1,1,0,0,0
+9,01a24491-2a8f-7323-b549-c43b24dde2e6,task-000002,mortgage_agent,2026-12-05T04:58:14.030784+00:00,True,0,0,1,20.579,0.1176,0.6498,23.0501,tool_result,6,1,0,0,1,1,2,0,0,0

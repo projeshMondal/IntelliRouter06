@@ -1,0 +1,14 @@
+{
+  "output_file": "mortgage_C22_20261207_001256.jsonl",
+  "timestamp": "20261207_001256",
+  "n_tasks": 1,
+  "n_repeats": 1,
+  "total_iterations": 1,
+  "lines_written": 1,
+  "include_traces": true,
+  "include_config": true,
+  "include_eval": true,
+  "include_task": true,
+  "include_usage": true,
+  "validation_enabled": true
+}

@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250d3-c2d1-78d2-89db-cc34ebd4f771,01a250d3-c2cf-7422-a5cd-e44cde12426d,tool,WeatherAgent,2026-12-07T14:06:24.977117+00:00,success,3894.97
+01a250d3-c7dd-7fa3-b15a-698659d106cb,01a250d3-c7dc-7b43-a0db-81689fd666ea,tool,gettomorrowweatherbycity,2026-12-07T14:06:26.269415+00:00,success,741.43
+01a250d3-e307-7813-95d5-3e9e05b205ea,01a250d3-e306-7430-a7f7-6b6d497c82f1,tool,LocationSearchAgent,2026-12-07T14:06:33.222557+00:00,success,7986.85
+01a250d3-e7a7-7bc1-ac31-1780a0df0009,01a250d3-e7a6-7922-9c1a-7d0965e774d4,tool,searchbytext,2026-12-07T14:06:34.407123+00:00,success,696.54
+01a250d3-eeec-7310-adeb-37c2f009ab94,01a250d3-eeeb-7ca3-b1f3-9472ae337542,tool,searchbycoordinates,2026-12-07T14:06:36.268355+00:00,success,971.98
+01a250d3-f782-7cc0-b51d-6d22e9d5bf96,01a250d3-f781-7211-bc51-10367c8360a3,tool,searchbytext,2026-12-07T14:06:38.466344+00:00,success,788.7

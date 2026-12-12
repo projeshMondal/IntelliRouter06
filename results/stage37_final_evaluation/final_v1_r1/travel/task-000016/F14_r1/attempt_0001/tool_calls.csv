@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24d1d-b480-77a1-a5d3-92c3b927f826,01a24d1d-b47e-7e12-bd46-318c10eb13f7,tool,LocalExpertAgent,2026-12-06T20:48:42.111839+00:00,success,4264.22
+01a24d1d-b9a0-74d2-a286-0b994a526002,01a24d1d-b99d-7a00-a285-72a37ecab2a0,tool,searchevent,2026-12-06T20:48:43.423892+00:00,success,1414.64
+01a24d1d-d32a-7922-beea-fc6ed47e2cd2,01a24d1d-d327-7120-8291-37256de1ece6,tool,CarAgent,2026-12-06T20:48:49.960743+00:00,success,3630.17
+01a24d1d-d73a-7dd0-96b1-053829736cee,01a24d1d-d738-7c02-9670-e26eceb0e120,tool,viewreservation,2026-12-06T20:48:51.001660+00:00,success,803.24

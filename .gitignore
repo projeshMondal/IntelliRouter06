@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.pem
+*.key
+# Third-party checkouts fetched separately at pinned commits
+/MASEval/
+/multiagent-collab-scenario-benchmark/

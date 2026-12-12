@@ -1,0 +1,19 @@
+{
+  "total_tasks": 1,
+  "scored_tasks": 1,
+  "successful_tasks": 0,
+  "success_rate": 0.0,
+  "mean_metrics": {
+    "user_gsr": 0.0,
+    "user_partial_gsr": 0.3333333333333333,
+    "system_gsr": 1.0,
+    "system_partial_gsr": 1.0,
+    "overall_gsr": 0.0,
+    "overall_partial_gsr": 0.6,
+    "supervisor_gsr": 0.0
+  },
+  "excluded": {},
+  "status_counts": {
+    "success": 1
+  }
+}

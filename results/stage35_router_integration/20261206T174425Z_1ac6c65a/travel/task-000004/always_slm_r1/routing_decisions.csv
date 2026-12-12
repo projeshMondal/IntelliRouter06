@@ -1,0 +1,9 @@
+policy,backend,decision_status,score,threshold,fallback_reason,decision_ms,inference_id,api_status,actual_backend,actual_model,api_latency_ms,prompt_tokens,completion_tokens,cached_input_tokens,finish_reason,dispatch_adapter_ms,estimated_agent_api_cost_usd
+always_slm,slm,fixed,,,,0.0,01a24c75-6330-7cb2-a3b3-831934a8f25a,ok,slm,qwen2.5:7b,1024.92,624,31,5,tool_calls,1025.2796999993734,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-6737-7cc2-98f1-09e14f44efe6,ok,slm,qwen2.5:7b,944.98,552,50,5,tool_calls,945.1096999982838,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-6db2-7672-b958-7054ad888e6e,ok,slm,qwen2.5:7b,885.49,668,55,571,stop,885.6064999999944,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-712b-7c73-90f2-e226d2af49da,ok,slm,qwen2.5:7b,919.84,725,55,638,stop,919.9567000032403,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-7752-7350-b288-354eeeb27820,ok,slm,qwen2.5:7b,742.58,829,42,779,tool_calls,742.7356999833137,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-7a3d-78f3-bf32-e5fd5b890996,ok,slm,qwen2.5:7b,1090.51,753,59,5,tool_calls,1090.6374999904074,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-8138-7751-9496-e0c27effe6eb,ok,slm,qwen2.5:7b,1036.08,868,69,767,stop,1036.2099999911152,0.0
+always_slm,slm,fixed,,,,0.0,01a24c75-8548-7691-94bc-35c1923ebfc5,ok,slm,qwen2.5:7b,1072.76,955,68,843,stop,1072.926600027131,0.0

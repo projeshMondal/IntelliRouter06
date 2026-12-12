@@ -1,0 +1,2 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a25175-8290-72b1-a97f-ff59d9aa0eb6,01a25175-828f-7f91-89f5-af7aab74f099,tool,property_agent,2026-12-07T17:03:05.359323+00:00,success,1624.25

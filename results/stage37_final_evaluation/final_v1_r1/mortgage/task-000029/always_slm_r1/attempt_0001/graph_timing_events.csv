@@ -1,0 +1,17 @@
+run_id,phase,duration_ms
+01a24ea0-cda0-7b62-8824-b29dc5beb353,graph_on_chain_start_ms,0.0108
+01a24ea0-cda2-7063-986a-0998d5dcfc4d,graph_on_chain_start_ms,0.0066
+01a24ea0-cda3-70c0-80ea-6191316dd266,graph_pre_callback_ms,0.2621
+01a24ea0-cda3-70c0-80ea-6191316dd266,post_callback_total_ms,0.1206
+01a24ea0-d403-7812-8ee5-d154b4b15d06,graph_on_chain_start_ms,0.0083
+01a24ea0-d403-7812-8ee5-d154b4b15d06,graph_on_chain_end_ms,0.0057
+01a24ea0-cda2-7063-986a-0998d5dcfc4d,graph_on_chain_end_ms,0.004
+01a24ea0-cda0-7b62-8824-b29dc5beb353,graph_on_chain_end_ms,0.0163
+01a24ea0-d667-7c92-b6c7-17eb8be653a4,graph_on_chain_start_ms,0.0111
+01a24ea0-d669-7c32-b10c-0c871bb85d31,graph_on_chain_start_ms,0.0065
+01a24ea0-d669-7c32-b10c-0c9a89800572,graph_pre_callback_ms,0.1828
+01a24ea0-d669-7c32-b10c-0c9a89800572,post_callback_total_ms,0.2527
+01a24ea0-e17e-79e1-8f31-849ef74337a6,graph_on_chain_start_ms,0.0131
+01a24ea0-e17e-79e1-8f31-849ef74337a6,graph_on_chain_end_ms,0.0088
+01a24ea0-d669-7c32-b10c-0c871bb85d31,graph_on_chain_end_ms,0.006
+01a24ea0-d667-7c92-b6c7-17eb8be653a4,graph_on_chain_end_ms,0.0113

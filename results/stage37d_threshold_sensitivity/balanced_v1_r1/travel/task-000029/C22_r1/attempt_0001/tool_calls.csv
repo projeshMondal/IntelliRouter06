@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24fb9-a3a8-7833-8a0e-0d7481f40c37,01a24fb9-a3a7-7a82-841c-4473f253858f,tool,CarAgent,2026-12-07T08:58:15.848096+00:00,error,0.18
+01a24fb9-b126-77f1-ac33-792cb9126da1,01a24fb9-b124-74c3-a46b-10495f40b6f2,tool,CarAgent,2026-12-07T08:58:19.301957+00:00,error,0.28
+01a24fb9-cb54-78f0-83b4-cf2a826738be,01a24fb9-cb53-7602-84da-c282057a7ede,tool,CarAgent,2026-12-07T08:58:26.004953+00:00,error,0.23

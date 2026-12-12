@@ -1,0 +1,11 @@
+feature
+history_event_count
+previous_same_scope_inferences
+delegation_depth
+active_sibling_delegations
+newly_visible_tool_results_in_scope
+distinct_new_producer_branches
+distinct_visible_producer_branches
+recent_execution_errors_last_5
+failed_visible_dependency_results
+equivalent_repeat_count_in_scope

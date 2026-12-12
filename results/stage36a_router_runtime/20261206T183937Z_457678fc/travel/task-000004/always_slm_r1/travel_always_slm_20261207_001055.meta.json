@@ -1,0 +1,14 @@
+{
+  "output_file": "travel_always_slm_20261207_001055.jsonl",
+  "timestamp": "20261207_001055",
+  "n_tasks": 1,
+  "n_repeats": 1,
+  "total_iterations": 1,
+  "lines_written": 1,
+  "include_traces": true,
+  "include_config": true,
+  "include_eval": true,
+  "include_task": true,
+  "include_usage": true,
+  "validation_enabled": true
+}

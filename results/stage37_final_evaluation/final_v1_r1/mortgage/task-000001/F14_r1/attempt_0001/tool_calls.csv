@@ -1,0 +1,3 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24cfa-98b3-7e03-9502-e4a6d9e5e624,01a24cfa-98b0-70d0-91c5-099096d477ee,tool,property_agent,2026-12-06T20:10:21.234031+00:00,success,3664.42
+01a24cfa-9f3c-72a0-89b9-72efad75eaa2,01a24cfa-9f39-7c52-a82e-13d0f11d9cee,tool,calculatedistance,2026-12-06T20:10:22.906801+00:00,success,735.9

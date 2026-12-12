@@ -1,0 +1,22 @@
+# Direct versions recorded by the final evaluation manifest (not a full lock file).
+# Install in a separate Python 3.12 environment. MASEval source is pinned in UPSTREAMS.json.
+keras==3.15.1
+tensorflow==2.21.0
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+joblib==1.6.0
+langchain-core==1.6.6
+langgraph==1.2.12
+sentence-transformers==6.2.0
+openai==2.54.0
+# Additional direct imports; versions not captured by final manifest. Use the original local environment lock if available.
+matplotlib
+ipykernel
+jupyter
+python-dotenv
+requests
+google-genai
+langchain-google-genai
+smolagents
+pytest

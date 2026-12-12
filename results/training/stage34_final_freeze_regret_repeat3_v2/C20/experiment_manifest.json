@@ -1,0 +1,458 @@
+{
+  "status": "PASS",
+  "schema_version": "intellirouter_final_freeze_regret_repeat3_v2",
+  "spec": {
+    "model": "C20",
+    "kind": "classification",
+    "branches": [
+      "trigger",
+      "history"
+    ],
+    "weight_mode": "scenario_balanced",
+    "parameters": 6817,
+    "graph_log": false,
+    "historical_epochs": 3,
+    "historical_fold_epochs": [
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "pca_dim": 64,
+    "graph_columns": [],
+    "source_manifest_sha256": "febfe3e90292269706e8dd0eefa8401e53357ae089b082f2325959adcad623c1",
+    "score_kind": "one_minus_sigmoid"
+  },
+  "freeze_signature": {
+    "schema_version": "intellirouter_final_freeze_regret_repeat3_v2",
+    "models": [
+      "C19",
+      "C20",
+      "C21",
+      "C16",
+      "C22",
+      "C26",
+      "F19",
+      "F14"
+    ],
+    "specs": {
+      "C19": {
+        "model": "C19",
+        "kind": "classification",
+        "branches": [
+          "trigger"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 3697,
+        "graph_log": false,
+        "historical_epochs": 5,
+        "historical_fold_epochs": [
+          3,
+          5,
+          5,
+          3,
+          5
+        ],
+        "pca_dim": 64,
+        "graph_columns": [],
+        "source_manifest_sha256": "fc641aeb1b0a188bd2ca8bd6de80672749a6c8dc1d94cbd00cbe33275ec487b8",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "C20": {
+        "model": "C20",
+        "kind": "classification",
+        "branches": [
+          "trigger",
+          "history"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 6817,
+        "graph_log": false,
+        "historical_epochs": 3,
+        "historical_fold_epochs": [
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "pca_dim": 64,
+        "graph_columns": [],
+        "source_manifest_sha256": "febfe3e90292269706e8dd0eefa8401e53357ae089b082f2325959adcad623c1",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "C21": {
+        "model": "C21",
+        "kind": "classification",
+        "branches": [
+          "trigger",
+          "graph"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 4657,
+        "graph_log": false,
+        "historical_epochs": 4,
+        "historical_fold_epochs": [
+          3,
+          4,
+          7,
+          4,
+          5
+        ],
+        "pca_dim": 64,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "7d6c799088feaa05c5f8fd38f6815bb52a2954da2bc6cb913da468e6dd59d31a",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "C16": {
+        "model": "C16",
+        "kind": "classification",
+        "branches": [
+          "graph"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 1537,
+        "graph_log": false,
+        "historical_epochs": 13,
+        "historical_fold_epochs": [
+          4,
+          3,
+          13,
+          20,
+          26
+        ],
+        "pca_dim": null,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "69e38e740162972de90a8b034820945683eb39a6cf53a5284449101c72dbf142",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "C22": {
+        "model": "C22",
+        "kind": "classification",
+        "branches": [
+          "trigger",
+          "history",
+          "graph"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 7777,
+        "graph_log": false,
+        "historical_epochs": 5,
+        "historical_fold_epochs": [
+          5,
+          4,
+          7,
+          4,
+          7
+        ],
+        "pca_dim": 64,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "5456ef010905dbd7cce0d5647416988ef546f5925c8771f79856a15c8dc166f7",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "C26": {
+        "model": "C26",
+        "kind": "classification",
+        "branches": [
+          "trigger",
+          "history",
+          "graph"
+        ],
+        "weight_mode": "regret_only",
+        "parameters": 7777,
+        "graph_log": true,
+        "historical_epochs": 3,
+        "historical_fold_epochs": [
+          4,
+          3,
+          3,
+          5,
+          2
+        ],
+        "pca_dim": 64,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "b719871464af6c5ad06873f706f7b9ef18e77b13f2a945cfb018b5e424e6a7ee",
+        "score_kind": "one_minus_sigmoid"
+      },
+      "F19": {
+        "model": "F19",
+        "kind": "regression",
+        "branches": [
+          "graph"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 1537,
+        "graph_log": true,
+        "historical_epochs": 7,
+        "historical_fold_epochs": [
+          23,
+          4,
+          1,
+          15,
+          7
+        ],
+        "pca_dim": null,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "07aef7392f2da385fa547241c87027c010da4ca36b2197d0e36bab13bb1657f2",
+        "score_kind": "predicted_quality_gap"
+      },
+      "F14": {
+        "model": "F14",
+        "kind": "regression",
+        "branches": [
+          "trigger",
+          "history",
+          "graph"
+        ],
+        "weight_mode": "scenario_balanced",
+        "parameters": 7777,
+        "graph_log": true,
+        "historical_epochs": 4,
+        "historical_fold_epochs": [
+          4,
+          6,
+          8,
+          2,
+          4
+        ],
+        "pca_dim": 64,
+        "graph_columns": [
+          "history_event_count",
+          "previous_same_scope_inferences",
+          "delegation_depth",
+          "active_sibling_delegations",
+          "newly_visible_tool_results_in_scope",
+          "distinct_new_producer_branches",
+          "distinct_visible_producer_branches",
+          "recent_execution_errors_last_5",
+          "failed_visible_dependency_results",
+          "equivalent_repeat_count_in_scope"
+        ],
+        "source_manifest_sha256": "baea21ea4e655406a5dfea3568773d74a511773a3b9aa87ed701ee12fd0450d3",
+        "score_kind": "predicted_quality_gap"
+      }
+    },
+    "policy": {
+      "max_offload": 0.2,
+      "max_quality_drop": 0.0,
+      "max_cer_increase": 0.01
+    },
+    "epoch_policy": {
+      "min_epochs": 20,
+      "patience": 15,
+      "max_epochs": 100,
+      "budgets": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ]
+    },
+    "seed": 42,
+    "model_config": {
+      "embedding_units": [
+        32,
+        16
+      ],
+      "graph_units": [
+        16,
+        16
+      ],
+      "shared_units": [
+        32,
+        16
+      ],
+      "dropout": 0.2,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "loss": "mse"
+    },
+    "train_config": {
+      "seed": 42,
+      "max_epochs": 100,
+      "patience": 10,
+      "batch_size": 32,
+      "inner_fraction": 0.25,
+      "verbose": 1
+    },
+    "prepared_manifest_sha256": "689b00d5111d8031f781c41c6acb0bf40361ad219ba0153ac0f77e0bf41f6c0e",
+    "stage32_report_sha256": "49d27315429c0a075ff52934b83b7647b924d06da1838f671dbc1cc849a53f64",
+    "stage27_report_sha256": "1d678f3e817139aa9d6928092b4fc265bb7c8db6b644be52f5966ae502643214",
+    "implementation_sha256": "4e173897cd22f62d76929621908fe04bc8e6f8bb9af96442d90660d523aadd68",
+    "backend": "tensorflow",
+    "versions": {
+      "keras": "3.15.1",
+      "numpy": "2.5.3",
+      "pandas": "3.0.6",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    },
+    "heldout": {
+      "travel": [
+        "task-000001",
+        "task-000009",
+        "task-000010",
+        "task-000013",
+        "task-000016",
+        "task-000018",
+        "task-000024",
+        "task-000025",
+        "task-000028",
+        "task-000029"
+      ],
+      "mortgage": [
+        "task-000001",
+        "task-000009",
+        "task-000010",
+        "task-000013",
+        "task-000016",
+        "task-000018",
+        "task-000024",
+        "task-000025",
+        "task-000028",
+        "task-000029"
+      ]
+    }
+  },
+  "score_orientation": "lower_is_more_slm",
+  "score_threshold": 0.15802544355392456,
+  "inner_best_epochs": [
+    7,
+    3,
+    4,
+    4,
+    12
+  ],
+  "final_epochs": 4,
+  "training_rows": 4171,
+  "training_scenarios": 40,
+  "calibration_rows": 4171,
+  "calibration_selected": {
+    "offload_count": 589,
+    "offload_ratio": 0.14121313833613042,
+    "score_threshold": 0.15802544355392456,
+    "selected_quality": 0.7743187485015584,
+    "selected_critical_error_rate": 0.05370414768640614,
+    "api_cost_reduction": 0.13605705448629102,
+    "quality_delta_vs_llm": 2.0978182689979086e-05,
+    "cer_delta_vs_llm": 0.004795013186286265,
+    "feasible": true,
+    "selected": true
+  },
+  "calibration_metrics": {
+    "rows": 4171,
+    "offload_ratio": 0.14121313833613042,
+    "selected_quality": 0.7743187485015584,
+    "regret_vs_best": 0.04536334212419084,
+    "selected_critical_error_rate": 0.05370414768640614,
+    "excess_gap_offload_rate": 0.1969439728353141,
+    "mean_selected_cost_usd": 0.0003746461759769808,
+    "sum_selected_cost_usd": 1.5626491999999867,
+    "api_cost_reduction": 0.13605705448629113,
+    "mean_selected_latency_ms": 1742.9534715895468,
+    "sum_selected_latency_ms": 7269858.93,
+    "scenario_macro_offload_ratio": 0.16931970675755625,
+    "scenario_macro_selected_quality": 0.8297689682455583,
+    "scenario_macro_regret_vs_best": 0.04061051787356951,
+    "scenario_macro_selected_critical_error_rate": 0.039986147876907144
+  },
+  "always_llm_metrics": {
+    "rows": 4171,
+    "offload_ratio": 0.0,
+    "selected_quality": 0.7742977703188684,
+    "regret_vs_best": 0.045384320306880846,
+    "selected_critical_error_rate": 0.048909134500119876,
+    "excess_gap_offload_rate": null,
+    "mean_selected_cost_usd": 0.0004336468952289581,
+    "sum_selected_cost_usd": 1.8087411999999843,
+    "api_cost_reduction": 0.0,
+    "mean_selected_latency_ms": 1585.4464900503478,
+    "sum_selected_latency_ms": 6612897.3100000005,
+    "scenario_macro_offload_ratio": 0.0,
+    "scenario_macro_selected_quality": 0.8299886925682536,
+    "scenario_macro_regret_vs_best": 0.040390793550874514,
+    "scenario_macro_selected_critical_error_rate": 0.03662431106031264
+  },
+  "final_in_sample_offload": 0.1534404219611604,
+  "final_in_sample_offload_is_not_validation": true,
+  "pca_variance": {
+    "trigger": 0.8417600989341736,
+    "history": 0.9149353504180908
+  },
+  "roundtrip_max_abs_difference": 0.0,
+  "single_step_max_abs_difference": 1.7881393432617188e-07,
+  "limitations": [
+    "All 40 development scenarios contributed to earlier model selection. Nested epoch-selected OOF calibration is development evidence, not an unbiased final test.",
+    "Epoch selection uses inner grouped validation; final refit uses median selected epoch. The optimal epoch can shift with training set size.",
+    "Thresholds derived from grouped OOF scores are transferred unchanged to models refitted on all 4171 development rows. Score-distribution shift can change realized offload and quality.",
+    "Quality and critical-error constraints are retrospective point estimates, not guarantees or statistical non-inferiority claims.",
+    "Weighted classifier output is a preference score (1 minus sigmoid), not a calibrated probability.",
+    "Costs are recorded model API costs; local/AWS compute costs and router overhead are excluded from development calibration."
+  ],
+  "artifact_sha256": {
+    "calibration_metrics.csv": "70abe65e7316818e9d527aca5cce5d2e1202761692de1c22fa2fbd8ddcff72ed",
+    "calibration_oof.csv": "95dcec56818d2534d23a45abc2d453c3cf09145a850c720027bda54f2c149939",
+    "feature_preprocessor.joblib": "b90e83f2861657fedb1705466401d0253a4a8ccc883006f335d179c78105bb48",
+    "inner_epoch_metrics.csv": "30a22d484e40fda4bc3e309ebe55d97221bd02c1e6bd957f73ced3acab9739a1",
+    "model.keras": "36aae72020b3ef6215932d3d18163d167ff329b51a8e91420adca782f9d578d6",
+    "threshold_sweep.csv": "62ddde20035119a79c6e8b0af79daf660dfcd22fe690169307a207d1bc118822",
+    "training_history.json": "092a2f8b78df80ba209fc1c640a33d3f20eb4e8c67cf70ae2080d61dcc9dea11"
+  }
+}

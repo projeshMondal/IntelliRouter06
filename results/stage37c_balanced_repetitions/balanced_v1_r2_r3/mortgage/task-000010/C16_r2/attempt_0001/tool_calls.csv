@@ -1,0 +1,3 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250fb-4b63-7923-9371-a7a7f7d5a670,01a250fb-4b62-71c1-98de-901590b1c546,tool,property_agent,2026-12-07T14:49:35.842377+00:00,success,2981.46
+01a250fb-4f5b-7fe1-a5fb-484034622291,01a250fb-4f5a-7563-8ae7-614f2b24d093,tool,searchrealestatelistings,2026-12-07T14:49:36.858872+00:00,success,523.02

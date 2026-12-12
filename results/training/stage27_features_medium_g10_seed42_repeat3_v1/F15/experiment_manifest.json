@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "schema_version": "feature_cv_repeat3_v1",
+  "rows": 4171,
+  "fold_count": 5,
+  "stage26_manifest_sha256": "37211c2c680836013203e1387c38fb572ddd55ffea910ab8f711dc826cb70d84",
+  "stage26_signature": {
+    "prepared_manifest_sha256": "689b00d5111d8031f781c41c6acb0bf40361ad219ba0153ac0f77e0bf41f6c0e",
+    "repeat2_manifest_sha256": "578452664ced658a16f3a4a74cc62f1681063844fa62994bf859e4651a8ec977",
+    "model_config": {
+      "embedding_units": [
+        32,
+        16
+      ],
+      "graph_units": [
+        16,
+        16
+      ],
+      "shared_units": [
+        32,
+        16
+      ],
+      "dropout": 0.2,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "loss": "mse"
+    },
+    "train_config": {
+      "seed": 42,
+      "max_epochs": 100,
+      "patience": 10,
+      "batch_size": 32,
+      "inner_fraction": 0.25,
+      "verbose": 1
+    },
+    "weighting": "unweighted",
+    "ridge_alpha": 1.0,
+    "tolerances": [
+      0.0,
+      0.05
+    ],
+    "implementation_sha256": "ca59b4cc359d17443537227b441119b28290a66f043dd8eff5d68b00883c2852",
+    "base_implementation_sha256": "cb61816cd0e60becc8854e36bd0d8f05fccb1a8804c95e8d892ef7d4c66a70a2",
+    "ablation_implementation_sha256": "30fc532aa9821b1d9e95eb06e564e86a9e3a9819f2398c78bd2d4dfa2f5b8e77",
+    "keras_version": "3.15.1",
+    "backend": "tensorflow",
+    "numpy_version": "2.5.3",
+    "sklearn_version": "1.9.1"
+  },
+  "implementation_sha256": "8a52e3e99e78241f057abf0ccfcbbc0ef3bd6cf323c65882b6108a1d8590b787",
+  "configuration": "F15",
+  "features": {
+    "parent": "M3_trigger_graph_G10",
+    "graph_log": true,
+    "pca_dim": null,
+    "weighting": "unweighted"
+  },
+  "branches": [
+    "trigger",
+    "graph"
+  ],
+  "graph_dim": 10,
+  "artifact_sha256": {
+    "fold_0/feature_preprocessor.joblib": "873ce444a384d2dc3fca4b3d135971d77d94e7f5c8f364fd9f1c2abb910fe7f7",
+    "fold_0/model.keras": "806871438c13fe9ab7027a9965aaafddb2a9217eccbc4888581e48a556a24043",
+    "fold_0/training_history.json": "3420ef7c3800b07e4be6ad1d26838416ccf81129652d80b8b4f420e2b5262db9",
+    "fold_1/feature_preprocessor.joblib": "692e4e7bdff8637b44f7970d4253df34958b68e55b427e6482c232dbbdc19aba",
+    "fold_1/model.keras": "7795d9dd5fa7d1f81fdbd39f465f79270555a2ae7e2332763ff3891b1bf65d8f",
+    "fold_1/training_history.json": "4b4a0b17c4750b8fa5cfb99e92de28e99a36c025b93e5072ff4511929bed05d1",
+    "fold_2/feature_preprocessor.joblib": "71925c164130839ee62b6588d768c154fc5a49494795b81f4471262b24b45a8c",
+    "fold_2/model.keras": "b7bf2f08881dcaf6842619d53dc0444adda55cd1df5018ab5feca390328fb461",
+    "fold_2/training_history.json": "4261fd1fbb1f1c905ef663a0aae7f9d46f1d952ee3b4072c6f3bab31a29d22d0",
+    "fold_3/feature_preprocessor.joblib": "cef605afd678fbd71507a335c7df1d69959dfd018d6a9a6b2e20d3393db52b57",
+    "fold_3/model.keras": "001e8e9b1d067b2f582b2ef5eec90ead04e7eadd16d52245c8338834959995e1",
+    "fold_3/training_history.json": "927627af60e3f56b4393e23a9c16d3fb50d57b16fe9414c2cc5e5706eae35dbc",
+    "fold_4/feature_preprocessor.joblib": "5e5e489d4f28949a082650047f8cf987848a7c901af969e94cc0d8888f4e461a",
+    "fold_4/model.keras": "e1ac6f1098668add7341608f9c0971b1e401fcbe8622ed712f195f65a0bed61b",
+    "fold_4/training_history.json": "0886e5c7b8eec7aba31f6d88ee2b1cf442a8e18599a8dc1111f43e9ae2c67997",
+    "oof_predictions.csv": "9bc5057d43bf2f3167bde740b899433d92085825be9ed45bffe9acdae5ba4228",
+    "overfitting_diagnostics.csv": "e09018f4b29f1806590ef3c9306284788316565cbf8be57c4befb22893054fca"
+  }
+}

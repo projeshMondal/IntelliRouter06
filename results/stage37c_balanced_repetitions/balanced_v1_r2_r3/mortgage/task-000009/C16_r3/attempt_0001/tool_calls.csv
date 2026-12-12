@@ -1,0 +1,2 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a25188-3bbc-7870-944b-a8f116e0c414,01a25188-3bba-79b1-8f53-bbce1363e2cb,tool,getloanstatus,2026-12-07T17:23:32.411922+00:00,success,656.97

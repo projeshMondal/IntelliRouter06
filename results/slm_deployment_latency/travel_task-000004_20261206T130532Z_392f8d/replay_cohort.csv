@@ -1,0 +1,16 @@
+deployment,model,backend,repeat,call_id,request_sha256,status,latency_ms,input_tokens,output_tokens,finish_reason,source_workflow_status,request_id
+aws_a10g,qwen2.5:7b,slm,1,1,081b9f3ea90f708a01d756da3c9a394325e28c8e58559286ebb11d18db1e66c1,ok,926.09,624,31,tool_calls,completed,req_001
+aws_a10g,qwen2.5:7b,slm,1,2,590fb0616fab45546ce0c6ae1dadfd6ca9abee4d4a8a3ed0c0e5422d26e7adc2,ok,836.03,552,50,tool_calls,completed,req_002
+gpt_4_1_mini,gpt-4.1-mini,llm,1,2,a06418863230959012c07dddb50bf588e22f6f05dd87eb2fc081296e1744c1d0,ok,1337.87,390,28,tool_calls,completed,req_003
+aws_a10g,qwen2.5:7b,slm,1,3,2f993342d717566ca8c1ea9aa87b023144f095b33d30f4fe1acfa6e62d6cb7b4,ok,879.0,668,55,stop,completed,req_004
+gpt_4_1_mini,gpt-4.1-mini,llm,1,3,036242ce8705df02f7d04f62e8f2b108c618668506034ccf81868c1303ea2ccb,ok,1601.48,460,55,stop,completed,req_005
+aws_a10g,qwen2.5:7b,slm,1,4,6cac8fa16cac38626e95088080f5263576e9e91b7eda62399d3ab6686819b30e,ok,914.05,725,55,stop,completed,req_006
+gpt_4_1_mini,gpt-4.1-mini,llm,1,4,08625a9e8c5dcb43281ee9fff374acc5532341fc81af781bc856edaf70e61fe8,ok,1182.6,476,54,stop,completed,req_007
+aws_a10g,qwen2.5:7b,slm,1,5,1e5728d46b471e49a05d9e6c05a429e81692731e52947d518ef245d721d1bf5a,ok,754.11,827,44,tool_calls,completed,req_008
+gpt_4_1_mini,gpt-4.1-mini,llm,1,5,dd98013cba25877a0082c653dafda639f6f7f72f1dcfb116fe7c69eba636da3b,ok,1418.35,577,41,tool_calls,completed,req_009
+aws_a10g,qwen2.5:7b,slm,1,6,d26432bf8a9be395edc272c6b5d1b625f13dd453dde4af0af01a22061489b1da,ok,956.48,755,59,tool_calls,completed,req_010
+gpt_4_1_mini,gpt-4.1-mini,llm,1,6,e4e1a5fc28c06c5d87819151a1489621f234a242dbb8ce3abe9d7a2874e40399,ok,1124.32,553,33,tool_calls,completed,req_011
+aws_a10g,qwen2.5:7b,slm,1,7,95a247d362594c89f82ae00641c8d2aab8dd3049e86cd5156a0dd66f62fb949c,ok,1411.97,883,105,stop,completed,req_012
+gpt_4_1_mini,gpt-4.1-mini,llm,1,7,507598611426d2698f63c673b5d771de497b41103e40138e4cb3b342800c6352,ok,1524.91,633,60,stop,completed,req_013
+aws_a10g,qwen2.5:7b,slm,1,8,5ade50f5c6d32722899d4c371ef1210efc979fe16426560eaa022470f6ace1cf,ok,1467.65,991,105,stop,completed,req_014
+gpt_4_1_mini,gpt-4.1-mini,llm,1,8,561f402cc48b716053a1461aa8cd94a9a79783c22a7b1bc2df4fad4772be8904,ok,1262.66,685,54,stop,completed,req_015

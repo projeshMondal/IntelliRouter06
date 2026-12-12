@@ -1,0 +1,3 @@
+domain,task_id,deployment,repeat,benchmark_ms,status,scored_tasks,user_gsr,user_partial_gsr,system_gsr,system_partial_gsr,overall_gsr,overall_partial_gsr,supervisor_gsr,execution_ms,inference_count,slm_total_ms,slm_mean_ms,slm_p50_ms,slm_p95_ms,input_tokens,output_tokens,length_finishes,effective_tps
+travel,task-000004,laptop,1,32538.02330000326,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,16286.211400001775,8,12195.09,1524.38625,1582.245,2013.982,5899,412,0,33.784088514311904
+travel,task-000004,aws_a10g,1,22095.272000005934,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,11549.589800008107,8,7275.200000000001,909.4000000000001,936.49,1092.589,5890,402,0,55.256212887618204

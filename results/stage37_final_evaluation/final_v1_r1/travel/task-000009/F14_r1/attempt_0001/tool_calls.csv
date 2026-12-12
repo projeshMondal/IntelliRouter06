@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24d01-72e8-7f70-91d2-304459352ca2,01a24d01-72e6-7a61-b5b9-5ca6777bc60d,tool,WeatherAgent,2026-12-06T20:17:50.310662+00:00,success,3460.34
+01a24d01-780b-7df1-b78c-f1efd085e2fe,01a24d01-7809-7b90-9708-d48a0c8ba2c4,tool,gettomorrowweatherbylocation,2026-12-06T20:17:51.626327+00:00,success,768.97
+01a24d01-8f46-7370-8b1d-c89a0b3aa01a,01a24d01-8f44-7463-abfd-14ddc1529f83,tool,LocalExpertAgent,2026-12-06T20:17:57.573727+00:00,success,2676.7

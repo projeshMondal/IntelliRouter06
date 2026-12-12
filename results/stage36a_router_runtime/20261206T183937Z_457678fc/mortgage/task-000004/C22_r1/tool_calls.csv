@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24caa-5580-7f72-a44e-8bb737a2b3c0,01a24caa-557f-7ec0-a348-1db96874461d,tool,getloanstatus,2026-12-06T18:42:41.151653+00:00,success,519.08
+01a24caa-5f94-7623-ae2c-a1ce5bbfe9f3,01a24caa-5f93-7f33-ab21-f796ad4128fe,tool,credit_agent,2026-12-06T18:42:43.732918+00:00,success,2687.64
+01a24caa-62d2-7e32-bf67-ce09b9d8cef3,01a24caa-62d0-74d1-912f-f6daf744af30,tool,searchcreditreports,2026-12-06T18:42:44.561097+00:00,success,679.7

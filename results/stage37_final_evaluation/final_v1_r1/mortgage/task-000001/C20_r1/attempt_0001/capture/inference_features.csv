@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24cfb-e5c2-7be0-b2a2-8554495b5044,task-000001,mortgage_agent,2026-12-06T20:11:46.499060+00:00,True,0,0,1,35.0927,0.0055,0.0322,37.2557,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24cfb-ee97-7ab3-bfb9-cb473247a77b,task-000001,mortgage_agent,2026-12-06T20:11:48.750559+00:00,True,0,0,1,53.9814,0.1041,0.0555,56.1417,message_received,2,0,0,0,0,0,0,0,0,0
+3,01a24cfb-f5fb-7173-847c-be1af3865ae9,task-000001,property_agent,2026-12-06T20:11:50.649560+00:00,True,0,0,1,29.235,0.0088,0.0577,31.3836,message_received,0,0,0,0,0,0,0,0,0,0
+4,01a24cfc-00d0-7392-8b8b-4f2c10ee9487,task-000001,property_agent,2026-12-06T20:11:53.419764+00:00,True,0,0,2,50.1358,0.1869,0.4607,52.9815,tool_result,3,1,0,0,2,1,1,0,0,0
+5,01a24cfc-0a92-76c0-a194-503fe41f8306,task-000001,property_agent,2026-12-06T20:11:55.921603+00:00,True,0,0,1,51.7944,0.1893,0.5211,55.3035,tool_result,6,2,0,0,1,1,1,0,0,0
+6,01a24cfc-0f95-7b93-9244-370a3b2e3901,task-000001,mortgage_agent,2026-12-06T20:11:57.204357+00:00,True,0,0,1,60.7932,0.2494,0.5877,64.2765,tool_result,4,1,0,0,1,1,1,0,0,0
+7,01a24cfc-13f5-7a10-945a-93068611d57a,task-000001,property_agent,2026-12-06T20:11:58.324498+00:00,True,0,0,1,68.4092,0.0097,0.5587,87.2929,unknown,0,3,0,0,0,0,0,0,0,0
+8,01a24cfc-1e92-7b32-87f4-0e057be17d8e,task-000001,property_agent,2026-12-06T20:12:01.041786+00:00,True,0,0,1,53.8144,0.1569,0.589,57.7218,tool_result,2,4,0,0,1,1,1,0,0,0
+9,01a24cfc-2432-7ab1-8de0-ac478279cef3,task-000001,mortgage_agent,2026-12-06T20:12:02.482449+00:00,True,0,0,1,43.7593,0.1878,0.7251,47.2071,tool_result,6,2,0,0,1,1,1,0,0,0

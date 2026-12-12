@@ -1,0 +1,3 @@
+domain,task_id,policy,repeat,inference_id,backend,model,prompt_tokens,completion_tokens,api_latency_ms
+travel,task-000009,C26,1,01a24d00-a39e-7780-92c6-6310f6ddc84b,llm,gpt-4.1-mini,613,1024,9370.03
+travel,task-000016,always_llm,1,01a24d1e-1806-70b0-b961-f06afb1ed27f,llm,gpt-4.1-mini,689,1024,10648.96

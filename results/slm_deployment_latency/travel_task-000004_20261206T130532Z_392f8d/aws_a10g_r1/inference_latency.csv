@@ -1,0 +1,9 @@
+deployment,model,backend,repeat,call_id,request_sha256,status,latency_ms,input_tokens,output_tokens,finish_reason
+aws_a10g,qwen2.5:7b,slm,1,1,081b9f3ea90f708a01d756da3c9a394325e28c8e58559286ebb11d18db1e66c1,ok,926.09,624,31,tool_calls
+aws_a10g,qwen2.5:7b,slm,1,2,590fb0616fab45546ce0c6ae1dadfd6ca9abee4d4a8a3ed0c0e5422d26e7adc2,ok,836.03,552,50,tool_calls
+aws_a10g,qwen2.5:7b,slm,1,3,2f993342d717566ca8c1ea9aa87b023144f095b33d30f4fe1acfa6e62d6cb7b4,ok,879.0,668,55,stop
+aws_a10g,qwen2.5:7b,slm,1,4,6cac8fa16cac38626e95088080f5263576e9e91b7eda62399d3ab6686819b30e,ok,914.05,725,55,stop
+aws_a10g,qwen2.5:7b,slm,1,5,1e5728d46b471e49a05d9e6c05a429e81692731e52947d518ef245d721d1bf5a,ok,754.11,827,44,tool_calls
+aws_a10g,qwen2.5:7b,slm,1,6,d26432bf8a9be395edc272c6b5d1b625f13dd453dde4af0af01a22061489b1da,ok,956.48,755,59,tool_calls
+aws_a10g,qwen2.5:7b,slm,1,7,95a247d362594c89f82ae00641c8d2aab8dd3049e86cd5156a0dd66f62fb949c,ok,1411.97,883,105,stop
+aws_a10g,qwen2.5:7b,slm,1,8,5ade50f5c6d32722899d4c371ef1210efc979fe16426560eaa022470f6ace1cf,ok,1467.65,991,105,stop

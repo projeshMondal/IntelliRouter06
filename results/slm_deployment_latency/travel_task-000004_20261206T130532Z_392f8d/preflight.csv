@@ -1,0 +1,4 @@
+deployment,model,version,digest,context_length,resident_bytes,vram_bytes
+laptop,qwen2.5:7b,0.40.18,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,8192.0,5148633988.0,5148633988.0
+aws_a10g,qwen2.5:7b,0.40.21,845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e,8192.0,5148633988.0,5148633988.0
+gpt_4_1_mini,gpt-4.1-mini,,,,,

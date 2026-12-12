@@ -1,0 +1,9 @@
+policy,backend,decision_status,score,threshold,fallback_reason,decision_ms,inference_id,api_status,request_prepare_ms,actual_backend,actual_model,api_latency_ms,prompt_tokens,completion_tokens,cached_input_tokens,finish_reason,response_conversion_ms,dispatch_adapter_ms,graph_pre_callback_ms,post_callback_total_ms,snapshot_prepare_residual_ms,pre_inference_routing_ms,graph_post_residual_ms,estimated_agent_api_cost_usd
+always_slm,slm,fixed,,,,0.0,01a24ca7-e714-73b0-ac00-ce61e42a151c,ok,0.0030999945010989904,slm,qwen2.5:7b,904.61,624,31,623,tool_calls,0.11690001701936126,904.7597000026144,0.3936,0.1407,,,0.1407,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca7-eaa2-7640-9ee5-d78a6dd921b6,ok,0.0026999914553016424,slm,qwen2.5:7b,887.58,552,50,537,tool_calls,0.1264000020455569,887.740300007863,0.0945,0.1906,,,0.1906,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca7-f0a4-7802-89c8-62e6f11449bd,ok,0.017000013031065464,slm,qwen2.5:7b,758.74,641,44,571,stop,0.0771000050008297,758.8729000126477,0.2793,0.1388,,,0.1388,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca7-f39f-7592-a655-1e00422d8ee5,ok,0.00999998883344233,slm,qwen2.5:7b,834.56,714,48,638,stop,0.09029998909682035,834.6893999841996,0.1331,0.1521,,,0.1521,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca7-f9a3-75c3-98e3-307b6d178c8c,ok,0.014399993233382702,slm,qwen2.5:7b,727.5,816,41,761,tool_calls,0.12370001059025526,727.6685000106227,0.4503,0.1778,,,0.1778,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca7-fc80-76c2-bb3e-208988213620,ok,0.0028999929782003164,slm,qwen2.5:7b,959.6,753,59,725,tool_calls,0.09600000339560211,959.7298000007868,0.1077,0.188,,,0.188,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca8-0375-7501-9282-094e220b8e7d,ok,0.016499980119988322,slm,qwen2.5:7b,1335.01,889,97,767,stop,0.09879999561235309,1335.162000003038,0.2896,0.2056,,,0.2056,0.0
+always_slm,slm,fixed,,,,0.0,01a24ca8-08b0-75b2-81a7-e36a616f0779,ok,0.014500023098662496,slm,qwen2.5:7b,1325.47,970,92,856,stop,0.076299998909235,1325.593600020511,0.18,0.1445,,,0.1445,0.0

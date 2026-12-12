@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "schema_version": "feature_cv_repeat3_report_v1",
+  "rows": 4171,
+  "fold_count": 5,
+  "stage26_manifest_sha256": "37211c2c680836013203e1387c38fb572ddd55ffea910ab8f711dc826cb70d84",
+  "stage26_signature": {
+    "prepared_manifest_sha256": "689b00d5111d8031f781c41c6acb0bf40361ad219ba0153ac0f77e0bf41f6c0e",
+    "repeat2_manifest_sha256": "578452664ced658a16f3a4a74cc62f1681063844fa62994bf859e4651a8ec977",
+    "model_config": {
+      "embedding_units": [
+        32,
+        16
+      ],
+      "graph_units": [
+        16,
+        16
+      ],
+      "shared_units": [
+        32,
+        16
+      ],
+      "dropout": 0.2,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "loss": "mse"
+    },
+    "train_config": {
+      "seed": 42,
+      "max_epochs": 100,
+      "patience": 10,
+      "batch_size": 32,
+      "inner_fraction": 0.25,
+      "verbose": 1
+    },
+    "weighting": "unweighted",
+    "ridge_alpha": 1.0,
+    "tolerances": [
+      0.0,
+      0.05
+    ],
+    "implementation_sha256": "ca59b4cc359d17443537227b441119b28290a66f043dd8eff5d68b00883c2852",
+    "base_implementation_sha256": "cb61816cd0e60becc8854e36bd0d8f05fccb1a8804c95e8d892ef7d4c66a70a2",
+    "ablation_implementation_sha256": "30fc532aa9821b1d9e95eb06e564e86a9e3a9819f2398c78bd2d4dfa2f5b8e77",
+    "keras_version": "3.15.1",
+    "backend": "tensorflow",
+    "numpy_version": "2.5.3",
+    "sklearn_version": "1.9.1"
+  },
+  "implementation_sha256": "8a52e3e99e78241f057abf0ccfcbbc0ef3bd6cf323c65882b6108a1d8590b787",
+  "configurations": [
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+  ],
+  "configuration_manifests": {
+    "F12": "0f1532358f9023f6e4dfe804b5b18f82b87d7a235124ac6f5ee0774ab05ca7e4",
+    "F13": "53fb261a07a80a736125857ada4983ed345991499f8272b7ffc44d603b9cd26c",
+    "F14": "baea21ea4e655406a5dfea3568773d74a511773a3b9aa87ed701ee12fd0450d3",
+    "F15": "a43ab58508955d8e5069769ae70a6026ea2b3e09fcf54c9c0fb6ba1ea9e0fe00",
+    "F16": "9844ea75c01e9ab41f3a24edefc5b8b854cacb01d8c29f014cdf1037c0d43aea",
+    "F17": "77ffbd10826f41f782bdf44d0fe39833dc1d1510e74b707222f8d783607af629",
+    "F18": "85505d70c76d800fd581f4e0327600fa4988be365528fd4a192c1ec8ebf18f2e",
+    "F19": "07aef7392f2da385fa547241c87027c010da4ca36b2197d0e36bab13bb1657f2"
+  },
+  "artifact_sha256": {
+    "architecture_summary.csv": "20985f44951709ba6c9bc68011b8664f46862791939b34a9f01ca06e951dca06",
+    "domain_metrics.csv": "47ffdc7ce15abf61f1660230c7bf0261804c89991a403270c93fbc8d9c129b7d",
+    "domain_routing_metrics.csv": "86b313970665ff3f0b46565ea3322089f05cd60516284b1c435292b070d1944e",
+    "feature_effects.csv": "04478107312af9df6c2ec8853fa4dff4137b0564c745ee24413807676179248a",
+    "fold_metrics.csv": "096b03a9a07a3a3f44763dd80061ad0161575d279033eac40fea657858c8ca84",
+    "fold_routing_metrics.csv": "c659ddea741c25c319fcb0c38b75c362517f64accfe624de88df2c84d626799e",
+    "model_summary.csv": "4884b2bed4a1d748960d58bd34fb176d36e0227e7cae2186dc3be2d76dd3ac0f",
+    "oof_predictions.csv": "8645ee9a5e8533a18e58da2ac9d45d0823dfd9f422d43923bcfc68497503af9f",
+    "overfitting_diagnostics.csv": "d3329d19f9ec24342fc5b687f28fa1d47a7552d6dadd23d6dc41de0cf0dcf2b2",
+    "routing_summary.csv": "aaf599be05a365466051484beffbd0170fee6de7738d1ba023c7bde5bf4f4a32",
+    "scenario_metrics.csv": "38f7e98b4a80265ad1e20efcfc41f6b1ad98c486f2f68a738b1393fc97e5a426",
+    "scenario_routing_metrics.csv": "b873f9619a865582d4502b6c95ba067987919a131e488f025c43bd62ced5dd5c",
+    "threshold_sweep.csv": "7096cc081189374f4e9a63abeea918e882ca4ef2dd008241182cacfdf1ecacfd"
+  },
+  "limitations": [
+    "Development OOF only; one seed; no final threshold calibration or held-out evaluation.",
+    "PCA changes input dimensionality and parameter count. Scenario weighting affects training and inner validation loss only; graph/PCA fitting and reported metrics remain unweighted.",
+    "Threshold sweep is descriptive with true tolerance 0.05; cost/latency are recorded step estimates, not workflow measurements."
+  ]
+}

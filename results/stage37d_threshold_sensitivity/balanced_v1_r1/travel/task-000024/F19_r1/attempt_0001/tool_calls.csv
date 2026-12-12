@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24f8b-ba70-7993-b240-09c573abcb08,01a24f8b-ba6f-7bb3-988f-86b8277491ce,tool,BudgetAgent,2026-12-07T08:08:07.023775+00:00,success,3445.11
+01a24f8b-bf74-7b61-a523-741e821a3abe,01a24f8b-bf72-75b3-8097-081e9aba4108,tool,calculate,2026-12-07T08:08:08.306366+00:00,success,1158.51
+01a24f8b-d453-7b12-a154-add3b97837c1,01a24f8b-d452-78c1-b6b2-894e72a83a54,tool,CarAgent,2026-12-07T08:08:13.649810+00:00,success,3665.94
+01a24f8b-d932-7511-89e5-6f18fba144c3,01a24f8b-d931-73a3-a0e1-921c683dea4c,tool,updatereservation,2026-12-07T08:08:14.898301+00:00,success,985.67

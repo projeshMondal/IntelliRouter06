@@ -1,0 +1,8 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24fa0-bfea-7b23-8fce-e27d3df7c67d,01a24fa0-bfe8-7ad2-a9a4-d34cea40bb4a,tool,FlightAgent,2026-12-07T08:31:04.682112+00:00,success,5325.5
+01a24fa0-bfeb-7e40-b515-fdfedcadeccd,01a24fa0-bfe8-7ad2-a9a4-d34cea40bb4a,tool,HotelAgent,2026-12-07T08:31:04.682112+00:00,success,8237.3
+01a24fa0-c4de-7ad0-aba0-a35f47daffb6,01a24fa0-c4dd-79c0-985b-b365cabbb48c,tool,searchhotel,2026-12-07T08:31:05.949839+00:00,success,1192.51
+01a24fa0-c5c5-7960-8b97-ba2548c8ad14,01a24fa0-c5c4-7161-99fb-6cbc2236e13d,tool,searchflights,2026-12-07T08:31:06.179870+00:00,success,889.99
+01a24fa0-ccaf-7012-ac48-1555c019e6ec,01a24fa0-ccaf-7012-ac48-1542d8d25f00,tool,bookflight,2026-12-07T08:31:07.951651+00:00,success,897.06
+01a24fa0-cf6a-7bb0-97aa-dc299680c41e,01a24fa0-cf6a-7bb0-97aa-dc1af0170442,tool,getavailablerooms,2026-12-07T08:31:08.650988+00:00,success,1064.31
+01a24fa0-d7b6-7820-a1ab-916e9a3a465f,01a24fa0-d7b6-7820-a1ab-915303211d18,tool,bookhotel,2026-12-07T08:31:10.774921+00:00,success,1164.8

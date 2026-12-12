@@ -1,0 +1,9 @@
+Inference,Agent,Trigger,Routing Score,Threshold,Selected Model,Routing Overhead (ms),Inference Latency (ms)
+1,Travel,message received,0.4267,0.3228,LLM,26.76,1121.63
+2,Weather,agent handoff,0.4471,0.3228,LLM,35.31,1467.83
+3,Weather,tool result,0.22,0.3228,SLM,26.35,1066.67
+4,Travel,tool result,0.2352,0.3228,SLM,27.23,817.56
+5,Travel,message received,0.3916,0.3228,LLM,28.63,954.79
+6,Flight,agent handoff,0.4215,0.3228,LLM,30.1,1859.28
+7,Flight,tool result,0.3288,0.3228,LLM,43.74,1625.26
+8,Travel,tool result,0.2084,0.3228,SLM,35.42,1757.45

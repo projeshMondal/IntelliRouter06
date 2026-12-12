@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24e67-1f12-7982-95eb-7efc497c37af,task-000024,travel_agent,2026-12-07T02:48:30.737480+00:00,True,0,0,1,13.3685,0.0035,0.0219,15.17,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24e67-2486-7a13-a0f8-0b4aaf62101c,task-000024,travel_budget_agent,2026-12-07T02:48:32.133903+00:00,True,0,0,1,18.9607,0.0033,0.0305,20.2663,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a24e67-2c39-7213-af15-eb6a03015577,task-000024,travel_budget_agent,2026-12-07T02:48:34.105063+00:00,True,0,0,1,13.7206,0.1635,0.0587,15.6357,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a24e67-300d-7ff1-b4fd-255937e5ecfc,task-000024,travel_agent,2026-12-07T02:48:35.084485+00:00,True,0,0,1,13.1332,0.0777,0.0513,14.8867,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a24e67-38d6-7e82-b0a0-202586399dc0,task-000024,travel_agent,2026-12-07T02:48:37.334468+00:00,True,0,0,1,17.0114,0.0896,0.0513,18.628,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a24e67-3cde-71d2-b5a6-5e81f3608321,task-000024,car_rental_agent,2026-12-07T02:48:38.366468+00:00,True,0,0,1,16.0604,0.0056,0.0473,17.9486,agent_handoff,0,0,1,0,0,0,0,0,0,0
+7,01a24e67-43a2-7f92-9252-f07cbab98194,task-000024,car_rental_agent,2026-12-07T02:48:40.096382+00:00,True,0,0,1,99.3131,0.1015,0.0672,101.5455,tool_result,2,1,1,0,1,1,1,0,0,0
+8,01a24e67-4bf3-71c3-bc07-e25740b25595,task-000024,car_rental_agent,2026-12-07T02:48:42.227510+00:00,True,0,0,1,14.9551,0.1134,0.3215,16.7786,tool_result,4,2,1,0,1,1,1,0,0,0
+9,01a24e67-5123-7d00-b8ef-813db0f01aaf,task-000024,travel_agent,2026-12-07T02:48:43.553076+00:00,True,0,0,1,93.09,0.1044,0.0793,96.1727,tool_result,6,1,0,0,1,1,2,0,0,0

@@ -1,0 +1,3 @@
+domain,task_id,deployment,repeat,benchmark_ms,status,scored_tasks,user_gsr,user_partial_gsr,system_gsr,system_partial_gsr,overall_gsr,overall_partial_gsr,supervisor_gsr,execution_ms
+travel,task-000004,laptop,1,32538.02330000326,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,16286.211400001775
+travel,task-000004,aws_a10g,1,22095.272000005934,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,11549.589800008107

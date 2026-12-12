@@ -1,0 +1,6 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24cf4-dba5-7a30-8af6-9bcbcc3e6833,01a24cf4-dba3-7833-8c98-beb2aa32074b,tool,LocalExpertAgent,2026-12-06T20:04:05.156352+00:00,success,3162.63
+01a24cf4-dba8-7f10-af6e-74be7f29345c,01a24cf4-dba3-7833-8c98-beb2aa32074b,tool,WeatherAgent,2026-12-06T20:04:05.160364+00:00,success,2850.26
+01a24cf4-dfe7-7170-b633-2e5cf3832d27,01a24cf4-dfe4-7733-823c-e1d5f10c2a1a,tool,gettomorrowweatherbycity,2026-12-06T20:04:06.246801+00:00,success,850.57
+01a24cf4-f8a8-73e3-a1c0-afd2b96f86bd,01a24cf4-f8a5-77c3-a3d0-917216a8fdc2,tool,RestaurantAgent,2026-12-06T20:04:12.582357+00:00,success,3277.25
+01a24cf4-fdeb-7b82-9f1b-7dec9473cf87,01a24cf4-fde9-7180-8ec9-97d3597e23e0,tool,searchrestaurants,2026-12-06T20:04:13.930705+00:00,success,559.07

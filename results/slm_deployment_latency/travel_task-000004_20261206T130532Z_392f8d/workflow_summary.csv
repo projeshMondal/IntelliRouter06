@@ -1,0 +1,4 @@
+domain,task_id,deployment,repeat,model,benchmark_ms,status,scored_tasks,user_gsr,user_partial_gsr,system_gsr,system_partial_gsr,overall_gsr,overall_partial_gsr,supervisor_gsr,execution_ms
+travel,task-000004,laptop,1,qwen2.5:7b,49851.55270001269,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,34970.143999991706
+travel,task-000004,aws_a10g,1,qwen2.5:7b,23106.59590002615,completed,1,1.0,1.0,0.0,0.5,0.0,0.75,1.0,12207.936099992367
+travel,task-000004,gpt_4_1_mini,1,gpt-4.1-mini,23415.109699999448,completed,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14687.474100006511

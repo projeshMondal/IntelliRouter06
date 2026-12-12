@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24d14-11cf-7902-ae48-c003ed8383fd,01a24d14-11ce-7ec1-be77-73da96bf6980,tool,LocalExpertAgent,2026-12-06T20:38:10.638092+00:00,success,1629.83
+01a24d14-215c-7891-afea-004c1022b597,01a24d14-215a-7a83-97cb-6974d2a6a69c,tool,LocalExpertAgent,2026-12-06T20:38:14.609268+00:00,success,3582.27
+01a24d14-242a-7fa1-b553-6e9b57801385,01a24d14-2427-7b40-a6d4-05a233d635f0,tool,searchevent,2026-12-06T20:38:15.324151+00:00,success,705.12

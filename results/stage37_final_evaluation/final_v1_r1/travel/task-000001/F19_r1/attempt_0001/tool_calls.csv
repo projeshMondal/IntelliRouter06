@@ -1,0 +1,9 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24cf7-b772-7950-8e9f-2a7abacf6c26,01a24cf7-b76f-7ce1-8836-120dd470938e,tool,LocationSearchAgent,2026-12-06T20:07:12.496185+00:00,success,5699.14
+01a24cf7-b775-7512-92e2-6374fbbaaf11,01a24cf7-b76f-7ce1-8836-120dd470938e,tool,WeatherAgent,2026-12-06T20:07:12.500220+00:00,success,3184.84
+01a24cf7-bcae-7fc3-81c0-7044dfaee038,01a24cf7-bcac-7891-ab37-1f1b16a69cf1,tool,gettomorrowweatherbycity,2026-12-06T20:07:13.837278+00:00,success,759.21
+01a24cf7-bd1c-74d1-bcd8-2c23190f43c3,01a24cf7-bd1b-79e0-a40c-78af4da5cdb1,tool,searchbytext,2026-12-06T20:07:13.947839+00:00,success,974.08
+01a24cf7-bd1f-70b2-be1e-8624aeb5269d,01a24cf7-bd1b-79e0-a40c-78af4da5cdb1,tool,searchbytext,2026-12-06T20:07:13.949957+00:00,success,1184.33
+01a24cf7-c7d8-7531-a7a9-89fd98835c43,01a24cf7-c7d6-7e73-885e-5ec4652e9c58,tool,calculatedistance,2026-12-06T20:07:16.694840+00:00,success,633.31
+01a24cf7-db13-71c1-a96e-692a188e3e23,01a24cf7-db10-7971-b834-73903fd21aca,tool,RestaurantAgent,2026-12-06T20:07:21.618811+00:00,success,4502.74
+01a24cf7-dfe7-7223-a150-edca977fb837,01a24cf7-dfe5-7483-bef3-ae1a7e788bc2,tool,searchrestaurants,2026-12-06T20:07:22.854828+00:00,success,652.41

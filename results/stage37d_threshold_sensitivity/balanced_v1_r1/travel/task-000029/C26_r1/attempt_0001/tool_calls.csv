@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24fba-0c4c-7730-b1d8-2f2484584170,01a24fba-0c4b-7a50-b36a-005ab230c9c7,tool,CarAgent,2026-12-07T08:58:42.635420+00:00,error,0.24
+01a24fba-14ba-7230-8d9f-14fe414fc6b3,01a24fba-14b9-7262-aa8f-42da293a7321,tool,CarAgent,2026-12-07T08:58:44.793949+00:00,success,5273.07
+01a24fba-1b93-7f90-9c4a-715450d3c63b,01a24fba-1b92-7f32-9da9-b0bce3083b8a,tool,createreservation,2026-12-07T08:58:46.547273+00:00,success,1746.56

@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24c75-c3c6-70f1-b264-a60a70112a0d,task-000004,travel_agent,2026-12-06T17:45:15.973949+00:00,True,0,0,1,15.0786,0.0041,0.0231,16.4762,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24c75-c971-75c1-bac2-eddfa0cdce6d,task-000004,weather_agent,2026-12-06T17:45:17.424702+00:00,True,0,0,1,18.5151,0.0069,0.0362,19.6924,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a24c75-d09d-7a53-a703-4639ba60e542,task-000004,weather_agent,2026-12-06T17:45:19.260419+00:00,True,0,0,1,17.7883,0.1393,0.0453,20.0567,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a24c75-d504-71b0-acd2-3b61e2105414,task-000004,travel_agent,2026-12-06T17:45:20.388034+00:00,True,0,0,1,12.8268,0.0863,0.066,14.5131,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a24c75-daf7-79a1-81c0-b90fff7a5752,task-000004,travel_agent,2026-12-06T17:45:21.910551+00:00,True,0,0,1,12.7693,0.0898,0.0433,14.1656,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a24c75-df22-72e0-8a84-1946bddf3025,task-000004,flight_agent,2026-12-06T17:45:22.978650+00:00,True,0,0,1,18.2533,0.0053,0.0522,19.5621,agent_handoff,0,0,1,0,0,0,0,0,0,0
+7,01a24c75-e771-7af3-91b8-34907b6066e5,task-000004,flight_agent,2026-12-06T17:45:25.104559+00:00,True,0,0,2,25.0942,0.1148,0.2994,27.3386,tool_result,3,1,1,0,2,1,1,0,0,0
+8,01a24c75-ee70-73e3-8032-498a88a46262,task-000004,flight_agent,2026-12-06T17:45:26.895689+00:00,True,0,0,1,17.6984,0.1429,0.4247,20.3024,tool_result,6,2,1,0,1,1,1,0,0,0
+9,01a24c75-f2c1-7a43-ab08-a7eb698a28d1,task-000004,travel_agent,2026-12-06T17:45:28.001273+00:00,True,0,0,1,54.1129,0.1321,0.0922,55.8892,tool_result,6,1,0,0,1,1,2,0,0,0

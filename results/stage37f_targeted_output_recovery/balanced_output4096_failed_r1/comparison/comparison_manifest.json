@@ -1,0 +1,32 @@
+{
+  "targeted_source_campaign": "balanced_output2048_travel_r1",
+  "targeted_source_manifest_sha256": "c96c238bb915d4e70ee5264e19c7ca41ed97b1d062bc308d0530b2cab4bd9e49",
+  "targeted_source_workflow_sha256": "eb542afbfcee37476a7fdb34c4bb222e1eaf02ee699ddfbb571bde9a1d9d5209",
+  "targeted_source_accepted_markers": {
+    "travel/task-000010/C19/1": "e52e6d3b107e7b784e36969b824347ab799a241360f0a6e4796ed113090f381a",
+    "travel/task-000010/C20/1": "1c5764dd8f85cafc4ea338e69d32b2f9f570e23e22b67c5346eb0c6f82f20be2",
+    "travel/task-000010/C21/1": "07ec4cf73f80af1222f11f9cceac0950fbafb5bec757e29a575aa1c5cd2ff5ed",
+    "travel/task-000010/C16/1": "91006d6d04339a6eb54da79fe1100a0a09deb5d702574acd94aae7eee66002a4",
+    "travel/task-000010/C22/1": "cebf4b465eaa5b47c2df6b0fa1590f7f1c6a6c6ee05a9de65c225130d2f24c8c",
+    "travel/task-000010/C26/1": "df90eba46d77d4cfbd7e6799191f688022406313ba48b18b52b86e78f078ff5b",
+    "travel/task-000010/F19/1": "edbc73004a73588878e7aa80222398030c3daea173edd72d5ee51a254bbb1e49",
+    "travel/task-000010/F14/1": "768d67e2a451ef197069abc723de9ed57563217f35b00982aa4a2f1392abb859",
+    "travel/task-000016/C21/1": "2abbd2670b1ac908a77a6ab98e1cc399d3b789dc655b7211c3691c67b11cc36a",
+    "travel/task-000016/C16/1": "8309a76adde590cb5b3d060fa877e98af71e0bc04937b6149959cae5a31ffeeb",
+    "travel/task-000016/C22/1": "635f95ea9897f38db47f35c745b6b929b37a3774a947e5ea7cd85e6110c1710f",
+    "travel/task-000016/C26/1": "6ab8be71a4e1aaf41e7c5e4dc9742f7ab1e621ebb64ec0787d9884b0230c7025",
+    "travel/task-000016/F19/1": "ad421c30354ac2d871bcbf8cf9534ada9523901b8e775f5f447421fb6564e78e",
+    "travel/task-000016/F14/1": "b6afb57296785fbc61138e3d275bc68ee8de451f0edcbfff1e6596d3eb0333ae",
+    "travel/task-000016/C19/1": "e93ea9e4e2f1379d72fc2121aeac9b82eb174abc7f1655478eb82ce77c7e4e94",
+    "travel/task-000016/C20/1": "35035cc6e55b61ccb50b5ac79e845d9bf055e6ab7dd6482511dbb51cd487ddb8"
+  },
+  "recovery_manifest_sha256": "6b92544a8fbb7f7d8729406ec72a97a5c111ae17ee139470e5071fe60c4654e3",
+  "targeted_rows": 3,
+  "recovered_count": 3,
+  "remaining_cap_failures": 0,
+  "note": "Failure-selected diagnostic reruns only. No replacement of original 1024 or 2048 cohorts, no aggregate model ranking. Scored GSR=0 is a completed outcome. Stochasticity prevents causal attribution.",
+  "files": {
+    "targeted_recovery_comparison.csv": "4c0c9937d7e6f45e648f5b1c519e9ad93fa1006cf09bdffd05a9adfe221a34ba",
+    "targeted_recovery_workflow_summary.csv": "8a87434bfea8ef3a45777e748ca9869886d5de5658fa9c057ee67b08b8cd256a"
+  }
+}

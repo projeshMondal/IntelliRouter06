@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a251cf-b54c-7761-9c05-57d60ddd64f5,01a251cf-b54a-7780-b2f2-cd2602c88be5,tool,BudgetAgent,2026-12-07T18:41:36.587529+00:00,error,0.29
+01a251cf-bb3c-7d72-8e2b-0f8c9fdfe6b9,01a251cf-bb3b-73e2-bc13-309318c34258,tool,BudgetAgent,2026-12-07T18:41:38.107927+00:00,error,0.3
+01a251cf-c9be-7692-b4b5-cc27fd611df0,01a251cf-c9bc-79d3-898b-7542801e94f6,tool,CarAgent,2026-12-07T18:41:41.819224+00:00,error,0.19
+01a251cf-d073-7f53-b72c-408c9980f546,01a251cf-d073-7f53-b72c-4070bd597737,tool,CarAgent,2026-12-07T18:41:43.539012+00:00,error,0.16

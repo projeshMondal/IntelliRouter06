@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24ca7-8f7c-7322-8f8b-c67a8a200f1b,01a24ca7-8f7b-7670-9942-d1f57956ac1a,tool,WeatherAgent,2026-12-06T18:39:39.387369+00:00,success,3707.62
+01a24ca7-95b8-7d72-828e-77f4a9aa7688,01a24ca7-95b7-7be1-8309-40aa9f571f60,tool,gettomorrowweatherbycity,2026-12-06T18:39:40.983208+00:00,success,877.88
+01a24ca7-a94a-7280-8508-cf3ac61bb5cd,01a24ca7-a949-73d1-88f1-5f5426ddeb2c,tool,FlightAgent,2026-12-06T18:39:45.993052+00:00,success,3960.61
+01a24ca7-b024-7ab3-93df-0aeed4d36e3b,01a24ca7-b023-7bf2-9dbc-f310914da71e,tool,searchflights,2026-12-06T18:39:47.746051+00:00,success,796.78
+01a24ca7-b024-7ab3-93df-0af054e377e3,01a24ca7-b023-7bf2-9dbc-f310914da71e,tool,getairportcode,2026-12-06T18:39:47.746051+00:00,success,836.43
+01a24ca7-b025-7552-b976-fedf9eaa34cc,01a24ca7-b023-7bf2-9dbc-f310914da71e,tool,getairportcode,2026-12-06T18:39:47.748560+00:00,success,700.08

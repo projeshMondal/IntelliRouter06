@@ -1,0 +1,3 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250d5-c878-7a02-a1a9-d1b222dcd3c2,01a250d5-c877-7681-b2c3-5d12aa08e99a,tool,getloanstatus,2026-12-07T14:08:37.496067+00:00,success,752.37
+01a250d5-d366-7523-a3e6-8025b07f59e7,01a250d5-d365-7662-ab10-3520edf291f6,tool,getloanstatus,2026-12-07T14:08:40.294580+00:00,success,674.75

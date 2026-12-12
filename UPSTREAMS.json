@@ -1,0 +1,10 @@
+{
+  "MASEval": {
+    "url": "https://github.com/maseval/MASEval.git",
+    "commit": "5f110d5b5b802cd24e1be94cf85962f68db84ce8"
+  },
+  "multiagent-collab-scenario-benchmark": {
+    "url": "https://github.com/aws-samples/multiagent-collab-scenario-benchmark.git",
+    "commit": "cb82575c0846bb147423bebacc8597bc24196142"
+  }
+}

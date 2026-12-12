@@ -1,0 +1,4 @@
+deployment,attempts,successful,truncated,eligible,mean_api_ms_all_success
+laptop,45,45,0,45,1531.7219999999998
+aws_a10g,45,45,0,45,988.7226666666668
+gpt_4_1_mini,45,45,0,45,1264.6306666666667

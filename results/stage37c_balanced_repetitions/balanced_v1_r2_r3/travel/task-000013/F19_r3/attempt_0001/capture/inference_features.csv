@@ -1,0 +1,12 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a25196-65d1-77c3-bd4b-6427eba7212f,task-000013,travel_agent,2026-12-07T17:39:00.688740+00:00,True,0,0,1,17.3581,0.0037,0.0185,18.7753,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a25196-69ab-7fa1-a648-c2c6a9e2fcfa,task-000013,location_search_agent,2026-12-07T17:39:01.674962+00:00,True,0,0,1,11.5985,0.0034,0.0305,12.8851,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a25196-6e94-74e2-98a8-b701e3d7fd54,task-000013,travel_agent,2026-12-07T17:39:02.931582+00:00,True,0,0,1,67.751,0.08,0.0467,69.3542,tool_result,2,1,0,0,1,1,1,0,0,0
+4,01a25196-75d8-7892-96a4-41755c8c2e7f,task-000013,travel_agent,2026-12-07T17:39:04.790919+00:00,True,0,0,1,18.9272,0.0835,0.0384,20.4735,message_received,4,0,0,0,0,0,1,0,0,0
+5,01a25196-7873-7c82-b654-99a3025f70f5,task-000013,location_search_agent,2026-12-07T17:39:05.458109+00:00,True,0,0,1,12.0022,0.0034,0.0396,13.2735,agent_handoff,0,0,1,0,0,0,0,0,0,0
+6,01a25196-82a8-7250-a478-7d080810722c,task-000013,location_search_agent,2026-12-07T17:39:08.072281+00:00,True,0,0,2,20.7325,0.0755,0.2607,22.4182,tool_result,3,1,1,0,2,1,1,0,0,0
+7,01a25196-890d-7a41-b39f-239e5fe04491,task-000013,travel_agent,2026-12-07T17:39:09.709438+00:00,True,0,0,1,17.3146,0.099,0.0665,18.7161,tool_result,6,1,0,0,1,1,2,0,0,0
+8,01a25196-9088-7212-b83e-5631a18b7e76,task-000013,travel_agent,2026-12-07T17:39:11.624220+00:00,True,0,0,1,16.5159,0.1285,0.0545,18.2166,message_received,8,0,0,0,0,0,2,0,0,0
+9,01a25196-9301-7f42-9bb2-c8d506c68588,task-000013,restaurant_agent,2026-12-07T17:39:12.258111+00:00,True,0,0,1,12.3656,0.0032,0.0617,13.7421,agent_handoff,0,0,1,0,0,0,0,0,0,0
+10,01a25196-9a9c-7011-b4ee-adcd6e349236,task-000013,restaurant_agent,2026-12-07T17:39:14.204682+00:00,True,0,0,1,14.8692,0.0978,0.0603,16.3462,tool_result,2,1,1,0,1,1,1,0,0,0
+11,01a25196-a157-7943-9410-044ee55a8a73,task-000013,travel_agent,2026-12-07T17:39:15.927376+00:00,True,0,0,1,18.36,0.149,0.0879,20.9709,tool_result,10,1,0,0,1,1,3,0,0,0

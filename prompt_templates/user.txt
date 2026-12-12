@@ -1,0 +1,17 @@
+Determine whether the conversation between the user and agent satisfies a list of assertions. 
+Pay attention to dates, time, location, and other relevant information about the user.
+The judgement should be based on the given user scenario and the conversation history.
+The user scenario provides the background information of the conversation.
+The conversation history shows the interaction between user and agent.
+ 
+Scenario:
+{{scenario}}
+ 
+Conversation History:
+{{history}}
+ 
+Assertions:
+{{assertions}}
+ 
+Answer TRUE or FALSE for each assertion. Provide answers in JSON array format with keys "assertion", "answer", and "evidence".
+Please address every assertion. 

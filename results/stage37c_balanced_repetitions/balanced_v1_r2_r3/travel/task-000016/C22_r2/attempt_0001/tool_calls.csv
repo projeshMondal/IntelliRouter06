@@ -1,0 +1,2 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a25108-d27c-7a32-bbcf-3be4b68567f7,01a25108-d27b-7383-9ab7-3461e9cbbf61,tool,LocalExpertAgent,2026-12-07T15:04:22.395513+00:00,error,14753.18

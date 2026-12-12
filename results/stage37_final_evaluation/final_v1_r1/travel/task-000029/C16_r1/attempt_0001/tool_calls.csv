@@ -1,0 +1,6 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24e9a-26e0-7fc0-b8ce-9d35b8eebaea,01a24e9a-26de-70b0-9204-66030f9c8de1,tool,CarAgent,2026-12-07T03:44:15.071857+00:00,success,4285.2
+01a24e9a-2ad0-7f61-a105-1430f182dfca,01a24e9a-2acf-7fc3-9819-d6b7edd8d7de,tool,getcarlocations,2026-12-07T03:44:16.079394+00:00,success,1091.72
+01a24e9a-4766-7e90-aca7-48f459de5f01,01a24e9a-4765-78d3-b135-ee3ea7600b1c,tool,CarAgent,2026-12-07T03:44:23.397640+00:00,success,7616.54
+01a24e9a-4bf5-7d10-a6f4-6330703d1005,01a24e9a-4bf4-7ef3-b9be-6ff36bc36ffa,tool,getcarlocations,2026-12-07T03:44:24.565376+00:00,success,1254.09
+01a24e9a-598d-7602-be72-2aaeaf7163ea,01a24e9a-598c-7630-9344-134bbf5bad54,tool,createreservation,2026-12-07T03:44:28.045479+00:00,success,1248.77

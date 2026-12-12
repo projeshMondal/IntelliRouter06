@@ -1,0 +1,6 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a25169-8c15-7510-bfb4-8dfdcf044dc0,01a25169-8c14-7012-b932-d8c8031e37fc,tool,submitloanapplication,2026-12-07T16:50:01.363521+00:00,success,1077.85
+01a25169-9f8d-7182-b48c-b2d4a9995bfb,01a25169-9f8c-70b0-bf26-e7f87d468c24,tool,property_agent,2026-12-07T16:50:06.349173+00:00,success,6748.45
+01a25169-a5ad-7f52-9879-f94246047ed9,01a25169-a5ac-7b83-afd4-2d9cf275f7a0,tool,searchbytext,2026-12-07T16:50:07.917841+00:00,success,805.53
+01a25169-a5af-7b43-8fc1-69f647b6b102,01a25169-a5ac-7b83-afd4-2d9cf275f7a0,tool,searchneighborhooddata,2026-12-07T16:50:07.918840+00:00,success,854.87
+01a25169-aefc-7de1-a5ca-c88ba9006e45,01a25169-aefb-79c2-9a2c-970dcd312dc2,tool,calculatepropertyvalue,2026-12-07T16:50:10.300533+00:00,success,1042.45

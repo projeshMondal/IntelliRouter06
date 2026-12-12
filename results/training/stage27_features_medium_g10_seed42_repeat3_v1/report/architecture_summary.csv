@@ -1,0 +1,13 @@
+model,parent,trigger_dim,history_dim,graph_dim,graph_log,weighting,parameters
+M3_trigger_graph_G10,M3_trigger_graph_G10,384,0,10,False,unweighted,14897
+M4_full_G10,M4_full_G10,384,384,10,False,unweighted,28257
+M5_graph_only_G10,M5_graph_only_G10,0,0,10,False,unweighted,1537
+M2_trigger_history,M2_trigger_history,384,384,0,False,unweighted,27297
+F12,M4_full_G10,384,384,10,True,unweighted,28257
+F13,M4_full_G10,64,64,10,True,unweighted,7777
+F14,M4_full_G10,64,64,10,True,scenario_balanced,7777
+F15,M3_trigger_graph_G10,384,0,10,True,unweighted,14897
+F16,M3_trigger_graph_G10,64,0,10,True,unweighted,4657
+F17,M5_graph_only_G10,0,0,10,True,unweighted,1537
+F18,M5_graph_only_G10,0,0,10,False,scenario_balanced,1537
+F19,M5_graph_only_G10,0,0,10,True,scenario_balanced,1537

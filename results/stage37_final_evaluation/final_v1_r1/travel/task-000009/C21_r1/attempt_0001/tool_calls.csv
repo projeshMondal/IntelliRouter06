@@ -1,0 +1,8 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24cfe-757d-7af1-98d1-1ff04209ddc8,01a24cfe-757b-7eb0-b838-96da140d0f4b,tool,WeatherAgent,2026-12-06T20:14:34.364932+00:00,success,2899.84
+01a24cfe-799c-7311-befe-82e6c7319d1e,01a24cfe-7999-70d3-9cb3-c003d16370f5,tool,gettomorrowweatherbycity,2026-12-06T20:14:35.420527+00:00,success,773.6
+01a24cfe-8c10-7f21-a93f-2ec92bbc50ef,01a24cfe-8c0c-74a1-8558-8a08b98c094b,tool,LocationSearchAgent,2026-12-06T20:14:40.144258+00:00,success,9463.62
+01a24cfe-9059-7d33-913f-ee5d12f24d3c,01a24cfe-9056-7c31-a3ed-182e7ea9081f,tool,searchbytext,2026-12-06T20:14:41.240599+00:00,success,585.38
+01a24cfe-96cf-7c20-896e-0d2053f28fb8,01a24cfe-96cc-7c70-855d-dd26f092f909,tool,searchbycoordinates,2026-12-06T20:14:42.894934+00:00,success,762.63
+01a24cfe-9e28-7943-8444-fc7331fa08d3,01a24cfe-9e25-73d3-b4c3-06f61aacaa6e,tool,searchbytext,2026-12-06T20:14:44.775980+00:00,success,646.34
+01a24cfe-a721-7922-b7ea-fbb8e088741b,01a24cfe-a71e-70a0-acda-dd8f59938519,tool,calculatedistance,2026-12-06T20:14:47.073017+00:00,success,685.57

@@ -1,0 +1,105 @@
+{
+  "dataset": "macs",
+  "domain": "mortgage",
+  "split": "train",
+  "task_id": "task-000027",
+  "trial_id": "task-000027_llm_feb3d9435b11",
+  "primary_backend": "llm",
+  "repeat_index": 2,
+  "config_sha256": "ae6cc3469ecf912957a3ca7b0496e2534ae9b80cc511a015cbce42a9ca70df98",
+  "capture_dir": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_llm_feb3d9435b11",
+  "llm_model": "gpt-4.1-mini",
+  "slm_model": "qwen2.5:7b",
+  "judge_model": "gpt-5.4-mini-2026-03-17",
+  "judge_prompt_version": "step_quality_v3.2_joint",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "run_status": "completed",
+  "run_error": null,
+  "mean_metrics": {
+    "user_gsr": 1.0,
+    "user_partial_gsr": 1.0,
+    "system_gsr": 1.0,
+    "system_partial_gsr": 1.0,
+    "overall_gsr": 1.0,
+    "overall_partial_gsr": 1.0,
+    "supervisor_gsr": 1.0
+  },
+  "workflow_latency_ms": 156759.65110003017,
+  "embedding_policy": {
+    "version": "event-chunks-220-v2",
+    "content_tokens": 220,
+    "max_seq_length": 256,
+    "overlap": 0,
+    "boundary": "prefer_word_boundary",
+    "pooling": "actual-token-weighted-mean",
+    "normalize": "l2"
+  },
+  "runtime_capture_policy": "empty_message_provenance_v1+unknown_single_human_trigger_v1",
+  "context_capture_summary": {
+    "started": 25,
+    "completed": 25,
+    "model_errors": 0,
+    "unmatched_starts": 0,
+    "independent_judge_calls": 0
+  },
+  "paired_capture_summary": {
+    "submitted": 25,
+    "recorded": 25,
+    "deferred": true,
+    "csv": "c:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\runtime_features_joint_v3_2_mortgage_repeat2\\task-000027_llm_feb3d9435b11\\paired_shadow.csv",
+    "details": "c:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\runtime_features_joint_v3_2_mortgage_repeat2\\task-000027_llm_feb3d9435b11\\paired_shadow_details.jsonl"
+  },
+  "capture_summary": {
+    "inferences": 25,
+    "registered_messages": 54,
+    "unique_cached_embeddings_in_memory": 58,
+    "capture_file": "c:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\runtime_features_joint_v3_2_mortgage_repeat2\\task-000027_llm_feb3d9435b11\\capture_records.jsonl",
+    "features_csv": "c:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\runtime_features_joint_v3_2_mortgage_repeat2\\task-000027_llm_feb3d9435b11\\inference_features.csv",
+    "embedding_timings_csv": "c:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\runtime_features_joint_v3_2_mortgage_repeat2\\task-000027_llm_feb3d9435b11\\inference_embedding_timings.csv",
+    "completed_output_encode_ms": 300.8313,
+    "unattributed_output_encode_ms": 11.7584
+  },
+  "config": {
+    "slm_model": "qwen2.5:7b",
+    "llm_model": "gpt-4.1-mini",
+    "slm_base_url": "http://127.0.0.1:11434/v1",
+    "llm_base_url": "https://api.openai.com/v1",
+    "judge_model": "gpt-5.4-mini-2026-03-17",
+    "judge_prompt_version": "step_quality_v3.2_joint",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_temperature": 0.2,
+    "embedding_top_k": null,
+    "paired_temperature": 0.0,
+    "max_output_tokens": 1024,
+    "generation_policy": "stop_primary_judge_shadow_v1",
+    "router_seed": 42,
+    "max_invocations": 5,
+    "price_rates": {
+      "gpt-4.1-mini": {
+        "input": 0.4,
+        "cached_input": 0.1,
+        "output": 1.6
+      }
+    },
+    "tool_model": "gemini-2.5-flash",
+    "user_model": "gemini-2.5-flash",
+    "evaluator_model": "gemini-3.8-flash",
+    "judge_retries": 2,
+    "capture_logprobs": true,
+    "pairwise_judge": false,
+    "schema_version": "training-v1-joint-v3.2",
+    "joint_judge_config": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "max_context_chars": 35000,
+      "max_output_tokens": 1800,
+      "timeout_seconds": 90.0,
+      "max_retries": 2,
+      "input_price_per_million": 0.75,
+      "cached_input_price_per_million": 0.075,
+      "output_price_per_million": 4.5
+    },
+    "order_seed": 42,
+    "judge_prompt_sha256": "e72e7952657d67fcd9ea399c644ba229158f299d4b7bb8da37793554ebc89fda",
+    "split_sha256": "89ab3f2025f4c732109ead75a8c6e78f7b17e6d9d1650b6683c2b52ad8185792"
+  }
+}

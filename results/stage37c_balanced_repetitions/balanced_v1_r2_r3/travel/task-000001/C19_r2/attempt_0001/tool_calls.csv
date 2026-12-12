@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250bb-2515-75d3-9221-d7b97fab1455,01a250bb-2514-7ec1-b369-1301bc3c3f93,tool,LocationSearchAgent,2026-12-07T13:39:31.733145+00:00,success,3294.83
+01a250bb-2516-7ea0-82eb-7f9652f51df7,01a250bb-2514-7ec1-b369-1301bc3c3f93,tool,WeatherAgent,2026-12-07T13:39:31.734146+00:00,success,4249.39
+01a250bb-2517-79b0-b203-352d808977aa,01a250bb-2514-7ec1-b369-1301bc3c3f93,tool,RestaurantAgent,2026-12-07T13:39:31.735144+00:00,success,3990.07
+01a250bb-2b27-76e0-afc9-d9535aa9ccbf,01a250bb-2b27-76e0-afc9-d945e42448b9,tool,calculatedistance,2026-12-07T13:39:33.286482+00:00,success,957.72
+01a250bb-2cca-7583-a94c-ea3bee95d3f5,01a250bb-2cc9-7233-b9ec-e2cb8559b6cb,tool,currentweatherbycity,2026-12-07T13:39:33.704586+00:00,success,1143.26
+01a250bb-2e2b-7ab3-9dc1-f81deae3f630,01a250bb-2e2b-7ab3-9dc1-f80f377ccbb3,tool,searchrestaurants,2026-12-07T13:39:34.059534+00:00,success,722.03

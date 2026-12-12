@@ -1,0 +1,6 @@
+[submodule "MASEval"]
+	path = MASEval
+	url = https://github.com/maseval/MASEval.git
+[submodule "multiagent-collab-scenario-benchmark"]
+	path = multiagent-collab-scenario-benchmark
+	url = https://github.com/aws-samples/multiagent-collab-scenario-benchmark.git

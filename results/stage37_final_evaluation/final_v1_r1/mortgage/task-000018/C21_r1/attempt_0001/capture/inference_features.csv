@@ -1,0 +1,9 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a24e5f-f757-7810-a0df-1b4b2f5e29d6,task-000018,mortgage_agent,2026-12-07T02:40:41.814844+00:00,True,0,0,1,15.61,0.0036,0.0209,16.8798,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a24e5f-fc8d-7483-a7b0-af83ee9c2242,task-000018,property_agent,2026-12-07T02:40:43.149129+00:00,True,0,0,1,45.4982,0.0042,0.0289,47.0651,message_received,0,0,0,0,0,0,0,0,0,0
+3,01a24e60-0564-7923-83a8-ecc73df0666b,task-000018,property_agent,2026-12-07T02:40:45.411563+00:00,True,0,0,1,12.3009,0.165,0.0389,14.4025,tool_result,2,1,0,0,1,1,1,0,0,0
+4,01a24e60-0d10-7021-9d01-656fd89df609,task-000018,mortgage_agent,2026-12-07T02:40:47.376251+00:00,True,0,0,1,19.5275,0.0781,0.3435,21.289,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a24e60-1851-75c3-8be8-9d0665b11d47,task-000018,mortgage_agent,2026-12-07T02:40:50.255341+00:00,True,0,0,1,16.182,0.0943,0.0402,17.8528,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a24e60-1cef-7f81-8b52-9e33e730b547,task-000018,credit_agent,2026-12-07T02:40:51.439208+00:00,True,0,0,1,11.4612,0.0037,0.0495,12.9896,message_received,0,0,0,0,0,0,0,0,0,0
+7,01a24e60-23d4-7652-b3d2-6495a9f43763,task-000018,credit_agent,2026-12-07T02:40:53.204008+00:00,True,0,0,1,16.6176,0.0835,0.0528,18.1024,tool_result,2,1,0,0,1,1,1,0,0,0
+8,01a24e60-27e8-7aa3-9e74-f4b0d2a7e4a8,task-000018,mortgage_agent,2026-12-07T02:40:54.248426+00:00,True,0,0,1,18.3768,0.0929,0.4444,20.3049,tool_result,6,1,0,0,1,1,2,0,0,0

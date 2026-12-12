@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24fab-ad47-77a0-9433-0dbab56ddc43,01a24fab-ad46-7df1-90b0-b7120748cda0,tool,submitloanapplication,2026-12-07T08:43:00.806924+00:00,success,1329.06
+01a24fab-c5ef-7dd3-9b25-c3abd6e7b96c,01a24fab-c5ee-7f20-87c2-1a2438db0a5c,tool,property_agent,2026-12-07T08:43:07.119702+00:00,success,5886.12
+01a24fab-cdef-7350-8d10-8c50357efc79,01a24fab-cdee-7541-9c28-5228001fc36e,tool,calculatepropertyvalue,2026-12-07T08:43:09.167181+00:00,success,1163.1
+01a24fab-cdf2-7111-b2d0-1a53d538ae3b,01a24fab-cdee-7541-9c28-5228001fc36e,tool,searchneighborhooddata,2026-12-07T08:43:09.170180+00:00,success,1260.5

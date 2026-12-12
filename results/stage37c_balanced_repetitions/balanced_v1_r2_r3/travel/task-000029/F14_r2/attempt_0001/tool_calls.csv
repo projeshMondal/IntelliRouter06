@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a25173-8e6d-7b20-af5e-122fae4a23c3,01a25173-8e6c-72f3-a957-e36555c7e229,tool,CarAgent,2026-12-07T17:00:57.325377+00:00,error,0.25
+01a25173-8e6e-7e70-816c-3e1bbd2fe708,01a25173-8e6c-72f3-a957-e36555c7e229,tool,LocalExpertAgent,2026-12-07T17:00:57.325377+00:00,success,2408.78
+01a25173-9114-7121-9b9a-787168126a6e,01a25173-9113-73d2-837e-37dfdfcec6d7,tool,newattendeecheckin,2026-12-07T17:00:58.004078+00:00,success,725.46

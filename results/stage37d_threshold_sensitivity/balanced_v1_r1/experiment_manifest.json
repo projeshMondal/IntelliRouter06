@@ -1,0 +1,1199 @@
+{
+  "stage": "37d_balanced_threshold_sensitivity_v1",
+  "reference_runtime_commit": "cd93a8606ce20d947fa41c648a81d80cc3314b02",
+  "model_manifest_sha256": {
+    "C19": "62b557f76059aa8203c97036c4897b6f28d6659d42746523f8a3f5a1d51b8783",
+    "C20": "5f15d0c31e1d415da75bd18f51e18734cc83883a3871a2e9611e3f95354051a9",
+    "C21": "3f97c2dfc57a6db403fd5f15a792f603747fb6414c2b27cac894ec9be57a46eb",
+    "C16": "230d1a18ddfb23804047f8dd8fd372d9609ac645318d9268099f9ddf92760c06",
+    "C22": "d77952075ebd7d273120ca32acc67f54a904d50cbd7684a2eb263438b1f9c59e",
+    "C26": "09c18e033cf1642d1f1b3aae0f54c22957980f151c69dc359547ec50cc7b2db4",
+    "F19": "821d5da199dda6db39dd2991c6b84006c116e4e88535b2e9800877a376e0e22c",
+    "F14": "ad4a1079da2b9f8db28ccb02b8cacc5952ca0a3d8642062ea31942b9d443af57"
+  },
+  "freeze_report_sha256": "93982de8b3e599b75c627cadb1ee0ea7c6332fed89e00c1620b77212acb36a4e",
+  "runtime_source_sha256": {
+    "intellirouter/runtime.py": "93bc109e3e78683285913b380372d79ce92ba03b7a45aeaea02cb0ae97455695",
+    "intellirouter/macs_runtime.py": "d30809a743afe2b3e4403a85401cd32324a0f1d4dbe3c5be5b7f35f6c68962a5",
+    "intellirouter/runtime_telemetry.py": "45ab5b4a67b91535458d7fbb9b81a3fffcc5280ffccc9c99ebc0f6c6a0ba4db7",
+    "intellirouter/frozen_runtime.py": "8aa74f453d27340ca4b0810680cb28afd8af43d7345aee557dc12590cf2f5ad9",
+    "intellirouter/frozen_runtime_chat.py": "005e1816d104c7f532bfec1c8e056c9d18521474cf9fb88f2447f431d980a92e",
+    "intellirouter/router.py": "4f24cf35be5287336434acd6e81c5279c403146c3c2b2749e619871b42f52d26",
+    "intellirouter/langchain_adapter.py": "7d6ee3e45c593f4ab849350b3a12c9313743ebaa9fbfec473f3a1e2387e62bc0",
+    "intellirouter/generation_guard.py": "05aa78af4c94b96a41fc193d7498594b04c50fa97bc941efaafa0f3c4f021c4e",
+    "intellirouter/training/final_freeze_regret_repeat3.py": "4e173897cd22f62d76929621908fe04bc8e6f8bb9af96442d90660d523aadd68",
+    "intellirouter/stage37_protocol.py": "f3b365b860568cca7890a756bbe35fd0a168a9d2e02a72fb870c7fd2dd4e5231",
+    "baselines/macs_langgraph_baseline.py": "e0fc88ff40308716cc5576289eb79e9bfcfe093808d7ea42284df926e64b44a5",
+    "baselines/intellirouter_traced_graph.py": "56b4c6ce83d77e1a6e2cbcd35368089decf0fb949a39335acd4bab2f729fb3ca",
+    "baselines/evolving_execution_graph.py": "844d9a3030fde5bb828f09c41c99eee0a5b672a37a75e526ce81989a9d316abb",
+    "baselines/intellirouter_runtime_capture.py": "07cb851b3c322d143cba107a51b40ed495add31d2618299d846f4d2e20687bf7",
+    "baselines/intellirouter_incremental_embeddings.py": "9e475656800ff0d4db9ed6dd02f38955c10d6fbd431388f6a262b077f65f51bd",
+    "baselines/execution_span_trace.py": "e05f0f971c0f81593d21125fe43dcc6a5753168fcfc7009ac15a8fdcfb42edcb"
+  },
+  "split_sha256": {
+    "travel": "89ab3f2025f4c732109ead75a8c6e78f7b17e6d9d1650b6683c2b52ad8185792",
+    "mortgage": "89ab3f2025f4c732109ead75a8c6e78f7b17e6d9d1650b6683c2b52ad8185792"
+  },
+  "tasks": {
+    "travel": [
+      "task-000001",
+      "task-000009",
+      "task-000010",
+      "task-000013",
+      "task-000016",
+      "task-000018",
+      "task-000024",
+      "task-000025",
+      "task-000028",
+      "task-000029"
+    ],
+    "mortgage": [
+      "task-000001",
+      "task-000009",
+      "task-000010",
+      "task-000013",
+      "task-000016",
+      "task-000018",
+      "task-000024",
+      "task-000025",
+      "task-000028",
+      "task-000029"
+    ]
+  },
+  "policies": [
+    "C19",
+    "C20",
+    "C21",
+    "C16",
+    "C22",
+    "C26",
+    "F19",
+    "F14"
+  ],
+  "repeats": 1,
+  "schedule": [
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000001",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000001",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000009",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000009",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000010",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000013",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000013",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000016",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000018",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000024",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000025",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000028",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000028",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C20",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C21",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C16",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C22",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C26",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "F19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "F14",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C19",
+      "repeat": 1
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000029",
+      "policy": "C20",
+      "repeat": 1
+    }
+  ],
+  "aws": {
+    "model": "qwen2.5:7b",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "ollama_version": "0.40.21",
+    "context_length": 8192,
+    "resident_bytes": 5148633988,
+    "vram_bytes": 5148633988
+  },
+  "llm_model": "gpt-4.1-mini",
+  "tool_model": "gemini-2.5-flash",
+  "user_model": "gemini-2.5-flash",
+  "evaluator_model": "gemini-3.8-flash",
+  "max_invocations": 5,
+  "max_output_tokens": 1024,
+  "temperature": 0.0,
+  "router_seed": 42,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_policy": {
+    "version": "event-chunks-220-v2",
+    "content_tokens": 220,
+    "max_seq_length": 256,
+    "overlap": 0,
+    "boundary": "prefer_word_boundary",
+    "pooling": "actual-token-weighted-mean",
+    "normalize": "l2"
+  },
+  "embedding_temperature": 0.2,
+  "embedding_top_k": null,
+  "embedding_cache": "fresh_per_workflow",
+  "llm_price_rates": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "aws_hourly_usd": null,
+  "versions": {
+    "keras": "3.15.1",
+    "tensorflow": "2.21.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "langchain-core": "1.6.6",
+    "langgraph": "1.2.12",
+    "sentence-transformers": "6.2.0",
+    "maseval": "0.5.1",
+    "openai": "2.54.0"
+  },
+  "output_limit_policy": "Retain confirmed output-cap abort; raw GSR null, completion-adjusted GSR and partial GSR zero. Do not retry terminal outcomes.",
+  "notes": "Separate exploratory balanced thresholds: eight learned routers across all 20 held-out scenarios, historical fixed baselines, 1024 cap, agent LLM API cost only.",
+  "threshold_profile": "balanced",
+  "thresholds": {
+    "C19": 0.3255448341369629,
+    "C20": 0.31415343284606934,
+    "C21": 0.32568490505218506,
+    "C16": 0.3234841823577881,
+    "C22": 0.3941885232925415,
+    "C26": 0.6527198255062103,
+    "F19": 0.041060786694288254,
+    "F14": 0.0072614094242453575
+  },
+  "original_thresholds": {
+    "C19": 0.17852509021759033,
+    "C20": 0.15802544355392456,
+    "C21": 0.2392052412033081,
+    "C16": 0.09538459777832031,
+    "C22": 0.3227626085281372,
+    "C26": 0.44261354207992554,
+    "F19": 0.01623515412211418,
+    "F14": -0.018079418689012527
+  },
+  "calibration": {
+    "status": "PASS",
+    "development_rows": 4171,
+    "development_scenarios": 40,
+    "profiles": {
+      "original": {
+        "max_offload": 0.2,
+        "max_quality_drop": 0.0,
+        "max_cer_increase": 0.01
+      },
+      "strict": {
+        "max_offload": 1.0,
+        "max_quality_drop": 0.0,
+        "max_cer_increase": 0.01
+      },
+      "balanced": {
+        "max_offload": 1.0,
+        "max_quality_drop": 0.01,
+        "max_cer_increase": 0.02
+      },
+      "relaxed": {
+        "max_offload": 1.0,
+        "max_quality_drop": 0.02,
+        "max_cer_increase": 0.03
+      }
+    },
+    "original_thresholds": {
+      "C19": 0.17852509021759033,
+      "C20": 0.15802544355392456,
+      "C21": 0.2392052412033081,
+      "C16": 0.09538459777832031,
+      "C22": 0.3227626085281372,
+      "C26": 0.44261354207992554,
+      "F19": 0.01623515412211418,
+      "F14": -0.018079418689012527
+    },
+    "balanced_thresholds": {
+      "C19": 0.3255448341369629,
+      "C20": 0.31415343284606934,
+      "C21": 0.32568490505218506,
+      "C16": 0.3234841823577881,
+      "C22": 0.3941885232925415,
+      "C26": 0.6527198255062103,
+      "F19": 0.041060786694288254,
+      "F14": 0.0072614094242453575
+    },
+    "model_sources": {
+      "C19": {
+        "manifest_sha256": "62b557f76059aa8203c97036c4897b6f28d6659d42746523f8a3f5a1d51b8783",
+        "oof_sha256": "af32839e056c292b3db1f83ebc0558f2b77381ed473708a22aa01f0411c8b26c"
+      },
+      "C20": {
+        "manifest_sha256": "5f15d0c31e1d415da75bd18f51e18734cc83883a3871a2e9611e3f95354051a9",
+        "oof_sha256": "95dcec56818d2534d23a45abc2d453c3cf09145a850c720027bda54f2c149939"
+      },
+      "C21": {
+        "manifest_sha256": "3f97c2dfc57a6db403fd5f15a792f603747fb6414c2b27cac894ec9be57a46eb",
+        "oof_sha256": "d94123bdee2d238d68fc9bf1a13deadbfa7612f79cfff80414754932821399c0"
+      },
+      "C16": {
+        "manifest_sha256": "230d1a18ddfb23804047f8dd8fd372d9609ac645318d9268099f9ddf92760c06",
+        "oof_sha256": "4165ab6c6e2dbd895d9da69a2a72a3df6d9ef3cbc08e261f0c0e081b939ec779"
+      },
+      "C22": {
+        "manifest_sha256": "d77952075ebd7d273120ca32acc67f54a904d50cbd7684a2eb263438b1f9c59e",
+        "oof_sha256": "b20517d0dc65bc790ce71de5e6fd3ed63a19a08304a4a33a99d848b965c592ed"
+      },
+      "C26": {
+        "manifest_sha256": "09c18e033cf1642d1f1b3aae0f54c22957980f151c69dc359547ec50cc7b2db4",
+        "oof_sha256": "69e4977a3874005c66fff9ffbafd8dea8297e2f34a2b9842835325af98861fec"
+      },
+      "F19": {
+        "manifest_sha256": "821d5da199dda6db39dd2991c6b84006c116e4e88535b2e9800877a376e0e22c",
+        "oof_sha256": "7c635e743a7732224998f9541330bc9eea3e2be6245fa5f21c565cf8b5fa430e"
+      },
+      "F14": {
+        "manifest_sha256": "ad4a1079da2b9f8db28ccb02b8cacc5952ca0a3d8642062ea31942b9d443af57",
+        "oof_sha256": "cdd0934c844a7c7ce1cf0be25aada08f760eaf7a07a517baadbd7215ff9f334f"
+      }
+    },
+    "preparation_manifest_sha256": "689b00d5111d8031f781c41c6acb0bf40361ad219ba0153ac0f77e0bf41f6c0e",
+    "metadata_sha256": "a777e4c2a075f5acd16aeefc94e9e7773ccb104b03cabca9155ca95ff5e6a89c",
+    "files": {
+      "selected_thresholds.csv": "02422988181e8ca63075bd913bcde4f8040d5d046aa1953485a3eaadb0fdfa4b",
+      "full_threshold_sweeps.csv": "bc2f100cf67159fc5ee12cdb0bd4e5b652cceca79363c3416ad1150e08b5188f"
+    }
+  },
+  "threshold_protocol_sha256": "d5303808d3752611ef7fa0044e54893e10d3c55e1ffc9bffdb639edf50d69a21",
+  "source_validation_protocol_sha256": "c492a02da88e3f9d1e576024349f4b116b5462eace9affe103d8411518b1da05",
+  "source_campaign": "final_v1_r1",
+  "source_manifest_sha256": "9a62f2c06e9dd7c1f711547f6f8af617d3a54d8fbab9b6ec3fd0459fbc3b2c42",
+  "source_audit_report_sha256": "e7a43b85646e9368f3e40d879ddf624b2f1e309bd8e86466df7c513b51a0b1ed",
+  "source_audited_workflow_sha256": "925dcd1bd8703d3cd504649918dcde3a3f09beabf403e50e14fceca257668b8a"
+}

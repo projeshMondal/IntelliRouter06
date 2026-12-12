@@ -1,0 +1,20 @@
+{
+  "source_campaign": "final_v1_r1",
+  "source_manifest_sha256": "9a62f2c06e9dd7c1f711547f6f8af617d3a54d8fbab9b6ec3fd0459fbc3b2c42",
+  "source_audit_report_sha256": "e7a43b85646e9368f3e40d879ddf624b2f1e309bd8e86466df7c513b51a0b1ed",
+  "source_audited_workflow_sha256": "925dcd1bd8703d3cd504649918dcde3a3f09beabf403e50e14fceca257668b8a",
+  "recovery_manifest_sha256": "2bbfdebf88a1008a5db7d36804dad3235957093843c60721a0499fc450bb610f",
+  "original_rows": 200,
+  "recovery_rows": 20,
+  "mixed_rows": 200,
+  "replaced_rows": 20,
+  "original_cap_failures": 2,
+  "recovery_cap_failures": 0,
+  "note": "Post-hoc targeted sensitivity study; original 1024 campaign remains primary. Mixed cap dataset is not a uniform 2048 experiment. One run per slot, stochastic simulations; differences are not causal estimates.",
+  "files": {
+    "paired_scenario_comparison.csv": "abd0e1e26e630a1eb568ee0813a7ff7c4dba403cfa1f247823532ce18dadaef9",
+    "recovery_workflow_summary.csv": "0e72cb4483f6bf23c2d037061d0a34bef2f24b91e9f70c8e62fa582e5f0c052e",
+    "mixed_sensitivity_workflow_summary.csv": "165747118e5606227ded4d6f556b96c117509ca90fdd0504bd388b4d38147597",
+    "sensitivity_policy_summary.csv": "f7f293bc0d6c394553c1548ae0a386cfb25c205911af22ab08202db4cf3ffc6e"
+  }
+}

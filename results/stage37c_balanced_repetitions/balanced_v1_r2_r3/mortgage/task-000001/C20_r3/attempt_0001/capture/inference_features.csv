@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a25180-163d-7e53-950b-55e248c3601e,task-000001,mortgage_agent,2026-12-07T17:14:38.525196+00:00,True,0,0,1,11.3579,0.0033,0.0235,12.6763,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a25180-1dc6-70c3-8c86-562445bad170,task-000001,mortgage_agent,2026-12-07T17:14:40.454245+00:00,True,0,0,1,12.6683,0.0774,0.0254,14.2474,message_received,2,0,0,0,0,0,0,0,0,0
+3,01a25180-2286-7531-8af2-c822ec1b2234,task-000001,property_agent,2026-12-07T17:14:41.669732+00:00,True,0,0,1,13.2687,0.0036,0.0318,14.6599,message_received,0,0,0,0,0,0,0,0,0,0
+4,01a25180-298b-7f20-9b27-d1511513fdcb,task-000001,property_agent,2026-12-07T17:14:43.466071+00:00,True,0,0,1,12.1577,0.078,0.0464,13.6699,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a25180-2cc4-7453-8156-62e70b47ee84,task-000001,mortgage_agent,2026-12-07T17:14:44.292699+00:00,True,0,0,1,19.8725,0.1146,0.2836,21.9802,tool_result,4,1,0,0,1,1,1,0,0,0
+6,01a25180-3353-7592-96e8-ead578a25861,task-000001,property_agent,2026-12-07T17:14:45.971161+00:00,True,0,0,1,11.4126,0.0038,0.2812,13.0221,unknown,0,2,0,0,0,0,0,0,0,0
+7,01a25180-3915-7421-b3e0-d3f85336cee6,task-000001,property_agent,2026-12-07T17:14:47.445741+00:00,True,0,0,1,15.3537,0.0861,0.3144,17.1838,tool_result,2,3,0,0,1,1,1,0,0,0
+8,01a25180-3d93-79b1-b8eb-0439019e241b,task-000001,mortgage_agent,2026-12-07T17:14:48.595312+00:00,True,0,0,1,17.9887,0.1056,0.3649,19.9095,tool_result,6,2,0,0,1,1,1,0,0,0
+9,01a25180-44ff-7472-a8e3-8710bae68e9c,task-000001,mortgage_agent,2026-12-07T17:14:50.495237+00:00,True,0,0,1,17.8725,0.1015,0.0599,19.4337,message_received,8,0,0,0,0,0,1,0,0,0

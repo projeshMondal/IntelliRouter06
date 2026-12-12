@@ -1,0 +1,64 @@
+{
+  "stage": "35_v1_development_smoke",
+  "model_manifest_sha256": {
+    "C19": "62b557f76059aa8203c97036c4897b6f28d6659d42746523f8a3f5a1d51b8783",
+    "C20": "5f15d0c31e1d415da75bd18f51e18734cc83883a3871a2e9611e3f95354051a9",
+    "C21": "3f97c2dfc57a6db403fd5f15a792f603747fb6414c2b27cac894ec9be57a46eb",
+    "C16": "230d1a18ddfb23804047f8dd8fd372d9609ac645318d9268099f9ddf92760c06",
+    "C22": "d77952075ebd7d273120ca32acc67f54a904d50cbd7684a2eb263438b1f9c59e",
+    "C26": "09c18e033cf1642d1f1b3aae0f54c22957980f151c69dc359547ec50cc7b2db4",
+    "F19": "821d5da199dda6db39dd2991c6b84006c116e4e88535b2e9800877a376e0e22c",
+    "F14": "ad4a1079da2b9f8db28ccb02b8cacc5952ca0a3d8642062ea31942b9d443af57"
+  },
+  "freeze_report_sha256": "93982de8b3e599b75c627cadb1ee0ea7c6332fed89e00c1620b77212acb36a4e",
+  "tasks": {
+    "travel": [
+      "task-000004"
+    ],
+    "mortgage": [
+      "task-000004"
+    ]
+  },
+  "policies": [
+    "always_llm",
+    "always_slm",
+    "C22",
+    "F19"
+  ],
+  "repeats": 1,
+  "aws": {
+    "model": "qwen2.5:7b",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "ollama_version": "0.40.21",
+    "context_length": 8192,
+    "resident_bytes": 5148633988,
+    "vram_bytes": 5148633988
+  },
+  "llm_model": "gpt-4.1-mini",
+  "tool_model": "gemini-2.5-flash",
+  "user_model": "gemini-2.5-flash",
+  "evaluator_model": "gemini-3.8-flash",
+  "max_invocations": 5,
+  "max_output_tokens": 1024,
+  "temperature": 0.0,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_policy": {
+    "version": "event-chunks-220-v2",
+    "content_tokens": 220,
+    "max_seq_length": 256,
+    "overlap": 0,
+    "boundary": "prefer_word_boundary",
+    "pooling": "actual-token-weighted-mean",
+    "normalize": "l2"
+  },
+  "embedding_temperature": 0.2,
+  "embedding_top_k": null,
+  "embedding_cache": "fresh_per_workflow",
+  "llm_price_rates": {
+    "input": 0.4,
+    "cached_input": 0.1,
+    "output": 1.6
+  },
+  "aws_hourly_usd": null,
+  "notes": "Development smoke only; capture pipeline includes all features even for ablated routers; API cost excludes EC2 and simulator/evaluator costs."
+}

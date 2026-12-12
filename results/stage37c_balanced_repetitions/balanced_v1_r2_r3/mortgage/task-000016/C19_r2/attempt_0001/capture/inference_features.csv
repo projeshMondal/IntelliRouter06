@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a2510d-abde-7090-abc1-8412b0eac20c,task-000016,mortgage_agent,2026-12-07T15:09:40.190023+00:00,True,0,0,1,17.801,0.0053,0.0242,19.2031,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a2510d-b14b-71a2-b315-27baab26da76,task-000016,property_agent,2026-12-07T15:09:41.579006+00:00,True,0,0,1,14.1232,0.0031,0.0285,15.4762,message_received,0,0,0,0,0,0,0,0,0,0
+3,01a2510d-b8f4-7790-ae5b-3a997af62ebd,task-000016,property_agent,2026-12-07T15:09:43.533664+00:00,True,0,0,1,11.1498,0.0787,0.0405,12.7982,tool_result,2,1,0,0,1,1,1,0,0,0
+4,01a2510d-bc59-7a62-ae75-35ae6bffd3c7,task-000016,mortgage_agent,2026-12-07T15:09:44.409422+00:00,True,0,0,1,15.0666,0.0772,0.3263,16.8797,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a2510d-c502-7050-8e0b-a17c951fd15e,task-000016,mortgage_agent,2026-12-07T15:09:46.625718+00:00,True,0,0,1,15.7043,0.0878,0.0497,17.4041,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a2510d-d246-75c3-bfdc-d24e28ca121f,task-000016,property_agent,2026-12-07T15:09:50.022221+00:00,True,0,0,1,15.8709,0.0036,0.0463,17.1876,message_received,0,0,0,0,0,0,0,0,0,0
+7,01a2510d-daf8-7933-af09-d57540223f3e,task-000016,property_agent,2026-12-07T15:09:52.248194+00:00,True,0,0,1,16.3281,0.0927,0.4325,18.4025,tool_result,2,1,0,0,1,1,1,0,0,0
+8,01a2510d-e497-7b41-ad00-e2428378934f,task-000016,property_agent,2026-12-07T15:09:54.709949+00:00,True,0,0,1,10.8046,0.0869,0.3498,12.4941,tool_result,5,2,0,0,1,1,1,0,0,1
+9,01a2510d-efb6-7031-a631-379a87593879,task-000016,mortgage_agent,2026-12-07T15:09:57.558946+00:00,True,0,0,2,38.6087,0.0985,0.4362,40.6932,tool_result,7,1,0,0,2,1,2,0,0,1

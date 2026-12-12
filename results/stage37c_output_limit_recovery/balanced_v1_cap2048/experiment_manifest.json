@@ -1,0 +1,59 @@
+{
+  "stage": "stage37c_output_limit_recovery",
+  "purpose": "supplementary_sensitivity_analysis",
+  "source_manifest_sha256": "79421e613ce7e8e3a304b11107ed2846dfd7c0bd96dd0f52536a78870f4c9ebf",
+  "source_summary_sha256": "18da32eef15cedb1e178c6934bd1c6892059dd730762d751d57269607aef5027",
+  "original_max_output_tokens": 1024,
+  "max_output_tokens": 2048,
+  "schedule": [
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C22",
+      "repeat": 2
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000025",
+      "policy": "C20",
+      "repeat": 2
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000029",
+      "policy": "always_slm",
+      "repeat": 2
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000010",
+      "policy": "always_llm",
+      "repeat": 3
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C19",
+      "repeat": 3
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000016",
+      "policy": "C21",
+      "repeat": 3
+    },
+    {
+      "domain": "travel",
+      "task_id": "task-000018",
+      "policy": "C16",
+      "repeat": 3
+    },
+    {
+      "domain": "mortgage",
+      "task_id": "task-000024",
+      "policy": "C19",
+      "repeat": 3
+    }
+  ],
+  "replace_original_results": false
+}

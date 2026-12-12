@@ -1,0 +1,11 @@
+{
+  "attempt": "attempt_0001",
+  "outcome": "output_limit",
+  "files": {
+    "routing_decisions.csv": "440e120c93a0572ade0a208d11f3d66116b43d44bf53a4b77fbd7a864b6904a0",
+    "routing_decisions.jsonl": "7c9cb4b156812e867bfbecff32ee0f54d728ad39b04541585b545635b14c6bff",
+    "graph_timing_events.csv": "f2f9724930a600e2aec597affa1482093644b7a69fff1d12baccdcfd5da689a4",
+    "tool_calls.csv": "ef4e28665105dd930bd69819e61fafadf26135da41085c4cabd449435d5ba462",
+    "workflow_summary.json": "1c55eb0f2a90fdc34e19bfc29050f75594cc81a6012cd3c71103f7e57348ae5a"
+  }
+}

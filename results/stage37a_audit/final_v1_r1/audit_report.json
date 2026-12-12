@@ -1,0 +1,23 @@
+{
+  "status": "PASS_WITH_REVIEW_FLAGS",
+  "planned": 200,
+  "accepted_audited": 200,
+  "outcomes": {
+    "scored": 198,
+    "output_limit": 2
+  },
+  "attempts": 202,
+  "excluded_attempts": 2,
+  "issue_counts": {
+    "REVIEW": 55,
+    "INFO": 5
+  },
+  "inference_calls": 2531,
+  "slm_calls": 754,
+  "llm_calls": 1777,
+  "tool_calls": 1578,
+  "agent_api_cost_usd": 0.6840416,
+  "source_campaign": "C:\\Work\\projects\\03_MS\\01_dissertation\\04_IntelliRouter\\IntelliRouter05\\results\\stage37_final_evaluation\\final_v1_r1",
+  "source_manifest_sha256": "9a62f2c06e9dd7c1f711547f6f8af617d3a54d8fbab9b6ec3fd0459fbc3b2c42",
+  "note": "No original artifacts modified; output-limit failures preserved; review flags are not exclusions."
+}

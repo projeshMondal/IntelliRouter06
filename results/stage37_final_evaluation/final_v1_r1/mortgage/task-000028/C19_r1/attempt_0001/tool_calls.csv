@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24e91-ea21-7c41-9b0a-9540dd9344a4,01a24e91-ea1f-7cb0-bbfa-a78594292a45,tool,submitloanapplication,2026-12-07T03:35:15.233121+00:00,success,1165.91
+01a24e91-fdd4-7b92-853c-ed4338a4124b,01a24e91-fdd3-7db2-be93-33c61075e6d1,tool,property_agent,2026-12-07T03:35:20.276561+00:00,success,8162.42
+01a24e92-04dc-7243-9a03-0c692078770c,01a24e92-04da-7100-ae40-91e616afe939,tool,searchbytext,2026-12-07T03:35:22.074954+00:00,success,1287.02
+01a24e92-04dd-7c11-bc8c-6946e7aead1e,01a24e92-04da-7100-ae40-91e616afe939,tool,searchbytext,2026-12-07T03:35:22.077442+00:00,success,1350.9
+01a24e92-04df-7bc2-b357-aebb83afd7c1,01a24e92-04da-7100-ae40-91e616afe939,tool,searchneighborhooddata,2026-12-07T03:35:22.078784+00:00,success,1425.36
+01a24e92-11bf-7393-8622-b72adbc03d74,01a24e92-11bd-7a93-a4db-5e85c5cbc516,tool,calculatepropertyvalue,2026-12-07T03:35:25.374829+00:00,success,1183.89

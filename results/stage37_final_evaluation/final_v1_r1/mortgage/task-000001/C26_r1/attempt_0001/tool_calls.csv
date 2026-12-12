@@ -1,0 +1,7 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24cf9-b296-7150-bf86-ab5242993f04,01a24cf9-b294-74f0-8f49-2855ee96e9ef,tool,property_agent,2026-12-06T20:09:22.326105+00:00,success,6306.45
+01a24cf9-ba03-7cc3-9e72-7a0a4caf71a5,01a24cf9-ba00-70b1-8479-8c5ee210b5cf,tool,searchbytext,2026-12-06T20:09:24.225871+00:00,success,739.77
+01a24cf9-ba06-7311-ba9c-a47251215878,01a24cf9-ba00-70b1-8479-8c5ee210b5cf,tool,searchbytext,2026-12-06T20:09:24.229420+00:00,success,868.08
+01a24cf9-c30d-7d20-92e8-253f7d65b082,01a24cf9-c30b-76b2-be4e-191c600bf118,tool,calculatedistance,2026-12-06T20:09:26.540655+00:00,success,644.29
+01a24cf9-d8e0-7ef0-9aaf-2bc56d9b6d3f,01a24cf9-d8de-74f1-8a3a-0cae2d67d9c3,tool,property_agent,2026-12-06T20:09:32.128380+00:00,success,3905.21
+01a24cf9-dfe8-7203-aee7-bd07c89d7526,01a24cf9-dfe6-76b2-9550-f77b0cce20d9,tool,searchbytext,2026-12-06T20:09:33.927827+00:00,success,699.8

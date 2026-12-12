@@ -1,0 +1,2 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24e78-0700-79f0-87ba-28ac1bd9f913,01a24e78-06ff-79b3-b04e-44a9450c5df6,tool,submitloanapplication,2026-12-07T03:06:58.688430+00:00,success,1093.13

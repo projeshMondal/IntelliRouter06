@@ -1,0 +1,3 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,trigger_encode_ms,trigger_event_normalize_ms,preceding_output_encode_ms,history_lookup_ms,history_similarity_ms,history_weight_ms,history_pool_ms,history_normalize_ms,history_aggregation_ms,routing_feature_ms
+1,01a24f74-a073-7873-a115-856b50727394,task-000016,travel_agent,2026-12-07T07:42:53.034571+00:00,8.8895,0.029,0,0.0004,0.0,0.0,0.0,0.0,0.0004,13.933900000000001
+2,01a24f74-a53c-7c12-85fb-e62bd0cfe275,task-000016,local_expert_agent,2026-12-07T07:42:54.267270+00:00,11.9298,0.0293,7.3428,0.0006,0.0,0.0,0.0,0.0,0.0006,19.2566

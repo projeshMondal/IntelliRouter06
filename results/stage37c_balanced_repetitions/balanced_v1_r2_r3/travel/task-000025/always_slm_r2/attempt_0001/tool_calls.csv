@@ -1,0 +1,5 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a2512c-60a4-76b2-81ce-0a4ebc4e7103,01a2512c-60a3-7520-a791-06296dfdb6a2,tool,LocalExpertAgent,2026-12-07T15:43:12.547982+00:00,success,2455.55
+01a2512c-6350-74f1-aac4-126fba0431a9,01a2512c-634f-79d2-a0a6-9ab6ddcdfb37,tool,searchevent,2026-12-07T15:43:13.232307+00:00,success,849.5
+01a2512c-739d-7961-bcbd-e93cabc6021f,01a2512c-739c-7a01-805a-c4fa9695abc4,tool,LocalExpertAgent,2026-12-07T15:43:17.405698+00:00,success,2418.22
+01a2512c-771b-75c3-b90d-4ae0e6f5abe8,01a2512c-771a-7412-b14e-1ac166dfc099,tool,neworderevent,2026-12-07T15:43:18.298822+00:00,success,711.56

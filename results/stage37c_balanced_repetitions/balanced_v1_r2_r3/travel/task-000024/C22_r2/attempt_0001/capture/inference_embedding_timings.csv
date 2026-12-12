@@ -1,0 +1,5 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,trigger_encode_ms,trigger_event_normalize_ms,preceding_output_encode_ms,history_lookup_ms,history_similarity_ms,history_weight_ms,history_pool_ms,history_normalize_ms,history_aggregation_ms,routing_feature_ms
+1,01a25124-527f-7030-b846-1c574af2ace9,task-000024,travel_agent,2026-12-07T15:34:24.639004+00:00,9.1436,0.0243,0,0.0005,0.0,0.0,0.0,0.0,0.0005,13.4974
+2,01a25124-5a36-7373-8e8c-f8aa1420bbec,task-000024,travel_budget_agent,2026-12-07T15:34:26.614546+00:00,16.6471,0.0267,7.9089,0.0005,0.0,0.0,0.0,0.0,0.0005,19.539099999999998
+3,01a25124-62eb-7e93-93a0-08b1e090d86f,task-000024,travel_budget_agent,2026-12-07T15:34:28.842524+00:00,6.3337,0.0232,5.789,0.069,0.0144,0.0235,0.0119,0.006,0.1248,10.233600000000001
+4,01a25124-6856-78d3-987f-d5f6a319c54f,task-000024,travel_agent,2026-12-07T15:34:30.230162+00:00,10.8018,0.0242,8.151,0.0759,0.015,0.0278,0.0118,0.0061,0.1366,13.9409

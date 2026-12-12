@@ -1,0 +1,3 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a250c8-b760-7082-81cd-61e292e42758,01a250c8-b75f-75b0-8f2f-72c4cbc1d638,tool,property_agent,2026-12-07T13:54:21.152614+00:00,success,3103.9
+01a250c8-bbb9-73b1-afb9-c0e95596b1e1,01a250c8-bbb8-7872-b173-33559b6905f8,tool,searchbytext,2026-12-07T13:54:22.264307+00:00,success,817.64

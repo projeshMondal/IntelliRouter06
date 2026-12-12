@@ -1,0 +1,9 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a251df-71a6-7c50-b78e-1bc5c549dc90,01a251df-71a5-7f81-9543-f08a12516b75,tool,LocationSearchAgent,2026-12-07T18:58:47.845640+00:00,success,3532.23
+01a251df-7782-7fe1-bd57-16da26f2b3ce,01a251df-7780-7f53-99da-b87212a594a1,tool,searchbytext,2026-12-07T18:58:49.345088+00:00,success,671.07
+01a251df-8a5a-7361-aa3f-bd1d9ac8d414,01a251df-8a59-7702-b8af-921d80b9e7ad,tool,LocationSearchAgent,2026-12-07T18:58:54.169894+00:00,success,2301.29
+01a251df-8a5b-75f1-aa87-d91f4ca8af88,01a251df-8a59-7702-b8af-921d80b9e7ad,tool,RestaurantAgent,2026-12-07T18:58:54.170894+00:00,success,1729.01
+01a251df-8df3-74c2-87bf-532db339fbe3,01a251df-8df2-73a2-8b81-08400537ebe5,tool,searchbytext,2026-12-07T18:58:55.091222+00:00,success,579.84
+01a251df-a3c3-7ed2-9101-5e006cd01f27,01a251df-a3c2-7bd1-9129-7efe356f856c,tool,RestaurantAgent,2026-12-07T18:59:00.675062+00:00,success,1584.67
+01a251df-a3c4-7fe0-af45-aef77d2cca69,01a251df-a3c2-7bd1-9129-7efe356f856c,tool,FlightAgent,2026-12-07T18:59:00.676063+00:00,success,1938.37
+01a251df-bb9f-77f3-9db1-a13bb095dcf6,01a251df-bb9e-72a2-86c9-6dea9482fb7e,tool,LocalExpertAgent,2026-12-07T18:59:06.783066+00:00,success,4074.14

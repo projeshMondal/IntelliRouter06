@@ -1,0 +1,10 @@
+policy,backend,decision_status,score,threshold,fallback_reason,decision_ms,inference_id,api_status,request_prepare_ms,actual_backend,actual_model,api_latency_ms,prompt_tokens,completion_tokens,cached_input_tokens,finish_reason,response_conversion_ms,dispatch_adapter_ms,graph_pre_callback_ms,post_callback_total_ms,snapshot_prepare_residual_ms,pre_inference_routing_ms,graph_post_residual_ms,estimated_agent_api_cost_usd
+always_slm,slm,fixed,,,,0.0,01a2512c-55a6-76c2-9049-93510d35ff0a,ok,0.0028999929782003164,slm,qwen2.5:7b,1382.74,611,61,5,stop,0.09720001253299415,1382.8731999965385,0.2441,0.1192,,,0.1192,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-5e49-7371-b30c-d7a07ef5db1a,ok,0.0045000051613897085,slm,qwen2.5:7b,594.87,699,29,671,tool_calls,0.12539999443106353,595.0354000087827,0.2446,0.1994,,,0.1994,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-60a7-7a53-80f6-292de71fbbd1,ok,0.0028999929782003164,slm,qwen2.5:7b,678.1,898,33,884,tool_calls,0.12780001270584762,678.270899981726,0.1135,0.1376,,,0.1376,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-66a3-7661-985c-68ed080569d1,ok,0.014199991710484028,slm,qwen2.5:7b,917.94,973,59,912,stop,0.09139999747276306,918.0741000163835,0.1572,0.153,,,0.153,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-6a3d-7b71-9325-57bab9c8f91c,ok,0.01379998866468668,slm,qwen2.5:7b,883.29,802,51,714,stop,0.16709999181330204,883.5277000034694,0.1716,0.1698,,,0.1698,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-70da-7a11-b664-541e160b3ad1,ok,0.017999991541728377,slm,qwen2.5:7b,704.03,888,39,852,tool_calls,0.20849998691119254,704.3149000091944,0.271,0.2062,,,0.2062,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-739f-7a22-b0b5-d87220ca0e37,ok,0.0026999914553016424,slm,qwen2.5:7b,888.53,909,52,884,tool_calls,0.11790002463385463,888.6783999914769,0.1032,0.2458,,,0.2458,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-79e5-7ef2-b229-04c855cab8e8,ok,0.012200005585327744,slm,qwen2.5:7b,808.61,1015,48,925,stop,0.09950000094249845,808.7577999976929,0.1864,0.1748,,,0.1748,0.0
+always_slm,slm,fixed,,,,0.0,01a2512c-7d11-71a2-9bdf-50f33df0f2cb,ok,0.015199999324977398,slm,qwen2.5:7b,855.74,991,48,926,stop,0.07680000271648169,855.8671000064351,0.1898,0.228,,,0.228,0.0

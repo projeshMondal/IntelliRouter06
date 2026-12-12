@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a251fd-208d-7d41-b965-47c976807962,task-000029,travel_agent,2026-12-07T19:31:13.164969+00:00,True,0,0,1,13.2534,0.0033,0.0201,14.4624,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a251fd-29b5-78c3-b3b1-c5603c6ac412,task-000029,travel_agent,2026-12-07T19:31:15.508828+00:00,True,0,0,1,16.2747,0.0821,0.0256,17.7632,message_received,2,0,0,0,0,0,0,0,0,0
+3,01a251fd-3106-7e42-9e66-7e9e373c3c89,task-000029,travel_agent,2026-12-07T19:31:17.382916+00:00,True,0,0,1,16.4805,0.1093,0.0421,18.1035,tool_result,4,1,0,0,1,1,1,0,1,0
+4,01a251fd-39dd-79c3-938f-6dc4d73cac75,task-000029,travel_agent,2026-12-07T19:31:19.645355+00:00,True,0,0,1,14.744,0.0906,0.0507,16.291,message_received,6,0,0,0,0,0,1,0,1,0
+5,01a251fd-402c-7511-a924-dcac24d928ae,task-000029,car_rental_agent,2026-12-07T19:31:21.260920+00:00,True,0,0,1,19.1319,0.004,0.0377,20.4023,agent_handoff,0,0,1,0,0,0,0,0,0,0
+6,01a251fd-4d4a-7d43-a523-ac352dcaebf6,task-000029,car_rental_agent,2026-12-07T19:31:24.617695+00:00,True,0,0,1,11.6254,0.0849,0.0597,13.1643,tool_result,2,1,1,0,1,1,1,0,0,0
+7,01a251fd-53cc-7622-9926-99871ac5b058,task-000029,travel_agent,2026-12-07T19:31:26.284162+00:00,True,0,0,1,22.4177,0.1163,0.0635,24.0564,tool_result,8,1,0,0,1,1,2,0,1,0
+8,01a251fd-5e2c-7c42-ab57-1a65626cf411,task-000029,travel_agent,2026-12-07T19:31:28.941208+00:00,True,0,0,1,20.5031,0.1017,0.0674,22.1108,message_received,10,0,0,0,0,0,2,0,1,0
+9,01a251fd-668f-73c1-aa74-3bf74205a998,task-000029,travel_agent,2026-12-07T19:31:31.085770+00:00,True,0,0,1,16.9576,0.0995,0.0541,18.6116,message_received,12,0,0,0,0,0,2,0,1,0

@@ -1,0 +1,10 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a2447a-802a-7a62-9dbb-378c04cdc7e2,task-000023,travel_agent,2026-12-05T04:33:28.618266+00:00,True,0,0,1,1.2204,0.0029,0.0333,2.9048,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a2447a-84aa-72b2-978c-1b88a3b4390d,task-000023,hotel_agent,2026-12-05T04:33:29.766292+00:00,True,0,0,1,1.1331,0.0022,0.0345,1.96,agent_handoff,0,0,1,0,0,0,0,0,0,0
+3,01a2447a-8f69-7bd3-a07f-93fcc47c085d,task-000023,hotel_agent,2026-12-05T04:33:32.520791+00:00,True,0,0,1,14.2617,0.0852,0.0461,15.7912,tool_result,2,1,1,0,1,1,1,0,0,0
+4,01a2447a-979e-74b0-86c1-8efea7a67cd6,task-000023,travel_agent,2026-12-05T04:33:34.623099+00:00,True,0,0,1,17.1231,0.0736,0.0604,18.4628,tool_result,2,1,0,0,1,1,1,0,0,0
+5,01a2447a-a4b2-7922-bbc6-aba57eeb872f,task-000023,travel_agent,2026-12-05T04:33:37.970057+00:00,True,0,0,1,15.8091,0.0819,0.0672,17.4727,message_received,4,0,0,0,0,0,1,0,0,0
+6,01a2447a-ac4a-7560-9f66-cb5cdcd481aa,task-000023,hotel_agent,2026-12-05T04:33:39.913561+00:00,True,0,0,1,1.8211,0.0022,0.0507,2.9874,agent_handoff,0,0,1,1,0,0,0,0,0,0
+7,01a2447a-ac4a-7560-9f66-cb7a936743f2,task-000023,local_expert_agent,2026-12-05T04:33:39.914627+00:00,True,0,0,1,0.8906,0.0015,0.0325,3.9068,agent_handoff,0,0,1,1,0,0,0,0,0,0
+8,01a2447a-ba9d-7212-8cd1-651d6966630c,task-000023,hotel_agent,2026-12-05T04:33:43.580887+00:00,True,0,0,1,1.713,0.1295,0.1704,4.4086,tool_result,3,1,1,1,1,1,1,0,0,0
+9,01a2447a-cbe8-7c43-a23e-8dbb6804b71e,task-000023,travel_agent,2026-12-05T04:33:48.007564+00:00,True,0,0,2,37.59,0.222,0.0852,39.6153,tool_result,7,1,0,0,2,2,3,0,0,0

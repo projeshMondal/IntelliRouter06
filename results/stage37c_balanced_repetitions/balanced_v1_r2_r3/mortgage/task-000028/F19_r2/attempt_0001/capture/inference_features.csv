@@ -1,0 +1,11 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,history_complete,missing_history_messages,ambiguous_history_messages,trigger_event_count,trigger_ms,history_ms,stage_a_ms,capture_ms,trigger_type,history_event_count,previous_same_scope_inferences,delegation_depth,active_sibling_delegations,newly_visible_tool_results_in_scope,distinct_new_producer_branches,distinct_visible_producer_branches,recent_execution_errors_last_5,failed_visible_dependency_results,equivalent_repeat_count_in_scope
+1,01a25165-e02e-7891-b760-f26ca5d62dd7,task-000028,mortgage_agent,2026-12-07T16:46:00.750120+00:00,True,0,0,1,11.4524,0.0035,0.0177,12.6598,message_received,0,0,0,0,0,0,0,0,0,0
+2,01a25165-ec21-7561-ad24-3d2db3931b08,task-000028,mortgage_agent,2026-12-07T16:46:03.810003+00:00,True,0,0,1,16.25,0.0882,0.0251,17.7267,message_received,2,0,0,0,0,0,0,0,0,0
+3,01a25165-f4ca-7a21-945e-b067751b4d5c,task-000028,mortgage_agent,2026-12-07T16:46:06.026072+00:00,True,0,0,1,14.4895,0.0803,0.0356,16.1534,tool_result,4,1,0,0,1,1,1,0,0,0
+4,01a25166-00d9-76d0-adbd-249fe2a23e80,task-000028,mortgage_agent,2026-12-07T16:46:09.113977+00:00,True,0,0,1,19.1195,0.0853,0.0359,20.458,message_received,6,0,0,0,0,0,1,0,0,0
+5,01a25166-0afc-7d43-b421-9d0522c88811,task-000028,property_agent,2026-12-07T16:46:11.708594+00:00,True,0,0,1,11.69,0.003,0.0398,13.0404,message_received,0,0,0,0,0,0,0,0,0,0
+6,01a25166-1657-7d81-8ea0-ef69d3291127,task-000028,property_agent,2026-12-07T16:46:14.615441+00:00,True,0,0,2,26.1213,0.0815,0.2729,27.7305,tool_result,3,1,0,0,2,1,1,0,0,0
+7,01a25166-1d3c-7e21-94b9-6f1b183e87f2,task-000028,mortgage_agent,2026-12-07T16:46:16.380496+00:00,True,0,0,1,21.1322,0.1091,0.4763,23.3792,tool_result,9,1,0,0,1,1,2,0,0,0
+8,01a25166-26dc-7533-a765-7bf6f101cd2c,task-000028,property_agent,2026-12-07T16:46:18.843980+00:00,True,0,0,1,11.6508,0.0039,0.4244,13.1803,unknown,0,2,0,0,0,0,0,0,0,0
+9,01a25166-310a-7662-831d-0921bd651b94,task-000028,property_agent,2026-12-07T16:46:21.449496+00:00,True,0,0,2,22.7563,0.1059,0.377,24.7921,tool_result,3,3,0,0,2,1,1,0,0,2
+10,01a25166-376a-7833-8428-c564aa252f87,task-000028,mortgage_agent,2026-12-07T16:46:23.082714+00:00,True,0,0,1,20.6444,0.1192,0.5216,22.9056,tool_result,12,2,0,0,1,1,2,0,0,2

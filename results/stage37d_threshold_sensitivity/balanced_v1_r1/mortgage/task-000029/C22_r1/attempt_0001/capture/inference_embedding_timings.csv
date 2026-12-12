@@ -1,0 +1,4 @@
+capture_order,inference_id,workflow_id,agent_id,as_of,trigger_encode_ms,trigger_event_normalize_ms,preceding_output_encode_ms,history_lookup_ms,history_similarity_ms,history_weight_ms,history_pool_ms,history_normalize_ms,history_aggregation_ms,routing_feature_ms
+1,01a24fbc-1e11-7fe1-a189-5c58f9e4d5db,task-000029,mortgage_agent,2026-12-07T09:00:58.257934+00:00,9.2356,0.0257,0,0.0004,0.0,0.0,0.0,0.0,0.0004,13.448400000000001
+2,01a24fbc-28e6-7433-9c36-b471a16115e4,task-000029,mortgage_agent,2026-12-07T09:01:01.026804+00:00,8.7537,0.0278,8.2591,0.1048,0.0189,0.0306,0.0242,0.0219,0.2004,13.3467
+3,01a24fbc-349c-7900-b33f-7182d087ed75,task-000029,mortgage_agent,2026-12-07T09:01:04.028296+00:00,10.4466,0.03,12.8654,0.1485,0.0192,0.0323,0.0174,0.0095,0.2269,19.0018

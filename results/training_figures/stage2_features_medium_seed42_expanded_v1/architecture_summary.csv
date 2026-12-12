@@ -1,0 +1,12 @@
+model,trigger_dim,history_dim,graph_dim,graph_units,fusion_dim,weighting,parameters
+F1,384,384,10,"(16, 16)",48,unweighted,28257
+F2,384,384,10,"(16, 16)",48,unweighted,28257
+F3,128,128,10,"(16, 16)",48,unweighted,11873
+F4,64,64,10,"(16, 16)",48,unweighted,7777
+F5,32,32,10,"(16, 16)",48,unweighted,5729
+F6,64,64,10,"(16, 16)",48,unweighted,7777
+F7,64,64,10,"(16, 16)",48,scenario_balanced,7777
+F8,64,64,10,"(32, 16)",48,unweighted,8209
+F9,64,64,10,"(32, 16)",48,scenario_balanced,8209
+F10,64,64,10,"(32, 32)",64,unweighted,9249
+F11,64,64,10,"(32, 32)",64,scenario_balanced,9249

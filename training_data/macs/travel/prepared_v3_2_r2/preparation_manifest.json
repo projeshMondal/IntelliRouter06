@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "rows": 1633,
+  "trials": 80,
+  "scenarios": 20,
+  "repeats": 2,
+  "dropped_rows": 0,
+  "input_hashes_unique": 1455,
+  "empty_histories": 511,
+  "feature_columns": [
+    "history_event_count",
+    "previous_same_scope_inferences",
+    "delegation_depth",
+    "active_sibling_delegations",
+    "newly_visible_tool_results_in_scope",
+    "distinct_new_producer_branches",
+    "distinct_visible_producer_branches",
+    "recent_execution_errors_last_5",
+    "failed_visible_dependency_results",
+    "equivalent_repeat_count_in_scope"
+  ],
+  "arrays": {
+    "X_trigger": [
+      1633,
+      384
+    ],
+    "X_history": [
+      1633,
+      384
+    ],
+    "X_graph": [
+      1633,
+      10
+    ],
+    "y_quality_gap": [
+      1633,
+      1
+    ]
+  },
+  "dtype": "float32",
+  "target": "llm_judge_quality_score - slm_judge_quality_score",
+  "target_statistics": {
+    "mean": 0.08103337415799142,
+    "std": 0.2712814090551792,
+    "min": -0.8600000000000001,
+    "median": 0.0,
+    "max": 0.8725,
+    "positive": 776,
+    "zero": 422,
+    "negative": 435
+  },
+  "graph_scaling": "not fitted; fit on training fold only",
+  "fold_count": 5,
+  "group_by": "task_id",
+  "fold_numbering": "0-based",
+  "folds": [
+    {
+      "fold": 0,
+      "train_samples": 1335,
+      "validation_samples": 298,
+      "train_scenarios": 16,
+      "validation_scenarios": 4,
+      "validation_task_ids": "task-000017;task-000020;task-000022;task-000027",
+      "validation_gap_mean": 0.0738255033557047,
+      "constant_training_features": "recent_execution_errors_last_5"
+    },
+    {
+      "fold": 1,
+      "train_samples": 1320,
+      "validation_samples": 313,
+      "train_scenarios": 16,
+      "validation_scenarios": 4,
+      "validation_task_ids": "task-000005;task-000015;task-000021;task-000023",
+      "validation_gap_mean": 0.04557188498402557,
+      "constant_training_features": "recent_execution_errors_last_5"
+    },
+    {
+      "fold": 2,
+      "train_samples": 1360,
+      "validation_samples": 273,
+      "train_scenarios": 16,
+      "validation_scenarios": 4,
+      "validation_task_ids": "task-000011;task-000012;task-000014;task-000030",
+      "validation_gap_mean": 0.09264835164835164,
+      "constant_training_features": "recent_execution_errors_last_5"
+    },
+    {
+      "fold": 3,
+      "train_samples": 1214,
+      "validation_samples": 419,
+      "train_scenarios": 16,
+      "validation_scenarios": 4,
+      "validation_task_ids": "task-000006;task-000007;task-000008;task-000019",
+      "validation_gap_mean": 0.139346062052506,
+      "constant_training_features": "recent_execution_errors_last_5"
+    },
+    {
+      "fold": 4,
+      "train_samples": 1303,
+      "validation_samples": 330,
+      "train_scenarios": 16,
+      "validation_scenarios": 4,
+      "validation_task_ids": "task-000002;task-000003;task-000004;task-000026",
+      "validation_gap_mean": 0.03752878787878788,
+      "constant_training_features": "recent_execution_errors_last_5"
+    }
+  ],
+  "config_sha256": "ae6cc3469ecf912957a3ca7b0496e2534ae9b80cc511a015cbce42a9ca70df98",
+  "source_sha256": {
+    "master_csv": "ffb613406d617d3e8c99b30d2720ec24db5aadca25658220f0fd1428a178221f",
+    "run_summary": "7001b333320f3821db9118fd91cf5c7d8f77c70f466a336baac12d6b04f49263",
+    "split": "89ab3f2025f4c732109ead75a8c6e78f7b17e6d9d1650b6683c2b52ad8185792",
+    "audit_summary": "8bb2d6fcb1ab3eb6c6972b733be039dbb5024819250d2c822d985009f01aff53",
+    "audit_violations": "f73e880e6aac8046fb109e5e0f5c4c3e1750402d77bb86f93759b6207df7f5bd",
+    "audit_telemetry": "236efe0ed112a63ca9d2f26325f54e7aae8d8d0a703c7ff951beae00acc77331"
+  },
+  "artifact_sha256": {
+    "fold_summary.csv": "943cb2b84f5d3abb1df5a58ffe0567adf54896f1f4e5dd4c8805c277648e2bc6",
+    "graph_feature_statistics.csv": "84debc56254bb4bca862ab72cf8a861f5db74b36da3734643a2689c2f2e4b9ad",
+    "model_arrays.npz": "3b5c762bc852e03b20ed9cedb622a767817055e7e15502dd75497f12a1ada73a",
+    "sample_metadata.csv": "5b88952d7b206636977b97ca2bc20731a8aa53bb3590c1dce4472e3962f63f11"
+  },
+  "limitations": [
+    "Existing audit report does not bind the full raw capture by source hash; preparation checks source counts, vectors and audit telemetry and records current source hashes.",
+    "No embedding regeneration, independent graph feature recomputation, model training or test-partition evaluation."
+  ]
+}

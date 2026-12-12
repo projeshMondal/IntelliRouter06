@@ -1,0 +1,9 @@
+policy,kind,branches,graph_features,graph_log,pca_dim,parameters,weight_mode,score_kind,balanced_threshold
+C19,classification,trigger,0,False,64.0,3697,scenario_balanced,one_minus_sigmoid,0.3255448341369629
+C20,classification,trigger+history,0,False,64.0,6817,scenario_balanced,one_minus_sigmoid,0.31415343284606934
+C21,classification,trigger+graph,10,False,64.0,4657,scenario_balanced,one_minus_sigmoid,0.32568490505218506
+C16,classification,graph,10,False,,1537,scenario_balanced,one_minus_sigmoid,0.3234841823577881
+C22,classification,trigger+history+graph,10,False,64.0,7777,scenario_balanced,one_minus_sigmoid,0.3941885232925415
+C26,classification,trigger+history+graph,10,True,64.0,7777,regret_only,one_minus_sigmoid,0.6527198255062103
+F19,regression,graph,10,True,,1537,scenario_balanced,predicted_quality_gap,0.041060786694288254
+F14,regression,trigger+history+graph,10,True,64.0,7777,scenario_balanced,predicted_quality_gap,0.0072614094242453575

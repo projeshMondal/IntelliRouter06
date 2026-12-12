@@ -1,0 +1,422 @@
+{
+  "policy": "mortgage_repeat2_full_context_rejudge_v1",
+  "created_at": "2026-11-28T16:07:07.417288+00:00",
+  "rows": 1395,
+  "trials": 80,
+  "judge_limit": 60000,
+  "rejudged_pairs": 20,
+  "excluded_failed": "task-000012_llm_64cf4c2ee5b6",
+  "retry_trial": "task-000012_llm_c3096a583912",
+  "prior_final": "training_data/macs/mortgage/joint_v3_2_final",
+  "prior_provenance_sha256": "bf9a00e2105b52ee5e6adee2dd68b41cd538cb573340a671853b7f4ab5722c79",
+  "source_hashes": {
+    "training_data\\macs\\mortgage\\joint_v3_2_final\\inference_dataset.csv": "2d274eaf57dfbfeaa7d61492da1455f95a1f3de714242fefa2cf1602101d6ec2",
+    "training_data\\macs\\mortgage\\joint_v3_2_final\\run_summary.csv": "18e62793b6d6b2f64e2cf484648659a33cc64e199c1fd12f16f7cf15c2cb98c9",
+    "training_data\\macs\\mortgage\\joint_v3_2_repeat2\\inference_dataset.csv": "0b0a2979c2bf170f1134277504d0ccbc1152c69e2760c5c25127a43b1318e075",
+    "training_data\\macs\\mortgage\\joint_v3_2_repeat2\\run_summary.csv": "01662418ad48d049eeac1f30b2a447a4d9b26a7a72f7137e376eed6386726661",
+    "training_data\\macs\\mortgage\\joint_v3_2_repeat2_retry012\\inference_dataset.csv": "b602f49fec868c894b7b6b98ee1130bdfa7dbc5c9cec1a1afe54fb092e1ee698",
+    "training_data\\macs\\mortgage\\joint_v3_2_repeat2_retry012\\run_summary.csv": "8071bec804acfcf056a160f0371e1e6458dee580b52b37cc893ffcdae006edb5"
+  },
+  "evidence_sources": {
+    "task-000002_llm_b8a4b1b3b957": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_b8a4b1b3b957",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_b8a4b1b3b957",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_b8a4b1b3b957"
+    },
+    "task-000002_slm_fb0a32ffc6de": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_fb0a32ffc6de",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_fb0a32ffc6de",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_fb0a32ffc6de"
+    },
+    "task-000002_llm_32f52083ca2a": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_32f52083ca2a",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_32f52083ca2a",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000002_llm_32f52083ca2a"
+    },
+    "task-000002_slm_1e8d7f169119": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_1e8d7f169119",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_1e8d7f169119",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000002_slm_1e8d7f169119"
+    },
+    "task-000003_llm_5ad8146803be": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_5ad8146803be",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_5ad8146803be",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_5ad8146803be"
+    },
+    "task-000003_slm_6d4c8d8a4961": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6d4c8d8a4961",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6d4c8d8a4961",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6d4c8d8a4961"
+    },
+    "task-000003_llm_4f8269269d79": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_4f8269269d79",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_4f8269269d79",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000003_llm_4f8269269d79"
+    },
+    "task-000003_slm_6f5e5c44f781": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6f5e5c44f781",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6f5e5c44f781",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000003_slm_6f5e5c44f781"
+    },
+    "task-000004_llm_b4e5ea2b523b": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_b4e5ea2b523b",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_b4e5ea2b523b",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_b4e5ea2b523b"
+    },
+    "task-000004_slm_302ce1934f98": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_302ce1934f98",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_302ce1934f98",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_302ce1934f98"
+    },
+    "task-000004_llm_e206cae6ddee": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_e206cae6ddee",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_e206cae6ddee",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000004_llm_e206cae6ddee"
+    },
+    "task-000005_llm_aeac4fce9ce5": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_aeac4fce9ce5",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_aeac4fce9ce5",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_aeac4fce9ce5"
+    },
+    "task-000005_llm_8b46c3aa1f01": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_8b46c3aa1f01",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_8b46c3aa1f01",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000005_llm_8b46c3aa1f01"
+    },
+    "task-000004_slm_a26e7873e5bd": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_a26e7873e5bd",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_a26e7873e5bd",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000004_slm_a26e7873e5bd"
+    },
+    "task-000006_llm_7bd17b88f05a": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000006_llm_7bd17b88f05a",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000006_llm_7bd17b88f05a",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000006_llm_7bd17b88f05a"
+    },
+    "task-000006_slm_a0d19db9d1f0": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000006_slm_a0d19db9d1f0",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000006_slm_a0d19db9d1f0",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000006_slm_a0d19db9d1f0"
+    },
+    "task-000007_llm_2f0a7543ab89": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000007_llm_2f0a7543ab89",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000007_llm_2f0a7543ab89",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000007_llm_2f0a7543ab89"
+    },
+    "task-000007_slm_4b1461c46002": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000007_slm_4b1461c46002",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000007_slm_4b1461c46002",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000007_slm_4b1461c46002"
+    },
+    "task-000008_llm_7cd5b694fbfe": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000008_llm_7cd5b694fbfe",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000008_llm_7cd5b694fbfe",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000008_llm_7cd5b694fbfe"
+    },
+    "task-000008_slm_e892b753623e": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000008_slm_e892b753623e",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000008_slm_e892b753623e",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000008_slm_e892b753623e"
+    },
+    "task-000011_llm_52054491b074": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000011_llm_52054491b074",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000011_llm_52054491b074",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000011_llm_52054491b074"
+    },
+    "task-000011_slm_bca68301e65f": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000011_slm_bca68301e65f",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000011_slm_bca68301e65f",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000011_slm_bca68301e65f"
+    },
+    "task-000012_llm_4b1f1954ee46": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000012_llm_4b1f1954ee46",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000012_llm_4b1f1954ee46",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000012_llm_4b1f1954ee46"
+    },
+    "task-000014_llm_3b0d17c71f5d": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000014_llm_3b0d17c71f5d",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000014_llm_3b0d17c71f5d",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000014_llm_3b0d17c71f5d"
+    },
+    "task-000014_slm_ef47ca389f55": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000014_slm_ef47ca389f55",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000014_slm_ef47ca389f55",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000014_slm_ef47ca389f55"
+    },
+    "task-000015_llm_d7c918176e97": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000015_llm_d7c918176e97",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000015_llm_d7c918176e97",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000015_llm_d7c918176e97"
+    },
+    "task-000017_llm_42c96261533d": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000017_llm_42c96261533d",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000017_llm_42c96261533d",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000017_llm_42c96261533d"
+    },
+    "task-000017_slm_d074039acbf2": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000017_slm_d074039acbf2",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000017_slm_d074039acbf2",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000017_slm_d074039acbf2"
+    },
+    "task-000019_llm_35a25ae4b1bc": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000019_llm_35a25ae4b1bc",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000019_llm_35a25ae4b1bc",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000019_llm_35a25ae4b1bc"
+    },
+    "task-000019_slm_3057e3fbc9b2": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000019_slm_3057e3fbc9b2",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000019_slm_3057e3fbc9b2",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000019_slm_3057e3fbc9b2"
+    },
+    "task-000020_llm_3c432e6e9e4e": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000020_llm_3c432e6e9e4e",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000020_llm_3c432e6e9e4e",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000020_llm_3c432e6e9e4e"
+    },
+    "task-000020_slm_174627bcab09": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000020_slm_174627bcab09",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000020_slm_174627bcab09",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000020_slm_174627bcab09"
+    },
+    "task-000021_llm_940eecf3feab": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000021_llm_940eecf3feab",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000021_llm_940eecf3feab",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000021_llm_940eecf3feab"
+    },
+    "task-000021_slm_1993b0799fd2": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000021_slm_1993b0799fd2",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000021_slm_1993b0799fd2",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000021_slm_1993b0799fd2"
+    },
+    "task-000022_llm_876fc79a50b3": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000022_llm_876fc79a50b3",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000022_llm_876fc79a50b3",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000022_llm_876fc79a50b3"
+    },
+    "task-000022_slm_fc4be3df5596": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000022_slm_fc4be3df5596",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000022_slm_fc4be3df5596",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000022_slm_fc4be3df5596"
+    },
+    "task-000023_llm_1d4734541a19": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000023_llm_1d4734541a19",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000023_llm_1d4734541a19",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000023_llm_1d4734541a19"
+    },
+    "task-000026_llm_c84093d2488c": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000026_llm_c84093d2488c",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000026_llm_c84093d2488c",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000026_llm_c84093d2488c"
+    },
+    "task-000026_slm_44409caf4454": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000026_slm_44409caf4454",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000026_slm_44409caf4454",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000026_slm_44409caf4454"
+    },
+    "task-000030_llm_192508310d5f": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000030_llm_192508310d5f",
+      "features": "results/runtime_features_joint_v3_2_mortgage/task-000030_llm_192508310d5f",
+      "judge": "results/runtime_features_joint_v3_2_mortgage/task-000030_llm_192508310d5f"
+    },
+    "task-000005_slm_a4f4d5bf903a": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000005_slm_a4f4d5bf903a",
+      "features": "mortgage_recovery/judge_v1/effective/task-000005_slm_a4f4d5bf903a",
+      "judge": "training_data/macs/mortgage/joint_v3_2_final/effective/task-000005_slm_a4f4d5bf903a"
+    },
+    "task-000012_slm_ef84adffefcb": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000012_slm_ef84adffefcb",
+      "features": "mortgage_recovery/judge_v1/effective/task-000012_slm_ef84adffefcb",
+      "judge": "training_data/macs/mortgage/joint_v3_2_final/effective/task-000012_slm_ef84adffefcb"
+    },
+    "task-000015_slm_d2b0ded45d02": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000015_slm_d2b0ded45d02",
+      "features": "mortgage_recovery/judge_v1/effective/task-000015_slm_d2b0ded45d02",
+      "judge": "training_data/macs/mortgage/joint_v3_2_final/effective/task-000015_slm_d2b0ded45d02"
+    },
+    "task-000023_slm_0cb3854672fb": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000023_slm_0cb3854672fb",
+      "features": "mortgage_recovery/judge_v1/effective/task-000023_slm_0cb3854672fb",
+      "judge": "training_data/macs/mortgage/joint_v3_2_final/effective/task-000023_slm_0cb3854672fb"
+    },
+    "task-000027_llm_e4367aa00cae": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000027_llm_e4367aa00cae",
+      "features": "mortgage_recovery/judge_v1/effective/task-000027_llm_e4367aa00cae",
+      "judge": "mortgage_recovery/judge_v1/effective/task-000027_llm_e4367aa00cae"
+    },
+    "task-000027_slm_d42a000d9fe4": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage/task-000027_slm_d42a000d9fe4",
+      "features": "mortgage_recovery/judge_v1/effective/task-000027_slm_d42a000d9fe4",
+      "judge": "mortgage_recovery/judge_v1/effective/task-000027_slm_d42a000d9fe4"
+    },
+    "task-000030_slm_2ed31d0e6085": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_retry030/task-000030_slm_2ed31d0e6085",
+      "features": "results/runtime_features_joint_v3_2_mortgage_retry030/task-000030_slm_2ed31d0e6085",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_retry030/task-000030_slm_2ed31d0e6085"
+    },
+    "task-000005_slm_c64ce07d92af": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000005_slm_c64ce07d92af",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000005_slm_c64ce07d92af",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000005_slm_c64ce07d92af"
+    },
+    "task-000006_llm_25d512767ccb": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_llm_25d512767ccb",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_llm_25d512767ccb",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_llm_25d512767ccb"
+    },
+    "task-000006_slm_e970a21e09bd": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_slm_e970a21e09bd",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_slm_e970a21e09bd",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000006_slm_e970a21e09bd"
+    },
+    "task-000007_llm_718c800bf5f6": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_llm_718c800bf5f6",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_llm_718c800bf5f6",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_llm_718c800bf5f6"
+    },
+    "task-000007_slm_03428dc1554a": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_slm_03428dc1554a",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_slm_03428dc1554a",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000007_slm_03428dc1554a"
+    },
+    "task-000008_llm_9ae7fd6390b8": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_llm_9ae7fd6390b8",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_llm_9ae7fd6390b8",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_llm_9ae7fd6390b8"
+    },
+    "task-000008_slm_a5b5a4f83c08": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_slm_a5b5a4f83c08",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_slm_a5b5a4f83c08",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000008_slm_a5b5a4f83c08"
+    },
+    "task-000011_llm_1b0ca716fd22": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_llm_1b0ca716fd22",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_llm_1b0ca716fd22",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_llm_1b0ca716fd22"
+    },
+    "task-000011_slm_d98a5dae4ec7": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_slm_d98a5dae4ec7",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_slm_d98a5dae4ec7",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000011_slm_d98a5dae4ec7"
+    },
+    "task-000012_slm_2a028bed0f76": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000012_slm_2a028bed0f76",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000012_slm_2a028bed0f76",
+      "judge": "effective/task-000012_slm_2a028bed0f76"
+    },
+    "task-000014_llm_fdefac0dfa3e": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_llm_fdefac0dfa3e",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_llm_fdefac0dfa3e",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_llm_fdefac0dfa3e"
+    },
+    "task-000014_slm_ef1cf72db825": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_slm_ef1cf72db825",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_slm_ef1cf72db825",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000014_slm_ef1cf72db825"
+    },
+    "task-000015_llm_f9c5cce3bc10": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000015_llm_f9c5cce3bc10",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000015_llm_f9c5cce3bc10",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000015_llm_f9c5cce3bc10"
+    },
+    "task-000015_slm_28f39bdb94dc": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000015_slm_28f39bdb94dc",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000015_slm_28f39bdb94dc",
+      "judge": "effective/task-000015_slm_28f39bdb94dc"
+    },
+    "task-000017_llm_3d20851cfb30": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_llm_3d20851cfb30",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_llm_3d20851cfb30",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_llm_3d20851cfb30"
+    },
+    "task-000017_slm_7059243d4dd0": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_slm_7059243d4dd0",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_slm_7059243d4dd0",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000017_slm_7059243d4dd0"
+    },
+    "task-000019_llm_6e9a6c966eaf": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_llm_6e9a6c966eaf",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_llm_6e9a6c966eaf",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_llm_6e9a6c966eaf"
+    },
+    "task-000019_slm_ef607ae7e232": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_slm_ef607ae7e232",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_slm_ef607ae7e232",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000019_slm_ef607ae7e232"
+    },
+    "task-000020_llm_3b81c5cecf23": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_llm_3b81c5cecf23",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_llm_3b81c5cecf23",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_llm_3b81c5cecf23"
+    },
+    "task-000020_slm_0774c23006f8": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_slm_0774c23006f8",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_slm_0774c23006f8",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000020_slm_0774c23006f8"
+    },
+    "task-000021_llm_74c843df4317": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_llm_74c843df4317",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_llm_74c843df4317",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_llm_74c843df4317"
+    },
+    "task-000021_slm_2c6e0bf00250": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_slm_2c6e0bf00250",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_slm_2c6e0bf00250",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000021_slm_2c6e0bf00250"
+    },
+    "task-000022_llm_9005cbbe0414": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_llm_9005cbbe0414",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_llm_9005cbbe0414",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_llm_9005cbbe0414"
+    },
+    "task-000022_slm_a84e0c15a540": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_slm_a84e0c15a540",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_slm_a84e0c15a540",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000022_slm_a84e0c15a540"
+    },
+    "task-000023_llm_4cadb507c8d6": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_llm_4cadb507c8d6",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_llm_4cadb507c8d6",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_llm_4cadb507c8d6"
+    },
+    "task-000023_slm_96681657116e": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_slm_96681657116e",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_slm_96681657116e",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000023_slm_96681657116e"
+    },
+    "task-000026_llm_deebe141ed24": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_llm_deebe141ed24",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_llm_deebe141ed24",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_llm_deebe141ed24"
+    },
+    "task-000026_slm_1400746919c4": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_slm_1400746919c4",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_slm_1400746919c4",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000026_slm_1400746919c4"
+    },
+    "task-000027_llm_feb3d9435b11": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_llm_feb3d9435b11",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_llm_feb3d9435b11",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_llm_feb3d9435b11"
+    },
+    "task-000027_slm_379a047a43d4": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_slm_379a047a43d4",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_slm_379a047a43d4",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000027_slm_379a047a43d4"
+    },
+    "task-000030_llm_101eb1b49e7b": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_llm_101eb1b49e7b",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_llm_101eb1b49e7b",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_llm_101eb1b49e7b"
+    },
+    "task-000030_slm_220f2bfcbecb": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_slm_220f2bfcbecb",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_slm_220f2bfcbecb",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2/task-000030_slm_220f2bfcbecb"
+    },
+    "task-000012_llm_c3096a583912": {
+      "raw": "results/runtime_features_joint_v3_2_mortgage_repeat2_retry012/task-000012_llm_c3096a583912",
+      "features": "results/runtime_features_joint_v3_2_mortgage_repeat2_retry012/task-000012_llm_c3096a583912",
+      "judge": "results/runtime_features_joint_v3_2_mortgage_repeat2_retry012/task-000012_llm_c3096a583912"
+    }
+  }
+}

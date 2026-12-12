@@ -1,0 +1,4 @@
+run_id,parent_run_id,kind,name,start_time_utc,status,duration_ms
+01a24d1a-6ae2-76b2-9b22-4ce32e6835fa,01a24d1a-6ae1-7db2-9ffa-edd8b80d948d,tool,getloanstatus,2026-12-06T20:45:06.656753+00:00,success,535.66
+01a24d1a-7c1a-7683-9640-45c2e8f69e02,01a24d1a-7c17-7c80-99f1-e31c8b184f6e,tool,property_agent,2026-12-06T20:45:11.065587+00:00,success,3677.84
+01a24d1a-8164-7770-a8d2-fd25ca6cec83,01a24d1a-8162-7490-b347-e25c218a6a6d,tool,searchrealestatelistings,2026-12-06T20:45:12.419681+00:00,success,837.28
